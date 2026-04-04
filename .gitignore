@@ -1,0 +1,15 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Raw assets (large files, PDFs, datasets)
+**/assets/pdfs/*
+**/assets/raw/*
+!**/.gitkeep
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Environment
+.env

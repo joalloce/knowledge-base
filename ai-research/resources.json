@@ -1,0 +1,38 @@
+[
+  {
+    "name": "arXiv cs.AI",
+    "url": "https://arxiv.org/list/cs.AI/recent",
+    "type": "papers",
+    "description": "Preprint server for AI research"
+  },
+  {
+    "name": "Papers With Code",
+    "url": "https://paperswithcode.com/",
+    "type": "papers+code",
+    "description": "Research papers with implementation links and benchmarks"
+  },
+  {
+    "name": "Hugging Face",
+    "url": "https://huggingface.co/",
+    "type": "models+datasets",
+    "description": "Open-source model and dataset hub"
+  },
+  {
+    "name": "Anthropic Research",
+    "url": "https://www.anthropic.com/research",
+    "type": "blog/papers",
+    "description": "Research on AI safety and capabilities"
+  },
+  {
+    "name": "Google DeepMind",
+    "url": "https://deepmind.google/research/",
+    "type": "blog/papers",
+    "description": "Frontier AI research"
+  },
+  {
+    "name": "OpenAI Research",
+    "url": "https://openai.com/research",
+    "type": "blog/papers",
+    "description": "LLM and multimodal research"
+  }
+]

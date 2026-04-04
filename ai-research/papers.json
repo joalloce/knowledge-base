@@ -1,0 +1,713 @@
+[
+  {
+    "title": "Computing Machinery and Intelligence",
+    "authors": "Alan Turing",
+    "year": 1950,
+    "tags": ["foundations", "philosophy", "turing-test"],
+    "referenced_in": ["foundations.md"]
+  },
+  {
+    "title": "Learning representations by back-propagating errors",
+    "authors": "Rumelhart, Hinton, Williams",
+    "year": 1986,
+    "tags": ["deep-learning", "backpropagation", "optimization"],
+    "referenced_in": ["foundations.md"]
+  },
+  {
+    "title": "Support-Vector Networks",
+    "authors": "Cortes, Vapnik",
+    "year": 1995,
+    "tags": ["machine-learning", "svm", "classification"],
+    "referenced_in": ["foundations.md"]
+  },
+  {
+    "title": "Long Short-Term Memory",
+    "authors": "Hochreiter, Schmidhuber",
+    "year": 1997,
+    "tags": ["deep-learning", "rnn", "sequence-modeling"],
+    "referenced_in": ["foundations.md"]
+  },
+  {
+    "title": "Random Forests",
+    "authors": "Leo Breiman",
+    "year": 2001,
+    "tags": ["machine-learning", "ensemble", "classification"],
+    "referenced_in": ["foundations.md"]
+  },
+  {
+    "title": "Latent Dirichlet Allocation",
+    "authors": "Blei, Ng, Jordan",
+    "year": 2003,
+    "tags": ["nlp", "topic-modeling", "unsupervised"],
+    "referenced_in": ["foundations.md"]
+  },
+  {
+    "title": "A Few Useful Things to Know About Machine Learning",
+    "authors": "Pedro Domingos",
+    "year": 2012,
+    "tags": ["machine-learning", "survey", "foundations"],
+    "referenced_in": ["foundations.md"]
+  },
+  {
+    "title": "ImageNet Classification with Deep Convolutional Neural Networks (AlexNet)",
+    "authors": "Krizhevsky, Sutskever, Hinton",
+    "year": 2012,
+    "tags": ["deep-learning", "cnn", "computer-vision"],
+    "referenced_in": ["foundations.md"],
+    "url": "https://arxiv.org/abs/1206.5538"
+  },
+  {
+    "title": "Efficient Estimation of Word Representations in Vector Space (Word2Vec)",
+    "authors": "Mikolov, Chen, Corrado, Dean",
+    "year": 2013,
+    "tags": ["nlp", "embeddings", "word-vectors"],
+    "referenced_in": ["foundations.md", "retrieval-and-knowledge-systems.md"],
+    "url": "https://arxiv.org/abs/1301.3781"
+  },
+  {
+    "title": "Auto-Encoding Variational Bayes (VAE)",
+    "authors": "Kingma, Welling",
+    "year": 2013,
+    "tags": ["deep-learning", "generative", "vae"],
+    "referenced_in": ["foundations.md"],
+    "url": "https://arxiv.org/abs/1312.6114"
+  },
+  {
+    "title": "GloVe: Global Vectors for Word Representation",
+    "authors": "Pennington, Socher, Manning",
+    "year": 2014,
+    "tags": ["nlp", "embeddings", "word-vectors"],
+    "referenced_in": ["foundations.md", "retrieval-and-knowledge-systems.md"]
+  },
+  {
+    "title": "Generative Adversarial Nets (GANs)",
+    "authors": "Goodfellow et al.",
+    "year": 2014,
+    "tags": ["deep-learning", "generative", "adversarial"],
+    "referenced_in": ["foundations.md"],
+    "url": "https://arxiv.org/abs/1406.2661"
+  },
+  {
+    "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+    "authors": "Bahdanau, Cho, Bengio",
+    "year": 2014,
+    "tags": ["nlp", "attention", "machine-translation"],
+    "referenced_in": ["foundations.md"],
+    "url": "https://arxiv.org/abs/1409.0473"
+  },
+  {
+    "title": "Adam: A Method for Stochastic Optimization",
+    "authors": "Kingma, Ba",
+    "year": 2015,
+    "tags": ["optimization", "training"],
+    "referenced_in": ["foundations.md"],
+    "url": "https://arxiv.org/abs/1412.6980"
+  },
+  {
+    "title": "Batch Normalization: Accelerating Deep Network Training",
+    "authors": "Ioffe, Szegedy",
+    "year": 2015,
+    "tags": ["deep-learning", "training", "normalization"],
+    "referenced_in": ["foundations.md"],
+    "url": "https://arxiv.org/abs/1502.03167"
+  },
+  {
+    "title": "Deep Residual Learning for Image Recognition (ResNet)",
+    "authors": "He, Zhang, Ren, Sun",
+    "year": 2015,
+    "tags": ["deep-learning", "cnn", "computer-vision"],
+    "referenced_in": ["foundations.md"],
+    "url": "https://arxiv.org/abs/1512.03385"
+  },
+  {
+    "title": "Mastering the Game of Go with Deep Neural Networks and Tree Search (AlphaGo)",
+    "authors": "Silver et al.",
+    "year": 2016,
+    "tags": ["reinforcement-learning", "game-playing"],
+    "referenced_in": ["foundations.md"]
+  },
+  {
+    "title": "Concrete Problems in AI Safety",
+    "authors": "Amodei et al.",
+    "year": 2016,
+    "tags": ["safety", "alignment"],
+    "referenced_in": ["key-challenges.md"],
+    "url": "https://arxiv.org/abs/1606.06565"
+  },
+  {
+    "title": "Attention Is All You Need",
+    "authors": "Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez, Kaiser, Polosukhin",
+    "year": 2017,
+    "tags": ["transformer", "attention", "architecture"],
+    "referenced_in": ["foundations.md", "modern-ai.md", "training-and-data.md"],
+    "url": "https://arxiv.org/abs/1706.03762"
+  },
+  {
+    "title": "Enriching Word Vectors with Subword Information (FastText)",
+    "authors": "Bojanowski et al.",
+    "year": 2017,
+    "tags": ["nlp", "embeddings", "word-vectors"],
+    "referenced_in": ["foundations.md", "retrieval-and-knowledge-systems.md"]
+  },
+  {
+    "title": "Deep Reinforcement Learning from Human Preferences",
+    "authors": "Christiano et al.",
+    "year": 2017,
+    "tags": ["alignment", "rlhf", "reinforcement-learning"],
+    "referenced_in": ["key-challenges.md"],
+    "url": "https://arxiv.org/abs/1706.03741"
+  },
+  {
+    "title": "Proximal Policy Optimization Algorithms (PPO)",
+    "authors": "Schulman, Wolski, Dhariwal, Radford, Klimov",
+    "year": 2017,
+    "tags": ["reinforcement-learning", "optimization", "training"],
+    "referenced_in": ["training-and-data.md"],
+    "url": "https://arxiv.org/abs/1707.06347"
+  },
+  {
+    "title": "Deep Contextualized Word Representations (ELMo)",
+    "authors": "Peters et al.",
+    "year": 2018,
+    "tags": ["nlp", "embeddings", "contextual"],
+    "referenced_in": ["foundations.md"]
+  },
+  {
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+    "authors": "Devlin, Chang, Lee, Toutanova",
+    "year": 2018,
+    "tags": ["nlp", "pre-training", "transformer"],
+    "referenced_in": ["foundations.md", "training-and-data.md"],
+    "url": "https://arxiv.org/abs/1810.04805"
+  },
+  {
+    "title": "Improving Language Understanding by Generative Pre-Training (GPT-1)",
+    "authors": "Radford et al.",
+    "year": 2018,
+    "tags": ["nlp", "pre-training", "generative"],
+    "referenced_in": ["foundations.md"]
+  },
+  {
+    "title": "Supervising Strong Learners by Amplifying Weak Experts",
+    "authors": "Christiano et al.",
+    "year": 2018,
+    "tags": ["alignment", "scalable-oversight"],
+    "referenced_in": ["key-challenges.md"]
+  },
+  {
+    "title": "Parameter-Efficient Transfer Learning for NLP (Adapters)",
+    "authors": "Houlsby et al.",
+    "year": 2019,
+    "tags": ["fine-tuning", "peft", "adapters"],
+    "referenced_in": ["training-and-data.md"]
+  },
+  {
+    "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+    "authors": "Reimers, Gurevych",
+    "year": 2019,
+    "tags": ["nlp", "embeddings", "retrieval"],
+    "referenced_in": ["retrieval-and-knowledge-systems.md"]
+  },
+  {
+    "title": "Language Models are Unsupervised Multitask Learners (GPT-2)",
+    "authors": "Radford et al.",
+    "year": 2019,
+    "tags": ["llm", "pre-training", "generative"],
+    "referenced_in": ["training-and-data.md"]
+  },
+  {
+    "title": "Zoom In: An Introduction to Circuits",
+    "authors": "Olah et al.",
+    "year": 2020,
+    "tags": ["interpretability", "circuits", "safety"],
+    "referenced_in": ["key-challenges.md"]
+  },
+  {
+    "title": "Language Models are Few-Shot Learners (GPT-3)",
+    "authors": "Brown et al.",
+    "year": 2020,
+    "tags": ["llm", "few-shot", "scaling"],
+    "referenced_in": ["foundations.md", "training-and-data.md"],
+    "url": "https://arxiv.org/abs/2005.14165"
+  },
+  {
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "authors": "Lewis, Perez, Piktus, Petroni, Karpukhin, Goyal, Kuttler, Lewis, Yih, Rocktaschel, Riedel, Kiela",
+    "year": 2020,
+    "tags": ["rag", "retrieval", "generation"],
+    "referenced_in": ["modern-ai.md", "training-and-data.md", "retrieval-and-knowledge-systems.md", "key-challenges.md"],
+    "url": "https://arxiv.org/abs/2005.11401"
+  },
+  {
+    "title": "Dense Passage Retrieval for Open-Domain Question Answering (DPR)",
+    "authors": "Karpukhin et al.",
+    "year": 2020,
+    "tags": ["retrieval", "dense-retrieval", "question-answering"],
+    "referenced_in": ["modern-ai.md", "retrieval-and-knowledge-systems.md"]
+  },
+  {
+    "title": "REALM: Retrieval Augmented Language Model Pre-Training",
+    "authors": "Guu et al.",
+    "year": 2020,
+    "tags": ["retrieval", "pre-training"],
+    "referenced_in": ["retrieval-and-knowledge-systems.md"]
+  },
+  {
+    "title": "Denoising Diffusion Probabilistic Models",
+    "authors": "Ho, Jain, Abbeel",
+    "year": 2020,
+    "tags": ["generative", "diffusion", "image-generation"],
+    "referenced_in": ["foundations.md"],
+    "url": "https://arxiv.org/abs/2006.11239"
+  },
+  {
+    "title": "Scaling Laws for Neural Language Models",
+    "authors": "Kaplan, McCandlish, Henighan et al.",
+    "year": 2020,
+    "tags": ["scaling-laws", "training", "llm"],
+    "referenced_in": ["training-and-data.md", "key-challenges.md"],
+    "url": "https://arxiv.org/abs/2001.08361"
+  },
+  {
+    "title": "The Pile: An 800GB Dataset of Diverse Text for Language Modeling",
+    "authors": "Gao et al.",
+    "year": 2020,
+    "tags": ["dataset", "pre-training"],
+    "referenced_in": ["training-and-data.md"]
+  },
+  {
+    "title": "ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT",
+    "authors": "Khattab, Zaharia",
+    "year": 2020,
+    "tags": ["retrieval", "reranking", "late-interaction"],
+    "referenced_in": ["retrieval-and-knowledge-systems.md"]
+  },
+  {
+    "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer (T5)",
+    "authors": "Raffel et al.",
+    "year": 2020,
+    "tags": ["nlp", "pre-training", "text-to-text"],
+    "referenced_in": ["foundations.md"]
+  },
+  {
+    "title": "Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering (FiD)",
+    "authors": "Izacard, Grave",
+    "year": 2021,
+    "tags": ["rag", "retrieval", "question-answering"],
+    "referenced_in": ["retrieval-and-knowledge-systems.md"]
+  },
+  {
+    "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+    "authors": "Hu et al.",
+    "year": 2021,
+    "tags": ["fine-tuning", "peft", "lora"],
+    "referenced_in": ["training-and-data.md"],
+    "url": "https://arxiv.org/abs/2106.09685"
+  },
+  {
+    "title": "Finetuned Language Models Are Zero-Shot Learners (FLAN)",
+    "authors": "Wei et al.",
+    "year": 2021,
+    "tags": ["fine-tuning", "instruction-tuning"],
+    "referenced_in": ["training-and-data.md"]
+  },
+  {
+    "title": "RoFormer: Enhanced Transformer with Rotary Position Embedding (RoPE)",
+    "authors": "Su et al.",
+    "year": 2021,
+    "tags": ["transformer", "positional-encoding"],
+    "referenced_in": ["modern-ai.md", "key-challenges.md"]
+  },
+  {
+    "title": "Measuring Massive Multitask Language Understanding (MMLU)",
+    "authors": "Hendrycks et al.",
+    "year": 2021,
+    "tags": ["evaluation", "benchmark"],
+    "referenced_in": ["key-challenges.md"]
+  },
+  {
+    "title": "Evaluating Large Language Models Trained on Code (HumanEval / Codex)",
+    "authors": "Chen et al.",
+    "year": 2021,
+    "tags": ["evaluation", "benchmark", "code"],
+    "referenced_in": ["key-challenges.md"]
+  },
+  {
+    "title": "Training Verifiers to Solve Math Word Problems (GSM8K)",
+    "authors": "Cobbe et al.",
+    "year": 2021,
+    "tags": ["evaluation", "benchmark", "math"],
+    "referenced_in": ["key-challenges.md"]
+  },
+  {
+    "title": "MATH: Measuring Mathematical Problem Solving",
+    "authors": "Hendrycks et al.",
+    "year": 2021,
+    "tags": ["evaluation", "benchmark", "math"],
+    "referenced_in": ["key-challenges.md"]
+  },
+  {
+    "title": "Deduplicating Training Data Makes Language Models Better",
+    "authors": "Lee et al.",
+    "year": 2021,
+    "tags": ["dataset", "training", "deduplication"],
+    "referenced_in": ["training-and-data.md"]
+  },
+  {
+    "title": "SPLADE: Sparse Lexical and Expansion Model for First Stage Ranking",
+    "authors": "Formal et al.",
+    "year": 2021,
+    "tags": ["retrieval", "sparse", "hybrid-search"],
+    "referenced_in": ["retrieval-and-knowledge-systems.md"]
+  },
+  {
+    "title": "Learning to Summarize from Human Feedback (CLIP)",
+    "authors": "Radford et al.",
+    "year": 2021,
+    "tags": ["multimodal", "vision-language", "embeddings"],
+    "referenced_in": ["retrieval-and-knowledge-systems.md"]
+  },
+  {
+    "title": "Training language models to follow instructions with human feedback (InstructGPT)",
+    "authors": "Ouyang et al.",
+    "year": 2022,
+    "tags": ["rlhf", "alignment", "instruction-following"],
+    "referenced_in": ["training-and-data.md", "key-challenges.md"],
+    "url": "https://arxiv.org/abs/2203.02155"
+  },
+  {
+    "title": "Constitutional AI: Harmlessness from AI Feedback",
+    "authors": "Bai et al.",
+    "year": 2022,
+    "tags": ["alignment", "constitutional-ai", "safety"],
+    "referenced_in": ["training-and-data.md", "key-challenges.md"],
+    "url": "https://arxiv.org/abs/2212.08073"
+  },
+  {
+    "title": "Training Compute-Optimal Large Language Models (Chinchilla)",
+    "authors": "Hoffmann et al.",
+    "year": 2022,
+    "tags": ["scaling-laws", "training", "compute"],
+    "referenced_in": ["training-and-data.md", "key-challenges.md"],
+    "url": "https://arxiv.org/abs/2203.15556"
+  },
+  {
+    "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+    "authors": "Wei et al.",
+    "year": 2022,
+    "tags": ["reasoning", "prompting", "chain-of-thought"],
+    "referenced_in": ["modern-ai.md", "training-and-data.md", "key-challenges.md"],
+    "url": "https://arxiv.org/abs/2201.11903"
+  },
+  {
+    "title": "Self-Consistency Improves Chain of Thought Reasoning",
+    "authors": "Wang et al.",
+    "year": 2022,
+    "tags": ["reasoning", "prompting", "self-consistency"],
+    "referenced_in": ["key-challenges.md"]
+  },
+  {
+    "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+    "authors": "Yao et al.",
+    "year": 2022,
+    "tags": ["agents", "reasoning", "tool-use"],
+    "referenced_in": ["modern-ai.md", "training-and-data.md"],
+    "url": "https://arxiv.org/abs/2210.03629"
+  },
+  {
+    "title": "Toy Models of Superposition",
+    "authors": "Elhage et al.",
+    "year": 2022,
+    "tags": ["interpretability", "superposition", "safety"],
+    "referenced_in": ["key-challenges.md"]
+  },
+  {
+    "title": "Scaling Instruction-Finetuned Language Models (Flan-PaLM)",
+    "authors": "Chung et al.",
+    "year": 2022,
+    "tags": ["fine-tuning", "instruction-tuning", "scaling"],
+    "referenced_in": ["training-and-data.md"]
+  },
+  {
+    "title": "Self-Instruct: Aligning Language Models with Self-Generated Instructions",
+    "authors": "Wang et al.",
+    "year": 2022,
+    "tags": ["synthetic-data", "instruction-tuning"],
+    "referenced_in": ["training-and-data.md"]
+  },
+  {
+    "title": "STaR: Self-Taught Reasoner",
+    "authors": "Zelikman et al.",
+    "year": 2022,
+    "tags": ["synthetic-data", "reasoning", "self-improvement"],
+    "referenced_in": ["training-and-data.md"]
+  },
+  {
+    "title": "Precise Zero-Shot Dense Retrieval without Relevance Labels (HyDE)",
+    "authors": "Gao et al.",
+    "year": 2022,
+    "tags": ["retrieval", "rag", "zero-shot"],
+    "referenced_in": ["modern-ai.md", "retrieval-and-knowledge-systems.md"],
+    "url": "https://arxiv.org/abs/2212.10496"
+  },
+  {
+    "title": "ALiBi: Train Short, Test Long",
+    "authors": "Press et al.",
+    "year": 2022,
+    "tags": ["transformer", "positional-encoding", "context-window"],
+    "referenced_in": ["modern-ai.md", "key-challenges.md"]
+  },
+  {
+    "title": "TruthfulQA: Measuring How Models Mimic Human Falsehoods",
+    "authors": "Lin et al.",
+    "year": 2022,
+    "tags": ["evaluation", "benchmark", "truthfulness"],
+    "referenced_in": ["key-challenges.md"]
+  },
+  {
+    "title": "Holistic Evaluation of Language Models (HELM)",
+    "authors": "Liang et al.",
+    "year": 2022,
+    "tags": ["evaluation", "benchmark", "framework"],
+    "referenced_in": ["key-challenges.md"]
+  },
+  {
+    "title": "BIG-bench: Beyond the Imitation Game Benchmark",
+    "authors": "Srivastava et al.",
+    "year": 2022,
+    "tags": ["evaluation", "benchmark"],
+    "referenced_in": ["key-challenges.md"]
+  },
+  {
+    "title": "FlashAttention: Fast and Memory-Efficient Exact Attention",
+    "authors": "Dao et al.",
+    "year": 2022,
+    "tags": ["transformer", "efficiency", "attention"],
+    "referenced_in": ["key-challenges.md"]
+  },
+  {
+    "title": "Locating and Editing Factual Associations in GPT",
+    "authors": "Meng et al.",
+    "year": 2022,
+    "tags": ["interpretability", "knowledge-editing"],
+    "referenced_in": ["key-challenges.md"]
+  },
+  {
+    "title": "Red Teaming Language Models to Reduce Harms",
+    "authors": "Perez et al.",
+    "year": 2022,
+    "tags": ["safety", "red-teaming"],
+    "referenced_in": ["key-challenges.md"]
+  },
+  {
+    "title": "Matryoshka Representation Learning",
+    "authors": "Kusupati et al.",
+    "year": 2022,
+    "tags": ["embeddings", "dimensionality", "efficiency"],
+    "referenced_in": ["retrieval-and-knowledge-systems.md"]
+  },
+  {
+    "title": "MTEB: Massive Text Embedding Benchmark",
+    "authors": "Muennighoff et al.",
+    "year": 2023,
+    "tags": ["evaluation", "benchmark", "embeddings"],
+    "referenced_in": ["retrieval-and-knowledge-systems.md"]
+  },
+  {
+    "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model (DPO)",
+    "authors": "Rafailov, Sharma, Mitchell, Manning, Ermon, Finn",
+    "year": 2023,
+    "tags": ["alignment", "preference-learning", "fine-tuning"],
+    "referenced_in": ["training-and-data.md", "key-challenges.md"],
+    "url": "https://arxiv.org/abs/2305.18290"
+  },
+  {
+    "title": "QLoRA: Efficient Finetuning of Quantized Language Models",
+    "authors": "Dettmers et al.",
+    "year": 2023,
+    "tags": ["fine-tuning", "peft", "quantization"],
+    "referenced_in": ["training-and-data.md"],
+    "url": "https://arxiv.org/abs/2305.14314"
+  },
+  {
+    "title": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+    "authors": "Yao et al.",
+    "year": 2023,
+    "tags": ["reasoning", "planning", "agents"],
+    "referenced_in": ["modern-ai.md", "training-and-data.md"],
+    "url": "https://arxiv.org/abs/2305.10601"
+  },
+  {
+    "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+    "authors": "Shinn et al.",
+    "year": 2023,
+    "tags": ["agents", "self-reflection", "reinforcement-learning"],
+    "referenced_in": ["modern-ai.md"],
+    "url": "https://arxiv.org/abs/2303.11366"
+  },
+  {
+    "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+    "authors": "Schick et al.",
+    "year": 2023,
+    "tags": ["agents", "tool-use"],
+    "referenced_in": ["modern-ai.md"],
+    "url": "https://arxiv.org/abs/2302.04761"
+  },
+  {
+    "title": "Survey of Hallucination in Natural Language Generation",
+    "authors": "Ji et al.",
+    "year": 2023,
+    "tags": ["hallucination", "survey", "evaluation"],
+    "referenced_in": ["key-challenges.md"]
+  },
+  {
+    "title": "FActScore: Fine-grained Atomic Evaluation of Factual Precision",
+    "authors": "Min et al.",
+    "year": 2023,
+    "tags": ["hallucination", "evaluation", "factuality"],
+    "referenced_in": ["key-challenges.md"]
+  },
+  {
+    "title": "RARR: Researching and Revising What Language Models Say",
+    "authors": "Gao et al.",
+    "year": 2023,
+    "tags": ["hallucination", "verification", "retrieval"],
+    "referenced_in": ["key-challenges.md"]
+  },
+  {
+    "title": "Semantic Uncertainty",
+    "authors": "Kuhn et al.",
+    "year": 2023,
+    "tags": ["hallucination", "uncertainty", "evaluation"],
+    "referenced_in": ["key-challenges.md"]
+  },
+  {
+    "title": "Towards Monosemanticity: Decomposing Language Models With Dictionary Learning",
+    "authors": "Bricken et al.",
+    "year": 2023,
+    "tags": ["interpretability", "sparse-autoencoders", "safety"],
+    "referenced_in": ["key-challenges.md"]
+  },
+  {
+    "title": "Universal and Transferable Adversarial Attacks on Aligned Language Models",
+    "authors": "Zou et al.",
+    "year": 2023,
+    "tags": ["safety", "adversarial", "red-teaming"],
+    "referenced_in": ["key-challenges.md"]
+  },
+  {
+    "title": "YaRN: Efficient Context Window Extension of Large Language Models",
+    "authors": "Peng et al.",
+    "year": 2023,
+    "tags": ["transformer", "context-window", "positional-encoding"],
+    "referenced_in": ["key-challenges.md"]
+  },
+  {
+    "title": "Lost in the Middle: How Language Models Use Long Contexts",
+    "authors": "Liu et al.",
+    "year": 2023,
+    "tags": ["context-window", "evaluation", "attention"],
+    "referenced_in": ["key-challenges.md"]
+  },
+  {
+    "title": "Extending Context Window of Large Language Models via Positional Interpolation",
+    "authors": "Chen et al.",
+    "year": 2023,
+    "tags": ["context-window", "positional-encoding"],
+    "referenced_in": ["key-challenges.md"]
+  },
+  {
+    "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+    "authors": "Zheng et al.",
+    "year": 2023,
+    "tags": ["evaluation", "benchmark", "llm-as-judge"],
+    "referenced_in": ["key-challenges.md"]
+  },
+  {
+    "title": "Scaling Data-Constrained Language Models",
+    "authors": "Muennighoff et al.",
+    "year": 2023,
+    "tags": ["scaling-laws", "training", "data"],
+    "referenced_in": ["key-challenges.md"]
+  },
+  {
+    "title": "The Curse of Recursion: Training on Generated Data Makes Models Forget",
+    "authors": "Shumailov et al.",
+    "year": 2023,
+    "tags": ["synthetic-data", "model-collapse", "training"],
+    "referenced_in": ["key-challenges.md"]
+  },
+  {
+    "title": "Textbooks Are All You Need (Phi-1)",
+    "authors": "Gunasekar et al.",
+    "year": 2023,
+    "tags": ["synthetic-data", "small-models", "data-quality"],
+    "referenced_in": ["training-and-data.md"]
+  },
+  {
+    "title": "LIMA: Less Is More for Alignment",
+    "authors": "Zhou et al.",
+    "year": 2023,
+    "tags": ["alignment", "fine-tuning", "data-quality"],
+    "referenced_in": ["training-and-data.md"]
+  },
+  {
+    "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+    "authors": "Asai et al.",
+    "year": 2023,
+    "tags": ["rag", "retrieval", "self-reflection"],
+    "referenced_in": ["retrieval-and-knowledge-systems.md"],
+    "url": "https://arxiv.org/abs/2310.11511"
+  },
+  {
+    "title": "Dense X Retrieval: Proposition-based Chunking",
+    "authors": "Chen et al.",
+    "year": 2023,
+    "tags": ["retrieval", "chunking", "rag"],
+    "referenced_in": ["retrieval-and-knowledge-systems.md"]
+  },
+  {
+    "title": "Improving Language Models by Retrieving from Trillions of Tokens (RETRO)",
+    "authors": "Borgeaud et al.",
+    "year": 2022,
+    "tags": ["retrieval", "pre-training", "scaling"],
+    "referenced_in": ["retrieval-and-knowledge-systems.md"]
+  },
+  {
+    "title": "Corrective Retrieval Augmented Generation (CRAG)",
+    "authors": "Yan et al.",
+    "year": 2024,
+    "tags": ["rag", "retrieval", "correction"],
+    "referenced_in": ["retrieval-and-knowledge-systems.md"],
+    "url": "https://arxiv.org/abs/2401.15884"
+  },
+  {
+    "title": "From Local to Global: A Graph RAG Approach to Query-Focused Summarization (GraphRAG)",
+    "authors": "Edge et al.",
+    "year": 2024,
+    "tags": ["rag", "knowledge-graphs", "summarization"],
+    "referenced_in": ["retrieval-and-knowledge-systems.md"],
+    "url": "https://arxiv.org/abs/2404.16130"
+  },
+  {
+    "title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+    "authors": "Gao et al.",
+    "year": 2024,
+    "tags": ["rag", "survey"],
+    "referenced_in": ["retrieval-and-knowledge-systems.md"]
+  },
+  {
+    "title": "Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet",
+    "authors": "Templeton et al.",
+    "year": 2024,
+    "tags": ["interpretability", "sparse-autoencoders", "safety"],
+    "referenced_in": ["key-challenges.md"]
+  },
+  {
+    "title": "Scaling LLM Test-Time Compute Optimally",
+    "authors": "Snell et al.",
+    "year": 2024,
+    "tags": ["scaling-laws", "inference", "reasoning"],
+    "referenced_in": ["key-challenges.md"]
+  }
+]
