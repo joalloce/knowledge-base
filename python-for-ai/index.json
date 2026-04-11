@@ -1,1 +1,560 @@
-[]
+[
+  {
+    "concept": "ndarray basics",
+    "file": "numpy-essentials.md",
+    "section": "ndarray Basics",
+    "tags": ["numpy", "arrays", "fundamentals"]
+  },
+  {
+    "concept": "numpy dtypes for AI",
+    "file": "numpy-essentials.md",
+    "section": "Data Types That Matter for AI",
+    "tags": ["numpy", "float32", "bfloat16", "precision"]
+  },
+  {
+    "concept": "indexing and slicing",
+    "file": "numpy-essentials.md",
+    "section": "Indexing and Slicing",
+    "tags": ["numpy", "views", "copies", "fancy-indexing"]
+  },
+  {
+    "concept": "reshaping arrays",
+    "file": "numpy-essentials.md",
+    "section": "Reshaping",
+    "tags": ["numpy", "reshape", "newaxis"]
+  },
+  {
+    "concept": "broadcasting",
+    "file": "numpy-essentials.md",
+    "section": "Broadcasting",
+    "tags": ["numpy", "broadcasting", "vectorization"]
+  },
+  {
+    "concept": "linear algebra in numpy",
+    "file": "numpy-essentials.md",
+    "section": "Linear Algebra Operations",
+    "tags": ["numpy", "matmul", "svd", "linalg"]
+  },
+  {
+    "concept": "cosine similarity (numpy)",
+    "file": "numpy-essentials.md",
+    "section": "Cosine Similarity (Manual)",
+    "tags": ["numpy", "cosine-similarity", "embeddings"]
+  },
+  {
+    "concept": "random number generation",
+    "file": "numpy-essentials.md",
+    "section": "Random Number Generation",
+    "tags": ["numpy", "random", "weight-init", "xavier", "he"]
+  },
+  {
+    "concept": "einsum",
+    "file": "numpy-essentials.md",
+    "section": "Use einsum for Complex Operations",
+    "tags": ["numpy", "einsum", "einstein-summation"]
+  },
+  {
+    "concept": "numpy interop",
+    "file": "numpy-essentials.md",
+    "section": "NumPy ↔ Other Libraries",
+    "tags": ["numpy", "pytorch", "pandas", "polars", "interop"]
+  },
+
+  {
+    "concept": "pytorch tensors",
+    "file": "pytorch-basics.md",
+    "section": "Tensors",
+    "tags": ["pytorch", "tensors", "fundamentals"]
+  },
+  {
+    "concept": "device management",
+    "file": "pytorch-basics.md",
+    "section": "Device Management",
+    "tags": ["pytorch", "cuda", "mps", "gpu"]
+  },
+  {
+    "concept": "tensor operations",
+    "file": "pytorch-basics.md",
+    "section": "Operations",
+    "tags": ["pytorch", "matmul", "reshape", "reductions"]
+  },
+  {
+    "concept": "autograd",
+    "file": "pytorch-basics.md",
+    "section": "Autograd (Automatic Differentiation)",
+    "tags": ["pytorch", "autograd", "backward", "gradients"]
+  },
+  {
+    "concept": "nn.Module",
+    "file": "pytorch-basics.md",
+    "section": "Building Models with nn.Module",
+    "tags": ["pytorch", "nn-module", "model-definition"]
+  },
+  {
+    "concept": "common layers",
+    "file": "pytorch-basics.md",
+    "section": "Common Layers",
+    "tags": ["pytorch", "linear", "embedding", "layernorm", "dropout"]
+  },
+  {
+    "concept": "training loop",
+    "file": "pytorch-basics.md",
+    "section": "Training Loop",
+    "tags": ["pytorch", "training", "optimizer", "loss"]
+  },
+  {
+    "concept": "optimizers",
+    "file": "pytorch-basics.md",
+    "section": "Optimizers",
+    "tags": ["pytorch", "adam", "adamw", "sgd"]
+  },
+  {
+    "concept": "loss functions",
+    "file": "pytorch-basics.md",
+    "section": "Loss Functions",
+    "tags": ["pytorch", "cross-entropy", "mse", "triplet"]
+  },
+  {
+    "concept": "DataLoader",
+    "file": "pytorch-basics.md",
+    "section": "DataLoader",
+    "tags": ["pytorch", "dataset", "dataloader", "batching"]
+  },
+  {
+    "concept": "saving and loading models",
+    "file": "pytorch-basics.md",
+    "section": "Saving and Loading",
+    "tags": ["pytorch", "checkpoint", "state-dict"]
+  },
+  {
+    "concept": "mixed precision training",
+    "file": "pytorch-basics.md",
+    "section": "Mixed Precision Training",
+    "tags": ["pytorch", "amp", "float16", "bfloat16", "gradscaler"]
+  },
+  {
+    "concept": "pytorch debugging",
+    "file": "pytorch-basics.md",
+    "section": "Debugging Tips",
+    "tags": ["pytorch", "debugging", "nan", "oom"]
+  },
+
+  {
+    "concept": "transformers pipelines",
+    "file": "huggingface-ecosystem.md",
+    "section": "Pipelines (Quickest Start)",
+    "tags": ["huggingface", "pipeline", "transformers"]
+  },
+  {
+    "concept": "AutoModel classes",
+    "file": "huggingface-ecosystem.md",
+    "section": "AutoModel Classes",
+    "tags": ["huggingface", "auto-model", "causal-lm", "seq2seq"]
+  },
+  {
+    "concept": "model + tokenizer loading",
+    "file": "huggingface-ecosystem.md",
+    "section": "Model + Tokenizer (Full Control)",
+    "tags": ["huggingface", "tokenizer", "from-pretrained", "generate"]
+  },
+  {
+    "concept": "generation parameters",
+    "file": "huggingface-ecosystem.md",
+    "section": "Generation Parameters",
+    "tags": ["huggingface", "temperature", "top-p", "top-k", "decoding"]
+  },
+  {
+    "concept": "tokenizers",
+    "file": "huggingface-ecosystem.md",
+    "section": "Tokenizers",
+    "tags": ["huggingface", "tokenization", "bpe", "wordpiece", "chat-template"]
+  },
+  {
+    "concept": "datasets library",
+    "file": "huggingface-ecosystem.md",
+    "section": "Datasets Library",
+    "tags": ["huggingface", "datasets", "streaming", "map", "filter"]
+  },
+  {
+    "concept": "accelerate",
+    "file": "huggingface-ecosystem.md",
+    "section": "Accelerate (Distributed Training)",
+    "tags": ["huggingface", "accelerate", "distributed", "multi-gpu"]
+  },
+  {
+    "concept": "PEFT and LoRA",
+    "file": "huggingface-ecosystem.md",
+    "section": "PEFT (Parameter-Efficient Fine-Tuning)",
+    "tags": ["huggingface", "peft", "lora", "fine-tuning"]
+  },
+  {
+    "concept": "model hub",
+    "file": "huggingface-ecosystem.md",
+    "section": "Model Hub",
+    "tags": ["huggingface", "hub", "push-to-hub", "download"]
+  },
+  {
+    "concept": "quantization for inference",
+    "file": "huggingface-ecosystem.md",
+    "section": "Quantization for Inference",
+    "tags": ["huggingface", "quantization", "bitsandbytes", "4bit", "nf4"]
+  },
+  {
+    "concept": "embedding extraction (HF)",
+    "file": "huggingface-ecosystem.md",
+    "section": "Embedding Extraction",
+    "tags": ["huggingface", "embeddings", "cls-token", "mean-pooling"]
+  },
+
+  {
+    "concept": "anthropic SDK setup",
+    "file": "llm-apis.md",
+    "section": "Anthropic SDK (Claude)",
+    "tags": ["anthropic", "claude", "sdk"]
+  },
+  {
+    "concept": "system prompts and multi-turn",
+    "file": "llm-apis.md",
+    "section": "System Prompts and Multi-Turn",
+    "tags": ["anthropic", "system-prompt", "conversation"]
+  },
+  {
+    "concept": "streaming responses",
+    "file": "llm-apis.md",
+    "section": "Streaming",
+    "tags": ["anthropic", "streaming", "sse"]
+  },
+  {
+    "concept": "tool use (function calling)",
+    "file": "llm-apis.md",
+    "section": "Tool Use (Function Calling)",
+    "tags": ["anthropic", "tool-use", "function-calling"]
+  },
+  {
+    "concept": "vision / image input",
+    "file": "llm-apis.md",
+    "section": "Vision (Image Input)",
+    "tags": ["anthropic", "vision", "multimodal", "base64"]
+  },
+  {
+    "concept": "async LLM calls",
+    "file": "llm-apis.md",
+    "section": "Async Client",
+    "tags": ["anthropic", "async", "asyncio", "parallel"]
+  },
+  {
+    "concept": "openai SDK",
+    "file": "llm-apis.md",
+    "section": "OpenAI SDK",
+    "tags": ["openai", "gpt", "sdk"]
+  },
+  {
+    "concept": "structured outputs (pydantic)",
+    "file": "llm-apis.md",
+    "section": "Structured Outputs",
+    "tags": ["openai", "pydantic", "structured-output", "json-schema"]
+  },
+  {
+    "concept": "API comparison",
+    "file": "llm-apis.md",
+    "section": "API Comparison",
+    "tags": ["anthropic", "openai", "comparison"]
+  },
+  {
+    "concept": "retry logic",
+    "file": "llm-apis.md",
+    "section": "Retry Logic",
+    "tags": ["tenacity", "retry", "rate-limit", "resilience"]
+  },
+  {
+    "concept": "cost management",
+    "file": "llm-apis.md",
+    "section": "Cost Management",
+    "tags": ["cost", "tokens", "caching", "routing"]
+  },
+  {
+    "concept": "prompt caching",
+    "file": "llm-apis.md",
+    "section": "Prompt Caching (Anthropic)",
+    "tags": ["anthropic", "prompt-caching", "cache-control"]
+  },
+  {
+    "concept": "litellm universal interface",
+    "file": "llm-apis.md",
+    "section": "LiteLLM (Universal Interface)",
+    "tags": ["litellm", "router", "fallback", "multi-provider"]
+  },
+  {
+    "concept": "local models (ollama)",
+    "file": "llm-apis.md",
+    "section": "Local Models (Ollama)",
+    "tags": ["ollama", "local-llm", "llama"]
+  },
+
+  {
+    "concept": "pandas loading data",
+    "file": "data-handling.md",
+    "section": "Loading Data",
+    "tags": ["pandas", "csv", "parquet", "json", "sql"]
+  },
+  {
+    "concept": "pandas exploration",
+    "file": "data-handling.md",
+    "section": "Exploration",
+    "tags": ["pandas", "describe", "info", "value-counts"]
+  },
+  {
+    "concept": "pandas selection",
+    "file": "data-handling.md",
+    "section": "Selection",
+    "tags": ["pandas", "loc", "iloc", "query", "filtering"]
+  },
+  {
+    "concept": "pandas transformations",
+    "file": "data-handling.md",
+    "section": "Transformations",
+    "tags": ["pandas", "apply", "map", "dropna", "fillna"]
+  },
+  {
+    "concept": "pandas groupby",
+    "file": "data-handling.md",
+    "section": "Grouping and Aggregation",
+    "tags": ["pandas", "groupby", "agg"]
+  },
+  {
+    "concept": "pandas joins",
+    "file": "data-handling.md",
+    "section": "Joining",
+    "tags": ["pandas", "merge", "concat", "join"]
+  },
+  {
+    "concept": "pandas performance tips",
+    "file": "data-handling.md",
+    "section": "Pandas Performance Tips",
+    "tags": ["pandas", "performance", "vectorization", "arrow"]
+  },
+  {
+    "concept": "polars",
+    "file": "data-handling.md",
+    "section": "Polars (Modern Alternative)",
+    "tags": ["polars", "lazy", "expressions", "arrow"]
+  },
+  {
+    "concept": "pandas vs polars",
+    "file": "data-handling.md",
+    "section": "Pandas vs Polars",
+    "tags": ["pandas", "polars", "comparison"]
+  },
+  {
+    "concept": "file formats for ML",
+    "file": "data-handling.md",
+    "section": "File Formats for ML",
+    "tags": ["parquet", "jsonl", "csv", "feather", "arrow"]
+  },
+  {
+    "concept": "parquet patterns",
+    "file": "data-handling.md",
+    "section": "Parquet: The Default for ML",
+    "tags": ["parquet", "compression", "partitioning", "columnar"]
+  },
+  {
+    "concept": "JSONL for LLM training",
+    "file": "data-handling.md",
+    "section": "JSONL for LLM Training Data",
+    "tags": ["jsonl", "llm", "training-data", "streaming"]
+  },
+  {
+    "concept": "text data cleaning",
+    "file": "data-handling.md",
+    "section": "Text Data Cleaning",
+    "tags": ["text-cleaning", "unicode", "regex", "deduplication"]
+  },
+  {
+    "concept": "duckdb",
+    "file": "data-handling.md",
+    "section": "DuckDB for SQL over Files",
+    "tags": ["duckdb", "sql", "parquet", "analytics"]
+  },
+  {
+    "concept": "chunked processing",
+    "file": "data-handling.md",
+    "section": "Chunked Processing with Pandas",
+    "tags": ["pandas", "chunks", "large-files"]
+  },
+  {
+    "concept": "dataset splitting",
+    "file": "data-handling.md",
+    "section": "Dataset Splitting",
+    "tags": ["train-test-split", "stratified", "temporal"]
+  },
+
+  {
+    "concept": "generating embeddings (API)",
+    "file": "embeddings-in-practice.md",
+    "section": "Option 1: API-Based (OpenAI, Voyage, Cohere)",
+    "tags": ["embeddings", "openai", "voyage", "cohere", "matryoshka"]
+  },
+  {
+    "concept": "sentence-transformers",
+    "file": "embeddings-in-practice.md",
+    "section": "Option 2: Local Models (sentence-transformers)",
+    "tags": ["embeddings", "sentence-transformers", "local", "bge"]
+  },
+  {
+    "concept": "raw huggingface embeddings",
+    "file": "embeddings-in-practice.md",
+    "section": "Option 3: Raw Hugging Face",
+    "tags": ["embeddings", "mean-pooling", "transformers", "huggingface"]
+  },
+  {
+    "concept": "embedding model selection",
+    "file": "embeddings-in-practice.md",
+    "section": "Model Selection",
+    "tags": ["embeddings", "mteb", "model-comparison"]
+  },
+  {
+    "concept": "similarity search with numpy",
+    "file": "embeddings-in-practice.md",
+    "section": "Manual (NumPy)",
+    "tags": ["embeddings", "cosine", "top-k", "numpy"]
+  },
+  {
+    "concept": "faiss search",
+    "file": "embeddings-in-practice.md",
+    "section": "With FAISS (for 10K+ vectors)",
+    "tags": ["faiss", "hnsw", "ann", "index"]
+  },
+  {
+    "concept": "chromadb",
+    "file": "embeddings-in-practice.md",
+    "section": "With ChromaDB (simple local vector DB)",
+    "tags": ["chromadb", "vector-db", "local"]
+  },
+  {
+    "concept": "t-SNE visualization",
+    "file": "embeddings-in-practice.md",
+    "section": "t-SNE (small datasets)",
+    "tags": ["tsne", "visualization", "dimensionality-reduction"]
+  },
+  {
+    "concept": "UMAP visualization",
+    "file": "embeddings-in-practice.md",
+    "section": "UMAP (faster, better at preserving structure)",
+    "tags": ["umap", "visualization", "dimensionality-reduction"]
+  },
+  {
+    "concept": "clustering embeddings",
+    "file": "embeddings-in-practice.md",
+    "section": "Clustering Embeddings",
+    "tags": ["kmeans", "hdbscan", "bertopic", "clustering"]
+  },
+  {
+    "concept": "embedding caching",
+    "file": "embeddings-in-practice.md",
+    "section": "Caching and Persistence",
+    "tags": ["caching", "sha256", "embeddings"]
+  },
+  {
+    "concept": "embedding pitfalls",
+    "file": "embeddings-in-practice.md",
+    "section": "Common Pitfalls",
+    "tags": ["embeddings", "pitfalls", "normalization"]
+  },
+
+  {
+    "concept": "RAG pipeline overview",
+    "file": "rag-implementation.md",
+    "section": "The RAG Pipeline",
+    "tags": ["rag", "pipeline", "architecture"]
+  },
+  {
+    "concept": "document parsing",
+    "file": "rag-implementation.md",
+    "section": "Step 1: Document Parsing",
+    "tags": ["rag", "parsing", "pdf", "pypdf", "unstructured"]
+  },
+  {
+    "concept": "chunking strategies",
+    "file": "rag-implementation.md",
+    "section": "Step 2: Chunking",
+    "tags": ["rag", "chunking", "overlap"]
+  },
+  {
+    "concept": "recursive character splitting",
+    "file": "rag-implementation.md",
+    "section": "Recursive Character Splitting (LangChain-style)",
+    "tags": ["rag", "chunking", "langchain"]
+  },
+  {
+    "concept": "token-based chunking",
+    "file": "rag-implementation.md",
+    "section": "Token-Based Chunking (More Accurate)",
+    "tags": ["rag", "chunking", "tiktoken", "tokens"]
+  },
+  {
+    "concept": "embedding for RAG",
+    "file": "rag-implementation.md",
+    "section": "Step 3: Embedding",
+    "tags": ["rag", "embeddings", "sentence-transformers"]
+  },
+  {
+    "concept": "vector store (chroma)",
+    "file": "rag-implementation.md",
+    "section": "Step 4: Vector Store",
+    "tags": ["rag", "chromadb", "vector-db"]
+  },
+  {
+    "concept": "retrieval",
+    "file": "rag-implementation.md",
+    "section": "Step 5: Retrieval",
+    "tags": ["rag", "retrieval", "top-k"]
+  },
+  {
+    "concept": "generation with context",
+    "file": "rag-implementation.md",
+    "section": "Step 6: Generation",
+    "tags": ["rag", "generation", "anthropic", "prompt"]
+  },
+  {
+    "concept": "full RAG pipeline class",
+    "file": "rag-implementation.md",
+    "section": "Step 7: Putting It All Together",
+    "tags": ["rag", "pipeline", "end-to-end"]
+  },
+  {
+    "concept": "hybrid search (BM25 + dense)",
+    "file": "rag-implementation.md",
+    "section": "Hybrid Search (Dense + BM25)",
+    "tags": ["rag", "hybrid-search", "bm25", "dense"]
+  },
+  {
+    "concept": "reranking with cross-encoder",
+    "file": "rag-implementation.md",
+    "section": "Reranking",
+    "tags": ["rag", "reranker", "cross-encoder", "bge-reranker"]
+  },
+  {
+    "concept": "query rewriting",
+    "file": "rag-implementation.md",
+    "section": "Query Rewriting",
+    "tags": ["rag", "query-rewriting", "query-expansion"]
+  },
+  {
+    "concept": "retrieval evaluation",
+    "file": "rag-implementation.md",
+    "section": "Evaluation",
+    "tags": ["rag", "evaluation", "hit-rate", "mrr"]
+  },
+  {
+    "concept": "ragas end-to-end evaluation",
+    "file": "rag-implementation.md",
+    "section": "End-to-End RAG Evaluation",
+    "tags": ["rag", "ragas", "faithfulness", "answer-relevancy"]
+  },
+  {
+    "concept": "RAG production considerations",
+    "file": "rag-implementation.md",
+    "section": "Production Considerations",
+    "tags": ["rag", "production", "observability", "caching"]
+  }
+]

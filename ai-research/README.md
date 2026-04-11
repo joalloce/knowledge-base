@@ -1,15 +1,23 @@
-# AI Research Knowledge Base
+# AI Research
 
-Overview of core areas in AI research. Each topic has its own file for deeper detail.
+Overview of core areas in AI research — from classical ML foundations through modern LLMs, retrieval systems, and open challenges.
 
-## Core Areas
+## Sub-Topics
 
-- [Foundations](foundations.md) — ML, deep learning, NLP basics
-- [Modern AI](modern-ai.md) — transformers, LLMs, RAG, agents, multimodal
-- [Training & Data](training-and-data.md) — pre-training, fine-tuning, RLHF, synthetic data
-- [Retrieval & Knowledge Systems](retrieval-and-knowledge-systems.md) — embeddings, vector DBs, knowledge graphs
-- [Key Challenges](key-challenges.md) — hallucination, alignment, evaluation, scaling
+| File | Description |
+|------|-------------|
+| `foundations.md` | ML paradigms, deep learning architectures (CNNs, RNNs, GANs, VAEs, diffusion), NLP evolution from BoW to BERT |
+| `modern-ai.md` | Transformer architecture, LLM families (GPT, Claude, Llama, Gemini), RAG, agents, tool use, MCP, multimodal |
+| `training-and-data.md` | Pre-training objectives, data sources, distributed training, scaling laws, fine-tuning (LoRA, QLoRA), RLHF, DPO, synthetic data |
+| `retrieval-and-knowledge-systems.md` | Embeddings, vector databases, chunking, RAG pipelines (naive → agentic), reranking, knowledge graphs, hybrid search |
+| `key-challenges.md` | Hallucination, alignment, evaluation benchmarks, context windows, scaling laws, mechanistic interpretability, safety |
 
-## Resources
+## Cross-References
 
-- [resources.json](resources.json) — curated list of research sources
+| Concept | Related Topics |
+|---------|---------------|
+| Embeddings & vector search | data-engineering/embeddings-and-indexing.md |
+| Training math (loss, optimization) | probability-and-statistics/information-theory.md, linear-algebra/norms-and-distances.md |
+| Python implementation | python-for-ai/ |
+| Prompt design | prompt-engineering/ |
+| Tool ecosystem | ai-tools-and-platforms/ |

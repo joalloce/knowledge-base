@@ -1,1 +1,476 @@
-[]
+[
+  {
+    "concept": "ETL",
+    "file": "data-pipelines.md",
+    "section": "ETL vs ELT",
+    "tags": ["pipeline", "architecture", "transformation"]
+  },
+  {
+    "concept": "ELT",
+    "file": "data-pipelines.md",
+    "section": "ETL vs ELT",
+    "tags": ["pipeline", "architecture", "transformation"]
+  },
+  {
+    "concept": "dbt",
+    "file": "data-pipelines.md",
+    "section": "Modern Reality: ELT Dominance",
+    "tags": ["transformation", "sql", "tool"]
+  },
+  {
+    "concept": "Reverse ETL",
+    "file": "data-pipelines.md",
+    "section": "Reverse ETL",
+    "tags": ["pipeline", "operational-analytics"]
+  },
+  {
+    "concept": "Batch processing",
+    "file": "data-pipelines.md",
+    "section": "Batch vs Streaming",
+    "tags": ["pipeline", "architecture"]
+  },
+  {
+    "concept": "Stream processing",
+    "file": "data-pipelines.md",
+    "section": "Batch vs Streaming",
+    "tags": ["pipeline", "architecture", "real-time"]
+  },
+  {
+    "concept": "Kappa Architecture",
+    "file": "data-pipelines.md",
+    "section": "The Kappa Architecture",
+    "tags": ["architecture", "streaming"]
+  },
+  {
+    "concept": "Lambda Architecture",
+    "file": "data-pipelines.md",
+    "section": "The Lambda Architecture",
+    "tags": ["architecture", "streaming", "batch"]
+  },
+  {
+    "concept": "Apache Airflow",
+    "file": "data-pipelines.md",
+    "section": "Apache Airflow",
+    "tags": ["orchestration", "tool"]
+  },
+  {
+    "concept": "Dagster",
+    "file": "data-pipelines.md",
+    "section": "Dagster",
+    "tags": ["orchestration", "tool", "assets"]
+  },
+  {
+    "concept": "Prefect",
+    "file": "data-pipelines.md",
+    "section": "Prefect",
+    "tags": ["orchestration", "tool"]
+  },
+  {
+    "concept": "Change Data Capture",
+    "file": "data-pipelines.md",
+    "section": "Change Data Capture (CDC)",
+    "tags": ["ingestion", "cdc", "real-time"]
+  },
+  {
+    "concept": "Debezium",
+    "file": "data-pipelines.md",
+    "section": "Change Data Capture (CDC)",
+    "tags": ["cdc", "kafka", "tool"]
+  },
+  {
+    "concept": "Fivetran",
+    "file": "data-pipelines.md",
+    "section": "Managed Ingestion Platforms",
+    "tags": ["ingestion", "managed", "tool"]
+  },
+  {
+    "concept": "Airbyte",
+    "file": "data-pipelines.md",
+    "section": "Managed Ingestion Platforms",
+    "tags": ["ingestion", "open-source", "tool"]
+  },
+  {
+    "concept": "Data observability",
+    "file": "data-pipelines.md",
+    "section": "Monitoring and Observability",
+    "tags": ["monitoring", "quality"]
+  },
+  {
+    "concept": "Pipeline anti-patterns",
+    "file": "data-pipelines.md",
+    "section": "Common Anti-Patterns",
+    "tags": ["best-practices", "pipeline"]
+  },
+  {
+    "concept": "Data warehouse",
+    "file": "storage-and-formats.md",
+    "section": "Data Warehouse",
+    "tags": ["storage", "architecture", "olap"]
+  },
+  {
+    "concept": "Snowflake",
+    "file": "storage-and-formats.md",
+    "section": "Data Warehouse",
+    "tags": ["warehouse", "tool", "cloud"]
+  },
+  {
+    "concept": "BigQuery",
+    "file": "storage-and-formats.md",
+    "section": "Data Warehouse",
+    "tags": ["warehouse", "tool", "gcp"]
+  },
+  {
+    "concept": "Data lake",
+    "file": "storage-and-formats.md",
+    "section": "Data Lake",
+    "tags": ["storage", "architecture"]
+  },
+  {
+    "concept": "Data lakehouse",
+    "file": "storage-and-formats.md",
+    "section": "Data Lakehouse",
+    "tags": ["storage", "architecture", "convergence"]
+  },
+  {
+    "concept": "Apache Parquet",
+    "file": "storage-and-formats.md",
+    "section": "Apache Parquet",
+    "tags": ["format", "columnar"]
+  },
+  {
+    "concept": "Apache Avro",
+    "file": "storage-and-formats.md",
+    "section": "Apache Avro",
+    "tags": ["format", "row-oriented", "streaming"]
+  },
+  {
+    "concept": "Apache Arrow",
+    "file": "storage-and-formats.md",
+    "section": "Apache Arrow",
+    "tags": ["format", "in-memory", "interop"]
+  },
+  {
+    "concept": "Delta Lake",
+    "file": "storage-and-formats.md",
+    "section": "Delta Lake",
+    "tags": ["table-format", "acid", "databricks"]
+  },
+  {
+    "concept": "Apache Iceberg",
+    "file": "storage-and-formats.md",
+    "section": "Apache Iceberg",
+    "tags": ["table-format", "acid", "partitioning"]
+  },
+  {
+    "concept": "Apache Hudi",
+    "file": "storage-and-formats.md",
+    "section": "Apache Hudi",
+    "tags": ["table-format", "upserts", "incremental"]
+  },
+  {
+    "concept": "Columnar vs row-oriented formats",
+    "file": "storage-and-formats.md",
+    "section": "Columnar vs Row-Oriented",
+    "tags": ["format", "comparison"]
+  },
+  {
+    "concept": "Object storage",
+    "file": "storage-and-formats.md",
+    "section": "Object Storage",
+    "tags": ["storage", "s3", "cloud"]
+  },
+  {
+    "concept": "Apache Spark",
+    "file": "processing-frameworks.md",
+    "section": "Apache Spark",
+    "tags": ["processing", "distributed", "tool"]
+  },
+  {
+    "concept": "Catalyst optimizer",
+    "file": "processing-frameworks.md",
+    "section": "Spark SQL and the Catalyst Optimizer",
+    "tags": ["spark", "optimization", "query-planning"]
+  },
+  {
+    "concept": "Spark performance tuning",
+    "file": "processing-frameworks.md",
+    "section": "Performance Tuning",
+    "tags": ["spark", "optimization"]
+  },
+  {
+    "concept": "DuckDB",
+    "file": "processing-frameworks.md",
+    "section": "DuckDB",
+    "tags": ["processing", "single-node", "sql", "tool"]
+  },
+  {
+    "concept": "Polars",
+    "file": "processing-frameworks.md",
+    "section": "Polars",
+    "tags": ["processing", "dataframe", "rust", "tool"]
+  },
+  {
+    "concept": "Polars vs Pandas",
+    "file": "processing-frameworks.md",
+    "section": "Polars vs Pandas",
+    "tags": ["comparison", "dataframe"]
+  },
+  {
+    "concept": "Dask",
+    "file": "processing-frameworks.md",
+    "section": "Dask",
+    "tags": ["processing", "distributed", "python", "tool"]
+  },
+  {
+    "concept": "Pandas at scale",
+    "file": "processing-frameworks.md",
+    "section": "Pandas (At Scale)",
+    "tags": ["processing", "dataframe", "optimization"]
+  },
+  {
+    "concept": "Processing framework selection",
+    "file": "processing-frameworks.md",
+    "section": "Framework Selection Guide",
+    "tags": ["comparison", "decision-guide"]
+  },
+  {
+    "concept": "Apache Flink",
+    "file": "processing-frameworks.md",
+    "section": "Apache Flink",
+    "tags": ["streaming", "processing", "tool"]
+  },
+  {
+    "concept": "Kafka Streams",
+    "file": "processing-frameworks.md",
+    "section": "Apache Kafka Streams",
+    "tags": ["streaming", "kafka", "tool"]
+  },
+  {
+    "concept": "Data quality dimensions",
+    "file": "data-quality-and-governance.md",
+    "section": "Data Quality Dimensions",
+    "tags": ["quality", "fundamentals"]
+  },
+  {
+    "concept": "Great Expectations",
+    "file": "data-quality-and-governance.md",
+    "section": "Great Expectations (GX)",
+    "tags": ["quality", "validation", "tool"]
+  },
+  {
+    "concept": "Pydantic for data validation",
+    "file": "data-quality-and-governance.md",
+    "section": "Pydantic",
+    "tags": ["quality", "validation", "python", "tool"]
+  },
+  {
+    "concept": "Pandera",
+    "file": "data-quality-and-governance.md",
+    "section": "Pandera",
+    "tags": ["quality", "validation", "dataframe", "tool"]
+  },
+  {
+    "concept": "dbt tests",
+    "file": "data-quality-and-governance.md",
+    "section": "dbt Tests",
+    "tags": ["quality", "testing", "dbt"]
+  },
+  {
+    "concept": "Soda",
+    "file": "data-quality-and-governance.md",
+    "section": "Soda",
+    "tags": ["quality", "validation", "yaml", "tool"]
+  },
+  {
+    "concept": "Data contracts",
+    "file": "data-quality-and-governance.md",
+    "section": "Data Contracts",
+    "tags": ["governance", "schema", "agreements"]
+  },
+  {
+    "concept": "Data lineage",
+    "file": "data-quality-and-governance.md",
+    "section": "Data Lineage",
+    "tags": ["governance", "lineage", "observability"]
+  },
+  {
+    "concept": "OpenLineage",
+    "file": "data-quality-and-governance.md",
+    "section": "OpenLineage",
+    "tags": ["lineage", "standard", "open-source"]
+  },
+  {
+    "concept": "Data cataloging",
+    "file": "data-quality-and-governance.md",
+    "section": "Data Cataloging",
+    "tags": ["governance", "discovery", "metadata"]
+  },
+  {
+    "concept": "DataHub",
+    "file": "data-quality-and-governance.md",
+    "section": "Major Catalogs",
+    "tags": ["catalog", "open-source", "tool"]
+  },
+  {
+    "concept": "PII handling",
+    "file": "data-quality-and-governance.md",
+    "section": "PII Handling and Privacy",
+    "tags": ["privacy", "compliance", "pii"]
+  },
+  {
+    "concept": "GDPR",
+    "file": "data-quality-and-governance.md",
+    "section": "Compliance Frameworks",
+    "tags": ["compliance", "privacy", "regulation"]
+  },
+  {
+    "concept": "Data masking",
+    "file": "data-quality-and-governance.md",
+    "section": "Protection Techniques",
+    "tags": ["privacy", "pii", "technique"]
+  },
+  {
+    "concept": "Feature stores",
+    "file": "data-for-ml.md",
+    "section": "Feature Stores",
+    "tags": ["ml", "features", "serving"]
+  },
+  {
+    "concept": "Feast",
+    "file": "data-for-ml.md",
+    "section": "Feature Store Platforms",
+    "tags": ["feature-store", "open-source", "tool"]
+  },
+  {
+    "concept": "Feature engineering patterns",
+    "file": "data-for-ml.md",
+    "section": "Feature Engineering Patterns",
+    "tags": ["ml", "features", "patterns"]
+  },
+  {
+    "concept": "DVC",
+    "file": "data-for-ml.md",
+    "section": "DVC (Data Version Control)",
+    "tags": ["versioning", "ml", "tool"]
+  },
+  {
+    "concept": "Hugging Face Datasets",
+    "file": "data-for-ml.md",
+    "section": "Hugging Face Datasets",
+    "tags": ["datasets", "ml", "tool"]
+  },
+  {
+    "concept": "LakeFS",
+    "file": "data-for-ml.md",
+    "section": "LakeFS",
+    "tags": ["versioning", "data-lake", "tool"]
+  },
+  {
+    "concept": "Data labeling",
+    "file": "data-for-ml.md",
+    "section": "Labeling Pipelines",
+    "tags": ["ml", "labeling", "annotation"]
+  },
+  {
+    "concept": "Active learning for labeling",
+    "file": "data-for-ml.md",
+    "section": "Active Learning for Labeling",
+    "tags": ["ml", "labeling", "efficiency"]
+  },
+  {
+    "concept": "Data-centric AI",
+    "file": "data-for-ml.md",
+    "section": "Data-Centric AI",
+    "tags": ["ml", "methodology", "data-quality"]
+  },
+  {
+    "concept": "Synthetic data generation",
+    "file": "data-for-ml.md",
+    "section": "Synthetic Data Generation",
+    "tags": ["ml", "data-augmentation", "privacy"]
+  },
+  {
+    "concept": "Data loading for training",
+    "file": "data-for-ml.md",
+    "section": "Data Loading for Training",
+    "tags": ["ml", "training", "performance"]
+  },
+  {
+    "concept": "Chunking strategies",
+    "file": "embeddings-and-indexing.md",
+    "section": "Chunking Strategies",
+    "tags": ["rag", "retrieval", "chunking"]
+  },
+  {
+    "concept": "Semantic chunking",
+    "file": "embeddings-and-indexing.md",
+    "section": "Advanced Strategies",
+    "tags": ["rag", "chunking", "embeddings"]
+  },
+  {
+    "concept": "Contextual retrieval",
+    "file": "embeddings-and-indexing.md",
+    "section": "Contextual Retrieval",
+    "tags": ["rag", "retrieval", "technique"]
+  },
+  {
+    "concept": "Embedding models",
+    "file": "embeddings-and-indexing.md",
+    "section": "Embedding Models",
+    "tags": ["embeddings", "models", "comparison"]
+  },
+  {
+    "concept": "Embedding pipeline engineering",
+    "file": "embeddings-and-indexing.md",
+    "section": "Embedding Pipeline Engineering",
+    "tags": ["embeddings", "pipeline", "optimization"]
+  },
+  {
+    "concept": "Vector index types",
+    "file": "embeddings-and-indexing.md",
+    "section": "Vector Index Types",
+    "tags": ["vector-search", "indexing", "algorithms"]
+  },
+  {
+    "concept": "HNSW",
+    "file": "embeddings-and-indexing.md",
+    "section": "HNSW (Hierarchical Navigable Small World)",
+    "tags": ["vector-search", "algorithm", "graph"]
+  },
+  {
+    "concept": "Product quantization",
+    "file": "embeddings-and-indexing.md",
+    "section": "Product Quantization (PQ)",
+    "tags": ["vector-search", "compression"]
+  },
+  {
+    "concept": "Vector databases",
+    "file": "embeddings-and-indexing.md",
+    "section": "Vector Databases",
+    "tags": ["vector-search", "database", "comparison"]
+  },
+  {
+    "concept": "Hybrid search",
+    "file": "embeddings-and-indexing.md",
+    "section": "Hybrid Search",
+    "tags": ["retrieval", "bm25", "dense-sparse"]
+  },
+  {
+    "concept": "Reciprocal Rank Fusion",
+    "file": "embeddings-and-indexing.md",
+    "section": "Hybrid Search",
+    "tags": ["retrieval", "fusion", "technique"]
+  },
+  {
+    "concept": "Incremental vector updates",
+    "file": "embeddings-and-indexing.md",
+    "section": "Incremental Updates",
+    "tags": ["vector-search", "maintenance", "freshness"]
+  },
+  {
+    "concept": "Document parsing",
+    "file": "embeddings-and-indexing.md",
+    "section": "Document Parsing",
+    "tags": ["rag", "ingestion", "parsing"]
+  }
+]

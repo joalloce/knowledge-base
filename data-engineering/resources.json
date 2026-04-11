@@ -1,0 +1,98 @@
+[
+  {
+    "name": "dbt Documentation",
+    "url": "https://docs.getdbt.com/",
+    "type": "documentation",
+    "description": "Official docs for dbt — the standard SQL transformation tool for ELT"
+  },
+  {
+    "name": "Apache Airflow Documentation",
+    "url": "https://airflow.apache.org/docs/",
+    "type": "documentation",
+    "description": "Official Airflow docs — orchestration concepts, operators, and deployment"
+  },
+  {
+    "name": "Dagster Documentation",
+    "url": "https://docs.dagster.io/",
+    "type": "documentation",
+    "description": "Official Dagster docs — asset-centric orchestration"
+  },
+  {
+    "name": "Apache Spark Documentation",
+    "url": "https://spark.apache.org/docs/latest/",
+    "type": "documentation",
+    "description": "Spark SQL, Structured Streaming, MLlib, and deployment guides"
+  },
+  {
+    "name": "DuckDB Documentation",
+    "url": "https://duckdb.org/docs/",
+    "type": "documentation",
+    "description": "SQL reference, Python API, and extension ecosystem for DuckDB"
+  },
+  {
+    "name": "Polars User Guide",
+    "url": "https://docs.pola.rs/",
+    "type": "documentation",
+    "description": "Official Polars docs — expressions, lazy evaluation, and performance"
+  },
+  {
+    "name": "Apache Flink Documentation",
+    "url": "https://nightlies.apache.org/flink/flink-docs-stable/",
+    "type": "documentation",
+    "description": "Stream processing, event time, state management, and Flink SQL"
+  },
+  {
+    "name": "Delta Lake Documentation",
+    "url": "https://docs.delta.io/",
+    "type": "documentation",
+    "description": "ACID transactions, time travel, and table management on data lakes"
+  },
+  {
+    "name": "Apache Iceberg Documentation",
+    "url": "https://iceberg.apache.org/docs/latest/",
+    "type": "documentation",
+    "description": "Table format spec, partition evolution, and engine integrations"
+  },
+  {
+    "name": "Great Expectations Documentation",
+    "url": "https://docs.greatexpectations.io/",
+    "type": "documentation",
+    "description": "Data validation framework — expectations, checkpoints, and data docs"
+  },
+  {
+    "name": "Feast Documentation",
+    "url": "https://docs.feast.dev/",
+    "type": "documentation",
+    "description": "Open-source feature store — offline/online serving, registries"
+  },
+  {
+    "name": "DVC Documentation",
+    "url": "https://dvc.org/doc",
+    "type": "documentation",
+    "description": "Data version control — tracking data, models, and ML pipelines"
+  },
+  {
+    "name": "OpenLineage Specification",
+    "url": "https://openlineage.io/",
+    "type": "standard",
+    "description": "Open standard for data lineage metadata collection and interoperability"
+  },
+  {
+    "name": "The Data Engineering Cookbook",
+    "url": "https://github.com/andkret/Cookbook",
+    "type": "guide",
+    "description": "Community-maintained guide covering data engineering concepts and tools"
+  },
+  {
+    "name": "Awesome Data Engineering",
+    "url": "https://github.com/igorbarinov/awesome-data-engineering",
+    "type": "curated-list",
+    "description": "Curated list of data engineering tools, frameworks, and resources"
+  },
+  {
+    "name": "MTEB Leaderboard",
+    "url": "https://huggingface.co/spaces/mteb/leaderboard",
+    "type": "benchmark",
+    "description": "Massive Text Embedding Benchmark — compare embedding models across tasks"
+  }
+]

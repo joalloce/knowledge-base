@@ -3,36 +3,90 @@
     "name": "arXiv cs.AI",
     "url": "https://arxiv.org/list/cs.AI/recent",
     "type": "papers",
-    "description": "Preprint server for AI research"
+    "description": "Preprint server for AI research — cs.CL for NLP, cs.LG for machine learning"
   },
   {
     "name": "Papers With Code",
     "url": "https://paperswithcode.com/",
     "type": "papers+code",
-    "description": "Research papers with implementation links and benchmarks"
+    "description": "Research papers with implementation links, benchmarks, and state-of-the-art tables"
   },
   {
     "name": "Hugging Face",
     "url": "https://huggingface.co/",
     "type": "models+datasets",
-    "description": "Open-source model and dataset hub"
+    "description": "Open-source model hub, datasets, spaces, and the transformers library"
   },
   {
     "name": "Anthropic Research",
     "url": "https://www.anthropic.com/research",
     "type": "blog/papers",
-    "description": "Research on AI safety and capabilities"
+    "description": "Research on AI safety, interpretability, and the Claude model family"
   },
   {
     "name": "Google DeepMind",
     "url": "https://deepmind.google/research/",
     "type": "blog/papers",
-    "description": "Frontier AI research"
+    "description": "Frontier AI research — Gemini, AlphaFold, scaling, safety"
   },
   {
     "name": "OpenAI Research",
     "url": "https://openai.com/research",
     "type": "blog/papers",
-    "description": "LLM and multimodal research"
+    "description": "GPT series, DALL-E, reasoning models, alignment research"
+  },
+  {
+    "name": "Meta AI Research (FAIR)",
+    "url": "https://ai.meta.com/research/",
+    "type": "blog/papers",
+    "description": "Llama models, open research on training, retrieval, and multimodal"
+  },
+  {
+    "name": "Lilian Weng's Blog",
+    "url": "https://lilianweng.github.io/",
+    "type": "blog",
+    "description": "Exceptionally clear technical deep dives on LLMs, agents, RAG, RLHF, and more"
+  },
+  {
+    "name": "The Illustrated Transformer (Jay Alammar)",
+    "url": "https://jalammar.github.io/illustrated-transformer/",
+    "type": "tutorial",
+    "description": "Visual walkthrough of the Transformer architecture"
+  },
+  {
+    "name": "Chip Huyen's Blog",
+    "url": "https://huyenchip.com/blog/",
+    "type": "blog",
+    "description": "ML systems, LLM deployment, evaluation, and practical AI engineering"
+  },
+  {
+    "name": "Sebastian Raschka's Blog",
+    "url": "https://sebastianraschka.com/blog/",
+    "type": "blog",
+    "description": "Deep dives on LLM training, fine-tuning, and practical ML research"
+  },
+  {
+    "name": "LMSYS Chatbot Arena",
+    "url": "https://chat.lmsys.org/",
+    "type": "benchmark",
+    "description": "Crowdsourced LLM evaluation via human preference — Elo-based leaderboard"
+  },
+  {
+    "name": "Hugging Face Open LLM Leaderboard",
+    "url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard",
+    "type": "benchmark",
+    "description": "Automated benchmark leaderboard for open-weight language models"
+  },
+  {
+    "name": "Transformer Circuits Thread (Anthropic)",
+    "url": "https://transformer-circuits.pub/",
+    "type": "research",
+    "description": "Mechanistic interpretability research — circuits, superposition, sparse autoencoders"
+  },
+  {
+    "name": "Distill.pub",
+    "url": "https://distill.pub/",
+    "type": "journal",
+    "description": "Interactive ML research articles with exceptional visualizations (archived but invaluable)"
   }
 ]

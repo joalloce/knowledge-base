@@ -1,1 +1,234 @@
-[]
+[
+  {
+    "title": "Attention Is All You Need",
+    "authors": ["Vaswani", "Shazeer", "Parmar", "Uszkoreit", "Jones", "Gomez", "Kaiser", "Polosukhin"],
+    "year": 2017,
+    "tags": ["transformer", "attention", "architecture"],
+    "referenced_in": ["pytorch-basics.md", "huggingface-ecosystem.md"],
+    "url": "https://arxiv.org/abs/1706.03762"
+  },
+  {
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+    "authors": ["Devlin", "Chang", "Lee", "Toutanova"],
+    "year": 2018,
+    "tags": ["bert", "pretraining", "masked-lm"],
+    "referenced_in": ["huggingface-ecosystem.md"],
+    "url": "https://arxiv.org/abs/1810.04805"
+  },
+  {
+    "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+    "authors": ["Reimers", "Gurevych"],
+    "year": 2019,
+    "tags": ["embeddings", "sentence-transformers", "siamese"],
+    "referenced_in": ["embeddings-in-practice.md", "rag-implementation.md"],
+    "url": "https://arxiv.org/abs/1908.10084"
+  },
+  {
+    "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+    "authors": ["Karpukhin", "Oğuz", "Min", "Lewis", "Wu", "Edunov", "Chen", "Yih"],
+    "year": 2020,
+    "tags": ["dpr", "retrieval", "question-answering"],
+    "referenced_in": ["rag-implementation.md", "embeddings-in-practice.md"],
+    "url": "https://arxiv.org/abs/2004.04906"
+  },
+  {
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "authors": ["Lewis", "Perez", "Piktus", "Petroni", "Karpukhin", "Goyal", "Küttler", "Lewis", "Yih", "Rocktäschel", "Riedel", "Kiela"],
+    "year": 2020,
+    "tags": ["rag", "retrieval", "generation"],
+    "referenced_in": ["rag-implementation.md"],
+    "url": "https://arxiv.org/abs/2005.11401"
+  },
+  {
+    "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+    "authors": ["Hu", "Shen", "Wallis", "Allen-Zhu", "Li", "Wang", "Wang", "Chen"],
+    "year": 2021,
+    "tags": ["lora", "peft", "fine-tuning"],
+    "referenced_in": ["huggingface-ecosystem.md"],
+    "url": "https://arxiv.org/abs/2106.09685"
+  },
+  {
+    "title": "Decoupled Weight Decay Regularization",
+    "authors": ["Loshchilov", "Hutter"],
+    "year": 2019,
+    "tags": ["adamw", "optimizer", "weight-decay"],
+    "referenced_in": ["pytorch-basics.md", "llm-apis.md"],
+    "url": "https://arxiv.org/abs/1711.05101"
+  },
+  {
+    "title": "Adam: A Method for Stochastic Optimization",
+    "authors": ["Kingma", "Ba"],
+    "year": 2014,
+    "tags": ["adam", "optimizer", "training"],
+    "referenced_in": ["pytorch-basics.md"],
+    "url": "https://arxiv.org/abs/1412.6980"
+  },
+  {
+    "title": "Dropout: A Simple Way to Prevent Neural Networks from Overfitting",
+    "authors": ["Srivastava", "Hinton", "Krizhevsky", "Sutskever", "Salakhutdinov"],
+    "year": 2014,
+    "tags": ["dropout", "regularization"],
+    "referenced_in": ["pytorch-basics.md"],
+    "url": "https://jmlr.org/papers/v15/srivastava14a.html"
+  },
+  {
+    "title": "Layer Normalization",
+    "authors": ["Ba", "Kiros", "Hinton"],
+    "year": 2016,
+    "tags": ["layer-norm", "normalization"],
+    "referenced_in": ["pytorch-basics.md"],
+    "url": "https://arxiv.org/abs/1607.06450"
+  },
+  {
+    "title": "Mixed Precision Training",
+    "authors": ["Micikevicius", "Narang", "Alben", "Diamos", "Elsen", "Garcia", "Ginsburg", "Houston", "Kuchaiev", "Venkatesh", "Wu"],
+    "year": 2017,
+    "tags": ["mixed-precision", "float16", "training"],
+    "referenced_in": ["pytorch-basics.md"],
+    "url": "https://arxiv.org/abs/1710.03740"
+  },
+  {
+    "title": "Delving Deep into Rectifiers: Surpassing Human-Level Performance on ImageNet Classification",
+    "authors": ["He", "Zhang", "Ren", "Sun"],
+    "year": 2015,
+    "tags": ["he-init", "relu", "initialization"],
+    "referenced_in": ["numpy-essentials.md"],
+    "url": "https://arxiv.org/abs/1502.01852"
+  },
+  {
+    "title": "Understanding the difficulty of training deep feedforward neural networks",
+    "authors": ["Glorot", "Bengio"],
+    "year": 2010,
+    "tags": ["xavier-init", "glorot", "initialization"],
+    "referenced_in": ["numpy-essentials.md"],
+    "url": "https://proceedings.mlr.press/v9/glorot10a.html"
+  },
+  {
+    "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+    "authors": ["Dettmers", "Pagnoni", "Holtzman", "Zettlemoyer"],
+    "year": 2023,
+    "tags": ["qlora", "quantization", "4bit", "nf4"],
+    "referenced_in": ["huggingface-ecosystem.md"],
+    "url": "https://arxiv.org/abs/2305.14314"
+  },
+  {
+    "title": "BGE: Making Text Embeddings by Self-Knowledge Distillation",
+    "authors": ["Xiao", "Liu", "Zhang", "Muennighoff"],
+    "year": 2023,
+    "tags": ["bge", "embeddings", "distillation"],
+    "referenced_in": ["embeddings-in-practice.md", "rag-implementation.md"],
+    "url": "https://arxiv.org/abs/2309.07597"
+  },
+  {
+    "title": "MTEB: Massive Text Embedding Benchmark",
+    "authors": ["Muennighoff", "Tazi", "Magne", "Reimers"],
+    "year": 2022,
+    "tags": ["mteb", "benchmark", "embeddings"],
+    "referenced_in": ["embeddings-in-practice.md"],
+    "url": "https://arxiv.org/abs/2210.07316"
+  },
+  {
+    "title": "Matryoshka Representation Learning",
+    "authors": ["Kusupati", "Bhatt", "Rege", "Wallingford", "Sinha", "Ramanujan", "Howard-Snyder", "Chen", "Kakade", "Jain", "Farhadi"],
+    "year": 2022,
+    "tags": ["matryoshka", "embeddings", "dimensionality"],
+    "referenced_in": ["embeddings-in-practice.md"],
+    "url": "https://arxiv.org/abs/2205.13147"
+  },
+  {
+    "title": "Okapi at TREC-3 (BM25)",
+    "authors": ["Robertson", "Walker", "Jones", "Hancock-Beaulieu", "Gatford"],
+    "year": 1994,
+    "tags": ["bm25", "retrieval", "lexical"],
+    "referenced_in": ["rag-implementation.md"],
+    "url": "https://trec.nist.gov/pubs/trec3/t3_proceedings.html"
+  },
+  {
+    "title": "Passage Re-ranking with BERT",
+    "authors": ["Nogueira", "Cho"],
+    "year": 2019,
+    "tags": ["reranking", "cross-encoder", "bert"],
+    "referenced_in": ["rag-implementation.md"],
+    "url": "https://arxiv.org/abs/1901.04085"
+  },
+  {
+    "title": "Ragas: Automated Evaluation of Retrieval Augmented Generation",
+    "authors": ["Es", "James", "Espinosa-Anke", "Schockaert"],
+    "year": 2023,
+    "tags": ["ragas", "rag", "evaluation"],
+    "referenced_in": ["rag-implementation.md"],
+    "url": "https://arxiv.org/abs/2309.15217"
+  },
+  {
+    "title": "Visualizing Data using t-SNE",
+    "authors": ["van der Maaten", "Hinton"],
+    "year": 2008,
+    "tags": ["tsne", "visualization", "dimensionality-reduction"],
+    "referenced_in": ["embeddings-in-practice.md"],
+    "url": "https://jmlr.org/papers/v9/vandermaaten08a.html"
+  },
+  {
+    "title": "UMAP: Uniform Manifold Approximation and Projection for Dimension Reduction",
+    "authors": ["McInnes", "Healy", "Melville"],
+    "year": 2018,
+    "tags": ["umap", "visualization", "dimensionality-reduction"],
+    "referenced_in": ["embeddings-in-practice.md"],
+    "url": "https://arxiv.org/abs/1802.03426"
+  },
+  {
+    "title": "HDBSCAN: Hierarchical Density Based Clustering",
+    "authors": ["Campello", "Moulavi", "Sander"],
+    "year": 2013,
+    "tags": ["hdbscan", "clustering", "density-based"],
+    "referenced_in": ["embeddings-in-practice.md"],
+    "url": "https://link.springer.com/chapter/10.1007/978-3-642-37456-2_14"
+  },
+  {
+    "title": "BERTopic: Neural topic modeling with a class-based TF-IDF procedure",
+    "authors": ["Grootendorst"],
+    "year": 2022,
+    "tags": ["bertopic", "topic-modeling", "clustering"],
+    "referenced_in": ["embeddings-in-practice.md"],
+    "url": "https://arxiv.org/abs/2203.05794"
+  },
+  {
+    "title": "Billion-scale similarity search with GPUs (FAISS)",
+    "authors": ["Johnson", "Douze", "Jégou"],
+    "year": 2017,
+    "tags": ["faiss", "ann", "similarity-search"],
+    "referenced_in": ["embeddings-in-practice.md"],
+    "url": "https://arxiv.org/abs/1702.08734"
+  },
+  {
+    "title": "Efficient and robust approximate nearest neighbor search using Hierarchical Navigable Small World graphs",
+    "authors": ["Malkov", "Yashunin"],
+    "year": 2016,
+    "tags": ["hnsw", "ann", "graph"],
+    "referenced_in": ["embeddings-in-practice.md"],
+    "url": "https://arxiv.org/abs/1603.09320"
+  },
+  {
+    "title": "Llama 3: A Herd of Models",
+    "authors": ["Meta AI"],
+    "year": 2024,
+    "tags": ["llama", "llm", "open-source"],
+    "referenced_in": ["huggingface-ecosystem.md", "llm-apis.md"],
+    "url": "https://arxiv.org/abs/2407.21783"
+  },
+  {
+    "title": "SentencePiece: A simple and language independent subword tokenizer",
+    "authors": ["Kudo", "Richardson"],
+    "year": 2018,
+    "tags": ["sentencepiece", "tokenization", "bpe"],
+    "referenced_in": ["huggingface-ecosystem.md"],
+    "url": "https://arxiv.org/abs/1808.06226"
+  },
+  {
+    "title": "Neural Machine Translation of Rare Words with Subword Units (BPE)",
+    "authors": ["Sennrich", "Haddow", "Birch"],
+    "year": 2016,
+    "tags": ["bpe", "tokenization", "subword"],
+    "referenced_in": ["huggingface-ecosystem.md"],
+    "url": "https://arxiv.org/abs/1508.07909"
+  }
+]

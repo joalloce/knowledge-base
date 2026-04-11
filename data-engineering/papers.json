@@ -1,1 +1,116 @@
-[]
+[
+  {
+    "title": "Resilient Distributed Datasets: A Fault-Tolerant Abstraction for In-Memory Cluster Computing",
+    "authors": ["Matei Zaharia", "Mosharaf Chowdhury", "Tathagata Das", "Ankur Dave", "Justin Ma", "Murphy McCauley", "Michael J. Franklin", "Scott Shenker", "Ion Stoica"],
+    "year": 2012,
+    "tags": ["spark", "distributed-computing", "rdd"],
+    "referenced_in": ["processing-frameworks.md"],
+    "url": "https://www.usenix.org/conference/nsdi12/technical-sessions/presentation/zaharia"
+  },
+  {
+    "title": "Spark SQL: Relational Data Processing in Spark",
+    "authors": ["Michael Armbrust", "Reynold S. Xin", "Cheng Lian", "Yin Huai", "Davies Liu", "Joseph K. Bradley", "Xiangrui Meng", "Tomer Kaftan", "Michael J. Franklin", "Ali Ghodsi", "Matei Zaharia"],
+    "year": 2015,
+    "tags": ["spark", "sql", "catalyst", "query-optimization"],
+    "referenced_in": ["processing-frameworks.md"]
+  },
+  {
+    "title": "The Dataflow Model: A Practical Approach to Balancing Correctness, Latency, and Cost in Massive-Scale, Unbounded, Out-of-Order Data Processing",
+    "authors": ["Tyler Akidau", "Robert Bradshaw", "Craig Chambers", "Slava Chernyak", "Rafael J. Fernández-Moctezuma", "Reuven Lax", "Sam McVeety", "Daniel Mills", "Frances Perry", "Eric Schmidt", "Sam Whittle"],
+    "year": 2015,
+    "tags": ["streaming", "dataflow", "batch", "google"],
+    "referenced_in": ["data-pipelines.md", "processing-frameworks.md"]
+  },
+  {
+    "title": "Apache Flink: Stream and Batch Processing in a Single Engine",
+    "authors": ["Paris Carbone", "Asterios Katsifodimos", "Stephan Ewen", "Volker Markl", "Seif Haridi", "Kostas Tzoumas"],
+    "year": 2015,
+    "tags": ["flink", "streaming", "batch", "unified"],
+    "referenced_in": ["processing-frameworks.md"]
+  },
+  {
+    "title": "Delta Lake: High-Performance ACID Table Storage over Cloud Object Stores",
+    "authors": ["Michael Armbrust", "Tathagata Das", "Liwen Sun", "Burak Yavuz", "Shixiong Zhu", "Mukul Murthy", "Joseph Torres", "Herman van Hovell", "Adrian Ionescu", "Alicja Łuszczak", "Michał Szafrański", "Xiao Li", "Takuya Ueshin", "Mostafa Mokhtar", "Peter Boncz", "Ali Ghodsi", "Sameer Paranjpye", "Pieter Senster", "Reynold Xin", "Matei Zaharia"],
+    "year": 2020,
+    "tags": ["delta-lake", "acid", "lakehouse", "table-format"],
+    "referenced_in": ["storage-and-formats.md"]
+  },
+  {
+    "title": "Lakehouse: A New Generation of Open Platforms that Unify Data Warehousing and Advanced Analytics",
+    "authors": ["Michael Armbrust", "Ali Ghodsi", "Reynold Xin", "Matei Zaharia"],
+    "year": 2021,
+    "tags": ["lakehouse", "architecture", "databricks"],
+    "referenced_in": ["storage-and-formats.md"]
+  },
+  {
+    "title": "Apache Iceberg: An Open Table Format for Huge Analytic Datasets",
+    "authors": ["Ryan Blue", "Daniel Weeks", "Owen O'Malley"],
+    "year": 2020,
+    "tags": ["iceberg", "table-format", "data-lake"],
+    "referenced_in": ["storage-and-formats.md"]
+  },
+  {
+    "title": "Kafka: A Distributed Messaging System for Log Processing",
+    "authors": ["Jay Kreps", "Neha Narkhede", "Jun Rao"],
+    "year": 2011,
+    "tags": ["kafka", "streaming", "messaging"],
+    "referenced_in": ["data-pipelines.md", "processing-frameworks.md"]
+  },
+  {
+    "title": "DuckDB: An Embeddable Analytical Database",
+    "authors": ["Mark Raasveldt", "Hannes Mühleisen"],
+    "year": 2019,
+    "tags": ["duckdb", "analytical", "embedded", "sql"],
+    "referenced_in": ["processing-frameworks.md"],
+    "url": "https://www.cidrdb.org/cidr2020/papers/p29-raasveldt-cidr20.pdf"
+  },
+  {
+    "title": "Efficient Estimation of Word Representations in Vector Space",
+    "authors": ["Tomas Mikolov", "Kai Chen", "Greg Corrado", "Jeffrey Dean"],
+    "year": 2013,
+    "tags": ["word2vec", "embeddings", "representation-learning"],
+    "referenced_in": ["embeddings-and-indexing.md"]
+  },
+  {
+    "title": "Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs",
+    "authors": ["Yu A. Malkov", "D. A. Yashunin"],
+    "year": 2018,
+    "tags": ["hnsw", "approximate-nearest-neighbor", "vector-search"],
+    "referenced_in": ["embeddings-and-indexing.md"]
+  },
+  {
+    "title": "Product Quantization for Nearest Neighbor Search",
+    "authors": ["Hervé Jégou", "Matthijs Douze", "Cordelia Schmid"],
+    "year": 2011,
+    "tags": ["product-quantization", "vector-search", "compression"],
+    "referenced_in": ["embeddings-and-indexing.md"]
+  },
+  {
+    "title": "Milvus: A Purpose-Built Vector Data Management System",
+    "authors": ["Jianguo Wang", "Xiaomeng Yi", "Rentong Guo", "Hai Jin", "Peng Xu", "Shengjun Li", "Xiangyu Wang", "Xiangzhou Guo", "Chengming Li", "Xiaohai Xu", "Kun Yu", "Yuxing Yuan", "Yinghao Zou", "Jiquan Long", "Yudong Cai", "Zhenxiang Li", "Zhifeng Zhang", "Yihua Mo", "Jun Gu", "Ruiqi Jiang", "Yi Zeng", "Chao Liu"],
+    "year": 2021,
+    "tags": ["milvus", "vector-database", "similarity-search"],
+    "referenced_in": ["embeddings-and-indexing.md"]
+  },
+  {
+    "title": "Data Management for Machine Learning: A Survey",
+    "authors": ["Nezihe Merve Gürel", "Kexin Rong", "Peter Bailis"],
+    "year": 2021,
+    "tags": ["data-management", "ml", "survey", "feature-stores"],
+    "referenced_in": ["data-for-ml.md"]
+  },
+  {
+    "title": "Confident Learning: Estimating Uncertainty in Dataset Labels",
+    "authors": ["Curtis G. Northcutt", "Lu Jiang", "Isaac L. Chuang"],
+    "year": 2021,
+    "tags": ["label-quality", "data-centric", "confident-learning"],
+    "referenced_in": ["data-for-ml.md"]
+  },
+  {
+    "title": "A Survey on Data Collection for Machine Learning: A Big Data - AI Integration Perspective",
+    "authors": ["Yuji Roh", "Geon Heo", "Steven Euijong Whang"],
+    "year": 2019,
+    "tags": ["data-collection", "ml", "survey", "labeling"],
+    "referenced_in": ["data-for-ml.md"]
+  }
+]

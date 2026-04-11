@@ -1,0 +1,50 @@
+[
+  {
+    "name": "3Blue1Brown: Probability",
+    "url": "https://www.3blue1brown.com/topics/probability",
+    "type": "video-series",
+    "description": "Visual explanations of Bayes' theorem, distributions, and central limit theorem"
+  },
+  {
+    "name": "StatQuest with Josh Starmer",
+    "url": "https://www.youtube.com/c/joshstarmer",
+    "type": "video-series",
+    "description": "Clear, step-by-step explanations of statistics and ML concepts"
+  },
+  {
+    "name": "MIT 6.041 Probabilistic Systems Analysis",
+    "url": "https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/",
+    "type": "course",
+    "description": "MIT OCW probability course — foundational theory with applications"
+  },
+  {
+    "name": "Information Theory, Inference, and Learning Algorithms (David MacKay)",
+    "url": "https://www.inference.org.uk/itprnn/book.html",
+    "type": "textbook",
+    "description": "Free textbook connecting information theory, Bayesian inference, and ML"
+  },
+  {
+    "name": "Seeing Theory",
+    "url": "https://seeing-theory.brown.edu/",
+    "type": "interactive",
+    "description": "Interactive visualizations of probability and statistics concepts"
+  },
+  {
+    "name": "SciPy Statistics Documentation",
+    "url": "https://docs.scipy.org/doc/scipy/reference/stats.html",
+    "type": "documentation",
+    "description": "SciPy's stats module — distributions, hypothesis tests, descriptive statistics"
+  },
+  {
+    "name": "PyTorch Distributions",
+    "url": "https://pytorch.org/docs/stable/distributions.html",
+    "type": "documentation",
+    "description": "Parameterized probability distributions with reparameterized sampling in PyTorch"
+  },
+  {
+    "name": "Hugging Face Text Generation Inference Docs",
+    "url": "https://huggingface.co/docs/text-generation-inference/",
+    "type": "documentation",
+    "description": "Production serving docs covering decoding strategies (temperature, top-k, top-p)"
+  }
+]

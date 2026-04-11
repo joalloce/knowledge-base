@@ -1,1 +1,111 @@
-[]
+[
+  {
+    "title": "A Mathematical Theory of Communication",
+    "authors": ["Claude E. Shannon"],
+    "year": 1948,
+    "tags": ["information-theory", "entropy", "foundational"],
+    "referenced_in": ["information-theory.md"]
+  },
+  {
+    "title": "The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks",
+    "authors": ["Jonathan Frankle", "Michael Carlin"],
+    "year": 2019,
+    "tags": ["sparsity", "pruning", "training"],
+    "referenced_in": ["norms-and-distances.md"],
+    "url": "https://arxiv.org/abs/1803.03635"
+  },
+  {
+    "title": "Auto-Encoding Variational Bayes",
+    "authors": ["Diederik P. Kingma", "Max Welling"],
+    "year": 2013,
+    "tags": ["vae", "kl-divergence", "reparameterization", "generative"],
+    "referenced_in": ["information-theory.md", "distributions.md"],
+    "url": "https://arxiv.org/abs/1312.6114"
+  },
+  {
+    "title": "Generative Adversarial Nets",
+    "authors": ["Ian J. Goodfellow", "Jean Pouget-Abadie", "Mehdi Mirza", "Bing Xu", "David Warde-Farley", "Sherjil Ozair", "Aaron Courville", "Yoshua Bengio"],
+    "year": 2014,
+    "tags": ["gan", "jensen-shannon", "generative"],
+    "referenced_in": ["information-theory.md"],
+    "url": "https://arxiv.org/abs/1406.2661"
+  },
+  {
+    "title": "Wasserstein GAN",
+    "authors": ["Martin Arjovsky", "Soumith Chintala", "Léon Bottou"],
+    "year": 2017,
+    "tags": ["wgan", "wasserstein-distance", "earth-mover"],
+    "referenced_in": ["information-theory.md"],
+    "url": "https://arxiv.org/abs/1701.07875"
+  },
+  {
+    "title": "Distilling the Knowledge in a Neural Network",
+    "authors": ["Geoffrey Hinton", "Oriol Vinyals", "Jeff Dean"],
+    "year": 2015,
+    "tags": ["distillation", "kl-divergence", "compression"],
+    "referenced_in": ["information-theory.md"],
+    "url": "https://arxiv.org/abs/1503.02531"
+  },
+  {
+    "title": "The Curious Case of Neural Text Degeneration",
+    "authors": ["Ari Holtzman", "Jan Buys", "Li Du", "Maxwell Forbes", "Yejin Choi"],
+    "year": 2020,
+    "tags": ["nucleus-sampling", "top-p", "text-generation", "decoding"],
+    "referenced_in": ["sampling-and-decoding.md"],
+    "url": "https://arxiv.org/abs/1904.09751"
+  },
+  {
+    "title": "BLEU: A Method for Automatic Evaluation of Machine Translation",
+    "authors": ["Kishore Papineni", "Salim Roukos", "Todd Ward", "Wei-Jing Zhu"],
+    "year": 2002,
+    "tags": ["bleu", "evaluation", "translation"],
+    "referenced_in": ["evaluation-metrics.md"]
+  },
+  {
+    "title": "ROUGE: A Package for Automatic Evaluation of Summaries",
+    "authors": ["Chin-Yew Lin"],
+    "year": 2004,
+    "tags": ["rouge", "evaluation", "summarization"],
+    "referenced_in": ["evaluation-metrics.md"]
+  },
+  {
+    "title": "BERTScore: Evaluating Text Generation with BERT",
+    "authors": ["Tianyi Zhang", "Varsha Kishore", "Felix Wu", "Kilian Q. Weinberger", "Yoav Artzi"],
+    "year": 2020,
+    "tags": ["bertscore", "evaluation", "semantic-similarity"],
+    "referenced_in": ["evaluation-metrics.md"],
+    "url": "https://arxiv.org/abs/1904.09675"
+  },
+  {
+    "title": "Reconciling Modern Machine Learning Practice and the Bias-Variance Trade-Off",
+    "authors": ["Mikhail Belkin", "Daniel Hsu", "Siyuan Ma", "Soumik Mandal"],
+    "year": 2019,
+    "tags": ["double-descent", "bias-variance", "overparameterization"],
+    "referenced_in": ["statistical-estimation.md"],
+    "url": "https://arxiv.org/abs/1812.11118"
+  },
+  {
+    "title": "Overcoming Catastrophic Forgetting in Neural Networks (EWC)",
+    "authors": ["James Kirkpatrick", "Razvan Pascanu", "Neil Rabinowitz", "Joel Veness", "Guillaume Desjardins", "Andrei A. Rusu", "Kieran Milan", "John Quan", "Tiago Ramalho", "Agnieszka Grabska-Barwinska", "Demis Hassabis", "Claudia Clopath", "Dharshan Kumaran", "Raia Hadsell"],
+    "year": 2017,
+    "tags": ["ewc", "fisher-information", "continual-learning"],
+    "referenced_in": ["statistical-estimation.md"],
+    "url": "https://arxiv.org/abs/1612.00796"
+  },
+  {
+    "title": "Fast Inference from Transformers via Speculative Decoding",
+    "authors": ["Yaniv Leviathan", "Matan Kalman", "Yossi Matias"],
+    "year": 2023,
+    "tags": ["speculative-decoding", "inference", "speedup"],
+    "referenced_in": ["sampling-and-decoding.md"],
+    "url": "https://arxiv.org/abs/2211.17192"
+  },
+  {
+    "title": "On Calibration of Modern Neural Networks",
+    "authors": ["Chuan Guo", "Geoff Pleiss", "Yu Sun", "Kilian Q. Weinberger"],
+    "year": 2017,
+    "tags": ["calibration", "temperature-scaling", "confidence"],
+    "referenced_in": ["evaluation-metrics.md"],
+    "url": "https://arxiv.org/abs/1706.04599"
+  }
+]

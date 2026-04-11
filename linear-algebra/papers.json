@@ -1,1 +1,73 @@
-[]
+[
+  {
+    "title": "Introduction to Linear Algebra",
+    "authors": ["Gilbert Strang"],
+    "year": 2016,
+    "tags": ["textbook", "fundamentals", "reference"],
+    "referenced_in": ["vectors-and-spaces.md", "matrices-and-operations.md", "eigenvalues-and-eigenvectors.md", "matrix-decomposition.md"]
+  },
+  {
+    "title": "Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix Decompositions",
+    "authors": ["Nathan Halko", "Per-Gunnar Martinsson", "Joel A. Tropp"],
+    "year": 2011,
+    "tags": ["randomized-svd", "low-rank", "algorithms"],
+    "referenced_in": ["matrix-decomposition.md", "eigenvalues-and-eigenvectors.md"],
+    "url": "https://arxiv.org/abs/0909.4061"
+  },
+  {
+    "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+    "authors": ["Edward J. Hu", "Yelong Shen", "Phillip Wallis", "Zeyuan Allen-Zhu", "Yuanzhi Li", "Shean Wang", "Lu Wang", "Weizhu Chen"],
+    "year": 2021,
+    "tags": ["lora", "fine-tuning", "low-rank", "transformers"],
+    "referenced_in": ["matrix-decomposition.md", "matrices-and-operations.md", "vectors-and-spaces.md"],
+    "url": "https://arxiv.org/abs/2106.09685"
+  },
+  {
+    "title": "Attention Is All You Need",
+    "authors": ["Ashish Vaswani", "Noam Shazeer", "Niki Parmar", "Jakob Uszkoreit", "Llion Jones", "Aidan N. Gomez", "Łukasz Kaiser", "Illia Polosukhin"],
+    "year": 2017,
+    "tags": ["transformer", "attention", "dot-product", "matrix-multiplication"],
+    "referenced_in": ["dot-product-and-similarity.md", "matrices-and-operations.md"],
+    "url": "https://arxiv.org/abs/1706.03762"
+  },
+  {
+    "title": "Exact Solutions to the Nonlinear Dynamics of Learning in Deep Linear Neural Networks",
+    "authors": ["Andrew M. Saxe", "James L. McClelland", "Surya Ganguli"],
+    "year": 2014,
+    "tags": ["deep-learning", "eigenvalues", "training-dynamics"],
+    "referenced_in": ["eigenvalues-and-eigenvectors.md"],
+    "url": "https://arxiv.org/abs/1312.6120"
+  },
+  {
+    "title": "Understanding the Difficulty of Training Deep Feedforward Neural Networks",
+    "authors": ["Xavier Glorot", "Yoshua Bengio"],
+    "year": 2010,
+    "tags": ["initialization", "xavier", "training", "gradients"],
+    "referenced_in": ["norms-and-distances.md", "dot-product-and-similarity.md"],
+    "url": "https://proceedings.mlr.press/v9/glorot10a.html"
+  },
+  {
+    "title": "Spectral Normalization for Generative Adversarial Networks",
+    "authors": ["Takeru Miyato", "Toshiki Kataoka", "Masanori Koyama", "Yuichi Yoshida"],
+    "year": 2018,
+    "tags": ["spectral-norm", "gan", "lipschitz", "regularization"],
+    "referenced_in": ["norms-and-distances.md"],
+    "url": "https://arxiv.org/abs/1802.05957"
+  },
+  {
+    "title": "RoFormer: Enhanced Transformer with Rotary Position Embedding",
+    "authors": ["Jianlin Su", "Yu Lu", "Shengfeng Pan", "Ahmed Murtadha", "Bo Wen", "Yunfeng Liu"],
+    "year": 2021,
+    "tags": ["rope", "positional-encoding", "rotation", "orthogonal"],
+    "referenced_in": ["dot-product-and-similarity.md"],
+    "url": "https://arxiv.org/abs/2104.09864"
+  },
+  {
+    "title": "A Tutorial on Principal Component Analysis",
+    "authors": ["Jonathon Shlens"],
+    "year": 2014,
+    "tags": ["pca", "tutorial", "eigenvalues", "dimensionality-reduction"],
+    "referenced_in": ["eigenvalues-and-eigenvectors.md"],
+    "url": "https://arxiv.org/abs/1404.1100"
+  }
+]

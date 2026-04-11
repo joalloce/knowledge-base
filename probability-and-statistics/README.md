@@ -10,14 +10,16 @@ The mathematical framework behind how models learn, make predictions, and are ev
 - **Evaluation metrics** (precision, recall, F1, perplexity) are statistical measures
 - **Training** is maximum likelihood estimation at scale
 
-## Sub-topics to Cover
+## Sub-Topics
 
-- [Probability Basics](probability-basics.md) — sample spaces, conditional probability, independence, Bayes' theorem
-- [Distributions](distributions.md) — normal, Bernoulli, categorical, softmax as distribution, sampling
-- [Information Theory](information-theory.md) — entropy, cross-entropy, KL divergence (connects to loss functions and RLHF)
-- [Statistical Estimation](statistical-estimation.md) — MLE, MAP, expectation, variance, bias
-- [Sampling and Decoding](sampling-and-decoding.md) — temperature, top-k, top-p, nucleus sampling, beam search (LLM generation)
-- [Evaluation Metrics](evaluation-metrics.md) — accuracy, precision, recall, F1, perplexity, BLEU, ROUGE
+| File | Description |
+|------|-------------|
+| `probability-basics.md` | Sample spaces, conditional probability, Bayes' theorem, random variables, expectation, variance, CLT |
+| `distributions.md` | Normal, Bernoulli, categorical, Beta, Dirichlet, softmax, reparameterization trick, Gumbel-Softmax |
+| `information-theory.md` | Entropy, cross-entropy, KL divergence, mutual information, JS divergence, Wasserstein distance |
+| `statistical-estimation.md` | MLE, MAP, bias-variance tradeoff, double descent, Fisher information, EM algorithm |
+| `sampling-and-decoding.md` | Temperature, top-k, top-p, min-p, beam search, speculative decoding, constrained decoding |
+| `evaluation-metrics.md` | Precision, recall, F1, ROC/AUC, perplexity, BLEU, ROUGE, retrieval metrics, calibration |
 
 ## AI Connections
 

@@ -10,14 +10,16 @@ The mathematical foundation behind neural networks, embeddings, attention mechan
 - **Dimensionality reduction** (PCA, SVD) compresses data while preserving structure
 - **Training** (backpropagation) is computing gradients through matrix operations
 
-## Sub-topics to Cover
+## Sub-Topics
 
-- [Vectors and Spaces](vectors-and-spaces.md) — vectors, basis, span, linear independence, vector spaces, subspaces
-- [Matrices and Operations](matrices-and-operations.md) — matrix multiplication, transpose, inverse, rank, determinant
-- [Dot Product and Similarity](dot-product-and-similarity.md) — dot product, cosine similarity, projections, orthogonality (directly connects to embeddings)
-- [Eigenvalues and Eigenvectors](eigenvalues-and-eigenvectors.md) — decomposition, PCA, spectral methods
-- [Matrix Decomposition](matrix-decomposition.md) — SVD, LU, QR, low-rank approximation (connects to LoRA)
-- [Norms and Distances](norms-and-distances.md) — L1, L2, Frobenius norm, distance metrics
+| File | Description |
+|------|-------------|
+| `vectors-and-spaces.md` | Vectors, basis, span, linear independence, vector spaces, subspaces, change of basis |
+| `matrices-and-operations.md` | Matrix multiplication, transpose, inverse, rank, determinant, trace, special matrices |
+| `dot-product-and-similarity.md` | Dot product, cosine similarity, projections, orthogonality, similarity metrics |
+| `eigenvalues-and-eigenvectors.md` | Eigendecomposition, PCA, spectral methods, eigenvalues in training |
+| `matrix-decomposition.md` | SVD, LU, QR, Cholesky, NMF, low-rank approximation, LoRA |
+| `norms-and-distances.md` | L1/L2/L∞ norms, Frobenius/spectral norms, distance metrics, regularization, gradient clipping |
 
 ## AI Connections
 

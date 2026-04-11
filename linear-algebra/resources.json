@@ -1,0 +1,44 @@
+[
+  {
+    "name": "3Blue1Brown: Essence of Linear Algebra",
+    "url": "https://www.3blue1brown.com/topics/linear-algebra",
+    "type": "video-series",
+    "description": "Visual, intuitive explanations of vectors, linear transformations, eigenvalues, and more"
+  },
+  {
+    "name": "MIT 18.06 Linear Algebra (Gilbert Strang)",
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/",
+    "type": "course",
+    "description": "MIT OpenCourseWare — the canonical linear algebra course covering all fundamentals"
+  },
+  {
+    "name": "Linear Algebra Done Right (Sheldon Axler)",
+    "url": "https://linear.axler.net/",
+    "type": "textbook",
+    "description": "Determinant-free approach to linear algebra; good for deeper theoretical understanding"
+  },
+  {
+    "name": "NumPy Linear Algebra Documentation",
+    "url": "https://numpy.org/doc/stable/reference/routines.linalg.html",
+    "type": "documentation",
+    "description": "NumPy's linalg module — SVD, eigendecomposition, norms, solvers"
+  },
+  {
+    "name": "PyTorch Linalg Documentation",
+    "url": "https://pytorch.org/docs/stable/linalg.html",
+    "type": "documentation",
+    "description": "GPU-accelerated linear algebra operations in PyTorch"
+  },
+  {
+    "name": "Immersive Linear Algebra",
+    "url": "http://immersivemath.com/ila/index.html",
+    "type": "interactive-textbook",
+    "description": "Free online textbook with interactive 3D visualizations"
+  },
+  {
+    "name": "Matrix Calculus for Deep Learning",
+    "url": "https://explained.ai/matrix-calculus/",
+    "type": "guide",
+    "description": "Practical guide to matrix calculus as used in deep learning (Parr & Howard)"
+  }
+]

@@ -1,0 +1,176 @@
+[
+  {
+    "name": "NumPy Documentation",
+    "url": "https://numpy.org/doc/stable/",
+    "type": "documentation",
+    "description": "Official NumPy reference with user guide, API docs, and tutorials."
+  },
+  {
+    "name": "PyTorch Documentation",
+    "url": "https://pytorch.org/docs/stable/",
+    "type": "documentation",
+    "description": "Official PyTorch docs including tensor operations, nn.Module, autograd, and distributed training."
+  },
+  {
+    "name": "PyTorch Tutorials",
+    "url": "https://pytorch.org/tutorials/",
+    "type": "tutorial",
+    "description": "Hands-on tutorials covering everything from basics to advanced topics like FSDP and torch.compile."
+  },
+  {
+    "name": "Hugging Face Transformers",
+    "url": "https://huggingface.co/docs/transformers",
+    "type": "documentation",
+    "description": "Docs for loading, fine-tuning, and running state-of-the-art pretrained models."
+  },
+  {
+    "name": "Hugging Face Datasets",
+    "url": "https://huggingface.co/docs/datasets",
+    "type": "documentation",
+    "description": "Datasets library documentation — loading, streaming, processing, and sharing datasets."
+  },
+  {
+    "name": "Hugging Face PEFT",
+    "url": "https://huggingface.co/docs/peft",
+    "type": "documentation",
+    "description": "Parameter-efficient fine-tuning library docs (LoRA, AdaLoRA, Prompt Tuning, etc.)."
+  },
+  {
+    "name": "Hugging Face Model Hub",
+    "url": "https://huggingface.co/models",
+    "type": "platform",
+    "description": "Central hub for discovering and downloading open-source models."
+  },
+  {
+    "name": "MTEB Leaderboard",
+    "url": "https://huggingface.co/spaces/mteb/leaderboard",
+    "type": "benchmark",
+    "description": "Massive Text Embedding Benchmark — rankings of embedding models across tasks and languages."
+  },
+  {
+    "name": "Anthropic API Docs",
+    "url": "https://docs.anthropic.com/",
+    "type": "documentation",
+    "description": "Claude API reference, SDK guides, tool use, streaming, vision, and prompt caching."
+  },
+  {
+    "name": "Anthropic Python SDK",
+    "url": "https://github.com/anthropics/anthropic-sdk-python",
+    "type": "library",
+    "description": "Official Python SDK for the Anthropic API."
+  },
+  {
+    "name": "OpenAI Python SDK",
+    "url": "https://github.com/openai/openai-python",
+    "type": "library",
+    "description": "Official Python SDK for OpenAI's API."
+  },
+  {
+    "name": "OpenAI Cookbook",
+    "url": "https://cookbook.openai.com/",
+    "type": "tutorial",
+    "description": "Example notebooks and guides for using OpenAI APIs including embeddings and function calling."
+  },
+  {
+    "name": "sentence-transformers",
+    "url": "https://www.sbert.net/",
+    "type": "library",
+    "description": "Python framework for state-of-the-art sentence, text, and image embeddings."
+  },
+  {
+    "name": "FAISS",
+    "url": "https://github.com/facebookresearch/faiss",
+    "type": "library",
+    "description": "Library for efficient similarity search and clustering of dense vectors by Meta AI."
+  },
+  {
+    "name": "ChromaDB",
+    "url": "https://docs.trychroma.com/",
+    "type": "library",
+    "description": "Open-source embedding database designed for RAG applications."
+  },
+  {
+    "name": "LangChain",
+    "url": "https://python.langchain.com/",
+    "type": "framework",
+    "description": "Framework for building LLM applications with chains, agents, and RAG."
+  },
+  {
+    "name": "LlamaIndex",
+    "url": "https://docs.llamaindex.ai/",
+    "type": "framework",
+    "description": "Data framework for connecting custom data to LLMs — strong focus on RAG."
+  },
+  {
+    "name": "Ragas",
+    "url": "https://docs.ragas.io/",
+    "type": "library",
+    "description": "Framework for evaluating RAG pipelines (faithfulness, context precision, answer relevancy)."
+  },
+  {
+    "name": "LiteLLM",
+    "url": "https://docs.litellm.ai/",
+    "type": "library",
+    "description": "Universal Python SDK providing a unified interface for 100+ LLM providers."
+  },
+  {
+    "name": "Ollama",
+    "url": "https://ollama.com/",
+    "type": "tool",
+    "description": "Run open-source large language models locally via a simple CLI and OpenAI-compatible API."
+  },
+  {
+    "name": "Pandas Documentation",
+    "url": "https://pandas.pydata.org/docs/",
+    "type": "documentation",
+    "description": "Official Pandas user guide and API reference."
+  },
+  {
+    "name": "Polars Documentation",
+    "url": "https://docs.pola.rs/",
+    "type": "documentation",
+    "description": "Official docs for Polars — a fast, multi-threaded DataFrame library in Rust with Python bindings."
+  },
+  {
+    "name": "DuckDB",
+    "url": "https://duckdb.org/docs/",
+    "type": "documentation",
+    "description": "In-process SQL OLAP database ideal for analytics over Parquet/CSV files."
+  },
+  {
+    "name": "tiktoken",
+    "url": "https://github.com/openai/tiktoken",
+    "type": "library",
+    "description": "Fast BPE tokenizer for OpenAI's models (GPT-4, GPT-3.5)."
+  },
+  {
+    "name": "Unstructured",
+    "url": "https://docs.unstructured.io/",
+    "type": "library",
+    "description": "Library for extracting and preprocessing content from a wide variety of document formats."
+  },
+  {
+    "name": "Accelerate",
+    "url": "https://huggingface.co/docs/accelerate",
+    "type": "library",
+    "description": "Library for running PyTorch training on any distributed configuration with minimal code changes."
+  },
+  {
+    "name": "bitsandbytes",
+    "url": "https://github.com/TimDettmers/bitsandbytes",
+    "type": "library",
+    "description": "8-bit and 4-bit quantization for PyTorch — enables QLoRA and efficient inference."
+  },
+  {
+    "name": "scikit-learn",
+    "url": "https://scikit-learn.org/stable/",
+    "type": "library",
+    "description": "Machine learning library — used here for train/test splits, clustering, and dimensionality reduction."
+  },
+  {
+    "name": "UMAP",
+    "url": "https://umap-learn.readthedocs.io/",
+    "type": "library",
+    "description": "Uniform Manifold Approximation and Projection — dimensionality reduction for visualization and ML."
+  }
+]

@@ -1,0 +1,188 @@
+[
+  {
+    "name": "Anthropic Prompt Engineering Guide",
+    "url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview",
+    "type": "documentation",
+    "description": "Official Anthropic guide covering prompt structure, XML tags, chain-of-thought, and Claude-specific patterns."
+  },
+  {
+    "name": "Anthropic Prompt Library",
+    "url": "https://docs.anthropic.com/en/prompt-library/library",
+    "type": "examples",
+    "description": "Curated collection of production-quality example prompts for common tasks."
+  },
+  {
+    "name": "OpenAI Prompt Engineering Guide",
+    "url": "https://platform.openai.com/docs/guides/prompt-engineering",
+    "type": "documentation",
+    "description": "OpenAI's official guide covering strategies and tactics for prompting GPT models."
+  },
+  {
+    "name": "OpenAI Cookbook",
+    "url": "https://cookbook.openai.com/",
+    "type": "tutorial",
+    "description": "Practical notebooks for prompting, structured outputs, function calling, and evaluation."
+  },
+  {
+    "name": "Prompt Engineering Guide (DAIR.AI)",
+    "url": "https://www.promptingguide.ai/",
+    "type": "guide",
+    "description": "Comprehensive open-source guide covering techniques, research papers, and applications."
+  },
+  {
+    "name": "Learn Prompting",
+    "url": "https://learnprompting.org/",
+    "type": "course",
+    "description": "Free open-source course on prompt engineering from basics to advanced techniques."
+  },
+  {
+    "name": "Lilian Weng — Prompt Engineering",
+    "url": "https://lilianweng.github.io/posts/2023-03-15-prompt-engineering/",
+    "type": "blog",
+    "description": "In-depth technical post covering prompting techniques with references to research."
+  },
+  {
+    "name": "LangChain Documentation",
+    "url": "https://python.langchain.com/",
+    "type": "documentation",
+    "description": "Framework for building LLM applications with chains, agents, and retrieval."
+  },
+  {
+    "name": "LlamaIndex Documentation",
+    "url": "https://docs.llamaindex.ai/",
+    "type": "documentation",
+    "description": "Data framework specialized in RAG and connecting data sources to LLMs."
+  },
+  {
+    "name": "DSPy",
+    "url": "https://dspy.ai/",
+    "type": "framework",
+    "description": "Framework for programming (not prompting) foundation models — compile modules against a metric."
+  },
+  {
+    "name": "Outlines",
+    "url": "https://dottxt-ai.github.io/outlines/",
+    "type": "library",
+    "description": "Structured generation library — enforces regex, grammar, and JSON schema at the token level."
+  },
+  {
+    "name": "Guidance",
+    "url": "https://github.com/guidance-ai/guidance",
+    "type": "library",
+    "description": "Constrained generation and templating library with rich control-flow primitives."
+  },
+  {
+    "name": "Instructor",
+    "url": "https://python.useinstructor.com/",
+    "type": "library",
+    "description": "Lightweight library for structured LLM outputs via Pydantic models with automatic retries."
+  },
+  {
+    "name": "LMQL",
+    "url": "https://lmql.ai/",
+    "type": "language",
+    "description": "Query language for LLMs with support for constraints, types, and multi-step prompting."
+  },
+  {
+    "name": "Haystack",
+    "url": "https://haystack.deepset.ai/",
+    "type": "framework",
+    "description": "Production-ready NLP/LLM framework from deepset focused on composable pipelines."
+  },
+  {
+    "name": "Langfuse",
+    "url": "https://langfuse.com/",
+    "type": "platform",
+    "description": "Open-source LLM engineering platform — tracing, prompt management, evaluation."
+  },
+  {
+    "name": "Helicone",
+    "url": "https://www.helicone.ai/",
+    "type": "platform",
+    "description": "Proxy-based LLM observability with logging, caching, and rate limiting."
+  },
+  {
+    "name": "PromptLayer",
+    "url": "https://www.promptlayer.com/",
+    "type": "platform",
+    "description": "Prompt management and observability platform with version control and analytics."
+  },
+  {
+    "name": "Humanloop",
+    "url": "https://humanloop.com/",
+    "type": "platform",
+    "description": "Collaborative platform for managing, evaluating, and iterating on prompts."
+  },
+  {
+    "name": "Promptfoo",
+    "url": "https://www.promptfoo.dev/",
+    "type": "library",
+    "description": "CLI-based prompt testing and evaluation tool with CI integration and side-by-side comparison."
+  },
+  {
+    "name": "DeepEval",
+    "url": "https://docs.confident-ai.com/",
+    "type": "library",
+    "description": "Pytest-style LLM evaluation framework with 14+ metrics including LLM-as-judge."
+  },
+  {
+    "name": "Ragas",
+    "url": "https://docs.ragas.io/",
+    "type": "library",
+    "description": "Evaluation framework specifically for RAG pipelines — faithfulness, context precision, answer relevancy."
+  },
+  {
+    "name": "TruLens",
+    "url": "https://www.trulens.org/",
+    "type": "library",
+    "description": "Evaluation and tracking for RAG and agentic LLM applications."
+  },
+  {
+    "name": "OpenAI Evals",
+    "url": "https://github.com/openai/evals",
+    "type": "library",
+    "description": "Framework for evaluating LLMs with a curated registry of benchmarks."
+  },
+  {
+    "name": "Anthropic Console",
+    "url": "https://console.anthropic.com/",
+    "type": "playground",
+    "description": "Interactive Claude playground with a built-in prompt generator and evaluation tools."
+  },
+  {
+    "name": "OpenAI Playground",
+    "url": "https://platform.openai.com/playground",
+    "type": "playground",
+    "description": "Interactive GPT playground with model comparison, function calling, and structured outputs."
+  },
+  {
+    "name": "Vercel AI Playground",
+    "url": "https://sdk.vercel.ai/playground",
+    "type": "playground",
+    "description": "Side-by-side prompt comparison across multiple LLM providers."
+  },
+  {
+    "name": "Prompt Engineering Papers (GitHub)",
+    "url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
+    "type": "repository",
+    "description": "Curated list of papers, guides, and tools maintained by DAIR.AI."
+  },
+  {
+    "name": "Awesome ChatGPT Prompts",
+    "url": "https://github.com/f/awesome-chatgpt-prompts",
+    "type": "repository",
+    "description": "Community-curated collection of example prompts for a wide range of tasks and personas."
+  },
+  {
+    "name": "Simon Willison's Blog",
+    "url": "https://simonwillison.net/tags/prompt-engineering/",
+    "type": "blog",
+    "description": "Frequently updated blog with practical observations and experiments on LLMs and prompting."
+  },
+  {
+    "name": "Eugene Yan — Applied LLMs",
+    "url": "https://applied-llms.org/",
+    "type": "guide",
+    "description": "Practical lessons from building production LLM applications, co-authored by practitioners."
+  }
+]

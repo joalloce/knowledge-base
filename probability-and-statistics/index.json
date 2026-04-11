@@ -1,1 +1,326 @@
-[]
+[
+  {
+    "concept": "Probability axioms",
+    "file": "probability-basics.md",
+    "section": "Sample Spaces and Events",
+    "tags": ["fundamentals", "axioms"]
+  },
+  {
+    "concept": "Conditional probability",
+    "file": "probability-basics.md",
+    "section": "Conditional Probability",
+    "tags": ["fundamentals", "conditioning"]
+  },
+  {
+    "concept": "Chain rule of probability",
+    "file": "probability-basics.md",
+    "section": "Chain Rule",
+    "tags": ["fundamentals", "autoregressive", "language-models"]
+  },
+  {
+    "concept": "Independence",
+    "file": "probability-basics.md",
+    "section": "Independence",
+    "tags": ["fundamentals", "naive-bayes"]
+  },
+  {
+    "concept": "Bayes' theorem",
+    "file": "probability-basics.md",
+    "section": "Bayes' Theorem",
+    "tags": ["fundamentals", "bayesian", "inference"]
+  },
+  {
+    "concept": "Random variables",
+    "file": "probability-basics.md",
+    "section": "Random Variables",
+    "tags": ["fundamentals", "discrete", "continuous"]
+  },
+  {
+    "concept": "Expectation",
+    "file": "probability-basics.md",
+    "section": "Expectation (Mean)",
+    "tags": ["fundamentals", "loss-functions"]
+  },
+  {
+    "concept": "Variance",
+    "file": "probability-basics.md",
+    "section": "Variance and Standard Deviation",
+    "tags": ["fundamentals", "uncertainty"]
+  },
+  {
+    "concept": "Covariance and correlation",
+    "file": "probability-basics.md",
+    "section": "Covariance and Correlation",
+    "tags": ["fundamentals", "pca", "features"]
+  },
+  {
+    "concept": "Law of large numbers",
+    "file": "probability-basics.md",
+    "section": "Law of Large Numbers",
+    "tags": ["convergence", "mini-batch"]
+  },
+  {
+    "concept": "Central limit theorem",
+    "file": "probability-basics.md",
+    "section": "Central Limit Theorem",
+    "tags": ["convergence", "normal-distribution", "initialization"]
+  },
+  {
+    "concept": "Bernoulli distribution",
+    "file": "distributions.md",
+    "section": "Bernoulli Distribution",
+    "tags": ["discrete", "binary-classification"]
+  },
+  {
+    "concept": "Categorical distribution",
+    "file": "distributions.md",
+    "section": "Categorical Distribution",
+    "tags": ["discrete", "classification", "tokens"]
+  },
+  {
+    "concept": "Normal distribution",
+    "file": "distributions.md",
+    "section": "Normal (Gaussian) Distribution",
+    "tags": ["continuous", "initialization", "diffusion", "vae"]
+  },
+  {
+    "concept": "Multivariate normal",
+    "file": "distributions.md",
+    "section": "Multivariate Normal",
+    "tags": ["continuous", "gaussian-processes", "pca"]
+  },
+  {
+    "concept": "Beta distribution",
+    "file": "distributions.md",
+    "section": "Beta Distribution",
+    "tags": ["continuous", "bayesian", "bandits"]
+  },
+  {
+    "concept": "Dirichlet distribution",
+    "file": "distributions.md",
+    "section": "Dirichlet Distribution",
+    "tags": ["continuous", "topic-models", "priors"]
+  },
+  {
+    "concept": "Softmax",
+    "file": "distributions.md",
+    "section": "The Softmax Function",
+    "tags": ["function", "classification", "attention", "temperature"]
+  },
+  {
+    "concept": "Reparameterization trick",
+    "file": "distributions.md",
+    "section": "Reparameterization Trick",
+    "tags": ["sampling", "vae", "backpropagation"]
+  },
+  {
+    "concept": "Gumbel-Softmax",
+    "file": "distributions.md",
+    "section": "Gumbel-Softmax (Concrete Distribution)",
+    "tags": ["sampling", "discrete", "differentiable"]
+  },
+  {
+    "concept": "Entropy",
+    "file": "information-theory.md",
+    "section": "Entropy",
+    "tags": ["information-theory", "uncertainty", "compression"]
+  },
+  {
+    "concept": "Cross-entropy",
+    "file": "information-theory.md",
+    "section": "Cross-Entropy",
+    "tags": ["loss-function", "classification", "language-models"]
+  },
+  {
+    "concept": "Cross-entropy loss",
+    "file": "information-theory.md",
+    "section": "Cross-Entropy as Loss Function",
+    "tags": ["loss-function", "training"]
+  },
+  {
+    "concept": "KL divergence",
+    "file": "information-theory.md",
+    "section": "KL Divergence",
+    "tags": ["divergence", "vae", "rlhf", "distillation"]
+  },
+  {
+    "concept": "Forward vs reverse KL",
+    "file": "information-theory.md",
+    "section": "Forward vs Reverse KL",
+    "tags": ["divergence", "variational-inference", "rl"]
+  },
+  {
+    "concept": "Mutual information",
+    "file": "information-theory.md",
+    "section": "Mutual Information",
+    "tags": ["information-theory", "feature-selection", "contrastive"]
+  },
+  {
+    "concept": "Jensen-Shannon divergence",
+    "file": "information-theory.md",
+    "section": "Jensen-Shannon Divergence",
+    "tags": ["divergence", "gan"]
+  },
+  {
+    "concept": "Wasserstein distance",
+    "file": "information-theory.md",
+    "section": "Wasserstein Distance (Earth Mover's Distance)",
+    "tags": ["distance", "wgan", "distribution-matching"]
+  },
+  {
+    "concept": "MLE",
+    "file": "statistical-estimation.md",
+    "section": "Maximum Likelihood Estimation (MLE)",
+    "tags": ["estimation", "training", "cross-entropy"]
+  },
+  {
+    "concept": "MAP estimation",
+    "file": "statistical-estimation.md",
+    "section": "Maximum A Posteriori (MAP) Estimation",
+    "tags": ["estimation", "regularization", "bayesian"]
+  },
+  {
+    "concept": "Bias-variance tradeoff",
+    "file": "statistical-estimation.md",
+    "section": "Bias-Variance Tradeoff",
+    "tags": ["generalization", "overfitting", "underfitting"]
+  },
+  {
+    "concept": "Double descent",
+    "file": "statistical-estimation.md",
+    "section": "The Double Descent Phenomenon",
+    "tags": ["generalization", "deep-learning"]
+  },
+  {
+    "concept": "Bootstrap",
+    "file": "statistical-estimation.md",
+    "section": "Bootstrap",
+    "tags": ["estimation", "confidence-intervals", "evaluation"]
+  },
+  {
+    "concept": "Fisher information",
+    "file": "statistical-estimation.md",
+    "section": "Fisher Information",
+    "tags": ["estimation", "natural-gradient", "ewc"]
+  },
+  {
+    "concept": "EM algorithm",
+    "file": "statistical-estimation.md",
+    "section": "Expectation-Maximization (EM)",
+    "tags": ["estimation", "latent-variables", "gmm"]
+  },
+  {
+    "concept": "Temperature sampling",
+    "file": "sampling-and-decoding.md",
+    "section": "Temperature Sampling",
+    "tags": ["decoding", "sampling", "temperature"]
+  },
+  {
+    "concept": "Top-k sampling",
+    "file": "sampling-and-decoding.md",
+    "section": "Top-k Sampling",
+    "tags": ["decoding", "sampling", "truncation"]
+  },
+  {
+    "concept": "Top-p / nucleus sampling",
+    "file": "sampling-and-decoding.md",
+    "section": "Top-p (Nucleus) Sampling",
+    "tags": ["decoding", "sampling", "adaptive"]
+  },
+  {
+    "concept": "Min-p sampling",
+    "file": "sampling-and-decoding.md",
+    "section": "Min-p Sampling",
+    "tags": ["decoding", "sampling"]
+  },
+  {
+    "concept": "Beam search",
+    "file": "sampling-and-decoding.md",
+    "section": "Beam Search",
+    "tags": ["decoding", "search", "translation"]
+  },
+  {
+    "concept": "Greedy decoding",
+    "file": "sampling-and-decoding.md",
+    "section": "Greedy Decoding",
+    "tags": ["decoding", "deterministic"]
+  },
+  {
+    "concept": "Speculative decoding",
+    "file": "sampling-and-decoding.md",
+    "section": "Speculative Decoding",
+    "tags": ["decoding", "inference-optimization"]
+  },
+  {
+    "concept": "Constrained decoding",
+    "file": "sampling-and-decoding.md",
+    "section": "Constrained Decoding",
+    "tags": ["decoding", "structured-output", "json"]
+  },
+  {
+    "concept": "Repetition penalties",
+    "file": "sampling-and-decoding.md",
+    "section": "Repetition Penalties",
+    "tags": ["decoding", "generation-quality"]
+  },
+  {
+    "concept": "Precision and recall",
+    "file": "evaluation-metrics.md",
+    "section": "Core Metrics",
+    "tags": ["classification", "evaluation"]
+  },
+  {
+    "concept": "F1 score",
+    "file": "evaluation-metrics.md",
+    "section": "Core Metrics",
+    "tags": ["classification", "evaluation"]
+  },
+  {
+    "concept": "ROC and AUC",
+    "file": "evaluation-metrics.md",
+    "section": "ROC and AUC",
+    "tags": ["classification", "evaluation", "threshold"]
+  },
+  {
+    "concept": "Perplexity",
+    "file": "evaluation-metrics.md",
+    "section": "Perplexity",
+    "tags": ["language-models", "evaluation"]
+  },
+  {
+    "concept": "BLEU",
+    "file": "evaluation-metrics.md",
+    "section": "BLEU (Bilingual Evaluation Understudy)",
+    "tags": ["translation", "evaluation", "n-gram"]
+  },
+  {
+    "concept": "ROUGE",
+    "file": "evaluation-metrics.md",
+    "section": "ROUGE (Recall-Oriented Understudy for Gisting Evaluation)",
+    "tags": ["summarization", "evaluation"]
+  },
+  {
+    "concept": "LLM-as-judge",
+    "file": "evaluation-metrics.md",
+    "section": "LLM-as-Judge",
+    "tags": ["evaluation", "generation", "automated"]
+  },
+  {
+    "concept": "Retrieval metrics",
+    "file": "evaluation-metrics.md",
+    "section": "Retrieval Metrics",
+    "tags": ["retrieval", "rag", "ndcg", "mrr"]
+  },
+  {
+    "concept": "Calibration",
+    "file": "evaluation-metrics.md",
+    "section": "Calibration",
+    "tags": ["evaluation", "confidence", "reliability"]
+  },
+  {
+    "concept": "Confusion matrix",
+    "file": "evaluation-metrics.md",
+    "section": "Confusion Matrix",
+    "tags": ["classification", "evaluation", "fundamentals"]
+  }
+]

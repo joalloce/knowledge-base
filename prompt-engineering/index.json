@@ -1,1 +1,475 @@
-[]
+[
+  {
+    "concept": "prompt anatomy",
+    "file": "fundamentals.md",
+    "section": "Anatomy of a Prompt",
+    "tags": ["fundamentals", "structure", "template"]
+  },
+  {
+    "concept": "instruction clarity",
+    "file": "fundamentals.md",
+    "section": "Instruction Clarity",
+    "tags": ["fundamentals", "clarity", "ambiguity"]
+  },
+  {
+    "concept": "role prompting",
+    "file": "fundamentals.md",
+    "section": "Role Prompting",
+    "tags": ["fundamentals", "persona", "role"]
+  },
+  {
+    "concept": "sampling parameters",
+    "file": "fundamentals.md",
+    "section": "The Sampling Knobs",
+    "tags": ["fundamentals", "temperature", "top-p", "top-k"]
+  },
+  {
+    "concept": "temperature selection",
+    "file": "fundamentals.md",
+    "section": "Choosing Temperature",
+    "tags": ["temperature", "determinism", "sampling"]
+  },
+  {
+    "concept": "tokens and cost",
+    "file": "fundamentals.md",
+    "section": "Tokens, Length, and Cost",
+    "tags": ["tokens", "cost", "context-window"]
+  },
+  {
+    "concept": "determinism in LLMs",
+    "file": "fundamentals.md",
+    "section": "Determinism Is Not Free",
+    "tags": ["determinism", "reproducibility", "seed"]
+  },
+  {
+    "concept": "prompt debugging mental model",
+    "file": "fundamentals.md",
+    "section": "A Mental Model for Debugging",
+    "tags": ["debugging", "diagnosis", "failure-modes"]
+  },
+  {
+    "concept": "universal prompting principles",
+    "file": "fundamentals.md",
+    "section": "Universal Principles",
+    "tags": ["principles", "best-practices"]
+  },
+
+  {
+    "concept": "zero-shot prompting",
+    "file": "techniques.md",
+    "section": "Zero-Shot Prompting",
+    "tags": ["zero-shot", "techniques"]
+  },
+  {
+    "concept": "few-shot in-context learning",
+    "file": "techniques.md",
+    "section": "Few-Shot (In-Context) Learning",
+    "tags": ["few-shot", "icl", "examples"]
+  },
+  {
+    "concept": "choosing few-shot examples",
+    "file": "techniques.md",
+    "section": "Choosing Good Examples",
+    "tags": ["few-shot", "example-selection", "retrieval-augmented"]
+  },
+  {
+    "concept": "chain-of-thought",
+    "file": "techniques.md",
+    "section": "Chain-of-Thought (CoT)",
+    "tags": ["cot", "reasoning", "chain-of-thought"]
+  },
+  {
+    "concept": "zero-shot CoT",
+    "file": "techniques.md",
+    "section": "Zero-Shot CoT (\"Let's think step by step\")",
+    "tags": ["cot", "zero-shot", "reasoning"]
+  },
+  {
+    "concept": "self-consistency",
+    "file": "techniques.md",
+    "section": "Self-Consistency",
+    "tags": ["self-consistency", "voting", "reasoning"]
+  },
+  {
+    "concept": "tree-of-thought",
+    "file": "techniques.md",
+    "section": "Tree-of-Thought (ToT)",
+    "tags": ["tree-of-thought", "search", "reasoning"]
+  },
+  {
+    "concept": "least-to-most prompting",
+    "file": "techniques.md",
+    "section": "Least-to-Most Prompting",
+    "tags": ["decomposition", "least-to-most"]
+  },
+  {
+    "concept": "ReAct prompting",
+    "file": "techniques.md",
+    "section": "ReAct (Reasoning + Acting)",
+    "tags": ["react", "agents", "tool-use"]
+  },
+  {
+    "concept": "generated knowledge",
+    "file": "techniques.md",
+    "section": "Generated Knowledge Prompting",
+    "tags": ["generated-knowledge", "factuality"]
+  },
+  {
+    "concept": "analogical prompting",
+    "file": "techniques.md",
+    "section": "Analogical Prompting",
+    "tags": ["analogical", "self-generated-examples"]
+  },
+  {
+    "concept": "step-back prompting",
+    "file": "techniques.md",
+    "section": "Step-Back Prompting",
+    "tags": ["step-back", "abstraction"]
+  },
+  {
+    "concept": "technique selection cheat sheet",
+    "file": "techniques.md",
+    "section": "Technique Selection Cheat Sheet",
+    "tags": ["techniques", "selection", "cheatsheet"]
+  },
+
+  {
+    "concept": "system prompts",
+    "file": "advanced-patterns.md",
+    "section": "System Prompts",
+    "tags": ["system-prompt", "patterns"]
+  },
+  {
+    "concept": "structured output",
+    "file": "advanced-patterns.md",
+    "section": "Structured Output",
+    "tags": ["structured-output", "json", "schema"]
+  },
+  {
+    "concept": "tool use as structured output",
+    "file": "advanced-patterns.md",
+    "section": "3. Tool Use as Structured Output",
+    "tags": ["tool-use", "structured-output", "claude"]
+  },
+  {
+    "concept": "prompt chaining",
+    "file": "advanced-patterns.md",
+    "section": "Prompt Chaining",
+    "tags": ["chaining", "pipelines"]
+  },
+  {
+    "concept": "routing and branching",
+    "file": "advanced-patterns.md",
+    "section": "Routing and Branching",
+    "tags": ["routing", "classification", "dispatch"]
+  },
+  {
+    "concept": "parallelization",
+    "file": "advanced-patterns.md",
+    "section": "Parallelization (Fan-Out / Gather)",
+    "tags": ["parallelization", "fan-out", "gather"]
+  },
+  {
+    "concept": "meta-prompting",
+    "file": "advanced-patterns.md",
+    "section": "Meta-Prompting",
+    "tags": ["meta-prompting", "prompt-generation"]
+  },
+  {
+    "concept": "self-refinement",
+    "file": "advanced-patterns.md",
+    "section": "Self-Refinement",
+    "tags": ["self-refine", "critique", "iteration"]
+  },
+  {
+    "concept": "context injection patterns",
+    "file": "advanced-patterns.md",
+    "section": "Context Injection Patterns",
+    "tags": ["context", "delimiters", "positioning"]
+  },
+  {
+    "concept": "lost in the middle",
+    "file": "advanced-patterns.md",
+    "section": "Positioning",
+    "tags": ["long-context", "lost-in-the-middle"]
+  },
+  {
+    "concept": "prompt injection defense",
+    "file": "advanced-patterns.md",
+    "section": "Defensive Prompting",
+    "tags": ["security", "prompt-injection", "safety"]
+  },
+  {
+    "concept": "indirect prompt injection",
+    "file": "advanced-patterns.md",
+    "section": "Indirect Prompt Injection",
+    "tags": ["security", "indirect-injection", "tools"]
+  },
+  {
+    "concept": "jailbreak robustness",
+    "file": "advanced-patterns.md",
+    "section": "Jailbreak Robustness",
+    "tags": ["security", "jailbreak", "safety"]
+  },
+
+  {
+    "concept": "prompt iteration loop",
+    "file": "evaluation-and-iteration.md",
+    "section": "The Iteration Loop",
+    "tags": ["iteration", "workflow"]
+  },
+  {
+    "concept": "defining success criteria",
+    "file": "evaluation-and-iteration.md",
+    "section": "Defining Success Criteria",
+    "tags": ["evaluation", "criteria", "metrics"]
+  },
+  {
+    "concept": "building eval sets",
+    "file": "evaluation-and-iteration.md",
+    "section": "Building an Evaluation Set",
+    "tags": ["evaluation", "eval-set", "testing"]
+  },
+  {
+    "concept": "evaluation metrics",
+    "file": "evaluation-and-iteration.md",
+    "section": "Evaluation Metrics",
+    "tags": ["evaluation", "metrics", "f1", "accuracy"]
+  },
+  {
+    "concept": "LLM-as-judge",
+    "file": "evaluation-and-iteration.md",
+    "section": "LLM-as-Judge",
+    "tags": ["evaluation", "llm-as-judge", "automation"]
+  },
+  {
+    "concept": "pairwise preference evaluation",
+    "file": "evaluation-and-iteration.md",
+    "section": "Pairwise Preference",
+    "tags": ["evaluation", "pairwise", "preference"]
+  },
+  {
+    "concept": "A/B comparison of prompts",
+    "file": "evaluation-and-iteration.md",
+    "section": "A/B Comparison",
+    "tags": ["evaluation", "ab-testing", "regression"]
+  },
+  {
+    "concept": "failure taxonomy",
+    "file": "evaluation-and-iteration.md",
+    "section": "Diagnosing Failures",
+    "tags": ["debugging", "failure-modes"]
+  },
+  {
+    "concept": "minimal change principle",
+    "file": "evaluation-and-iteration.md",
+    "section": "The \"Minimal Change\" Principle",
+    "tags": ["iteration", "debugging"]
+  },
+  {
+    "concept": "versioning prompts",
+    "file": "evaluation-and-iteration.md",
+    "section": "Versioning Prompts",
+    "tags": ["versioning", "git", "prompt-management"]
+  },
+  {
+    "concept": "regression testing",
+    "file": "evaluation-and-iteration.md",
+    "section": "Regression Testing",
+    "tags": ["testing", "regression", "ci"]
+  },
+  {
+    "concept": "production monitoring",
+    "file": "evaluation-and-iteration.md",
+    "section": "Monitoring in Production",
+    "tags": ["monitoring", "observability", "logging"]
+  },
+  {
+    "concept": "evaluation anti-patterns",
+    "file": "evaluation-and-iteration.md",
+    "section": "Anti-Patterns",
+    "tags": ["anti-patterns", "evaluation"]
+  },
+
+  {
+    "concept": "classification prompts",
+    "file": "domain-applications.md",
+    "section": "Classification",
+    "tags": ["classification", "application"]
+  },
+  {
+    "concept": "information extraction",
+    "file": "domain-applications.md",
+    "section": "Information Extraction",
+    "tags": ["extraction", "structured-output", "application"]
+  },
+  {
+    "concept": "summarization prompts",
+    "file": "domain-applications.md",
+    "section": "Summarization",
+    "tags": ["summarization", "application"]
+  },
+  {
+    "concept": "question answering with context",
+    "file": "domain-applications.md",
+    "section": "Question Answering (with Context)",
+    "tags": ["qa", "rag", "grounding"]
+  },
+  {
+    "concept": "code generation prompts",
+    "file": "domain-applications.md",
+    "section": "Code Generation",
+    "tags": ["code-generation", "application"]
+  },
+  {
+    "concept": "translation prompts",
+    "file": "domain-applications.md",
+    "section": "Translation",
+    "tags": ["translation", "application"]
+  },
+  {
+    "concept": "creative writing prompts",
+    "file": "domain-applications.md",
+    "section": "Creative Writing",
+    "tags": ["creative", "application"]
+  },
+  {
+    "concept": "content moderation",
+    "file": "domain-applications.md",
+    "section": "Content Moderation / Classification of Sensitive Content",
+    "tags": ["moderation", "safety", "application"]
+  },
+  {
+    "concept": "data transformation prompts",
+    "file": "domain-applications.md",
+    "section": "Data Transformation",
+    "tags": ["transformation", "cleaning", "application"]
+  },
+  {
+    "concept": "reasoning task prompts",
+    "file": "domain-applications.md",
+    "section": "Reasoning Tasks",
+    "tags": ["reasoning", "cot", "application"]
+  },
+  {
+    "concept": "agent system prompts",
+    "file": "domain-applications.md",
+    "section": "Agent / Tool Use",
+    "tags": ["agents", "tool-use", "application"]
+  },
+  {
+    "concept": "domain technique mapping",
+    "file": "domain-applications.md",
+    "section": "Meta-Table: Domain → Technique Mapping",
+    "tags": ["selection", "reference", "cheatsheet"]
+  },
+
+  {
+    "concept": "tooling landscape",
+    "file": "tools-and-frameworks.md",
+    "section": "The Landscape",
+    "tags": ["tools", "ecosystem", "overview"]
+  },
+  {
+    "concept": "LangChain",
+    "file": "tools-and-frameworks.md",
+    "section": "LangChain",
+    "tags": ["langchain", "framework", "orchestration"]
+  },
+  {
+    "concept": "LlamaIndex",
+    "file": "tools-and-frameworks.md",
+    "section": "LlamaIndex",
+    "tags": ["llamaindex", "rag", "framework"]
+  },
+  {
+    "concept": "Haystack",
+    "file": "tools-and-frameworks.md",
+    "section": "Haystack",
+    "tags": ["haystack", "framework", "pipelines"]
+  },
+  {
+    "concept": "DSPy",
+    "file": "tools-and-frameworks.md",
+    "section": "DSPy",
+    "tags": ["dspy", "programmatic-prompts", "optimization"]
+  },
+  {
+    "concept": "Outlines constrained generation",
+    "file": "tools-and-frameworks.md",
+    "section": "Outlines",
+    "tags": ["outlines", "constrained-generation", "structured-output"]
+  },
+  {
+    "concept": "LMQL",
+    "file": "tools-and-frameworks.md",
+    "section": "LMQL",
+    "tags": ["lmql", "query-language"]
+  },
+  {
+    "concept": "Instructor library",
+    "file": "tools-and-frameworks.md",
+    "section": "Instructor",
+    "tags": ["instructor", "pydantic", "structured-output"]
+  },
+  {
+    "concept": "constrained generation",
+    "file": "tools-and-frameworks.md",
+    "section": "Constrained Generation",
+    "tags": ["constrained-generation", "schema", "validation"]
+  },
+  {
+    "concept": "prompt management platforms",
+    "file": "tools-and-frameworks.md",
+    "section": "Prompt Management Platforms",
+    "tags": ["prompt-management", "versioning", "platforms"]
+  },
+  {
+    "concept": "Langfuse",
+    "file": "tools-and-frameworks.md",
+    "section": "Langfuse",
+    "tags": ["langfuse", "observability", "tracing"]
+  },
+  {
+    "concept": "Promptfoo",
+    "file": "tools-and-frameworks.md",
+    "section": "Promptfoo",
+    "tags": ["promptfoo", "evaluation", "testing"]
+  },
+  {
+    "concept": "Ragas evaluation",
+    "file": "tools-and-frameworks.md",
+    "section": "Ragas",
+    "tags": ["ragas", "rag-evaluation"]
+  },
+  {
+    "concept": "automated prompt optimization",
+    "file": "tools-and-frameworks.md",
+    "section": "Automated Prompt Optimization",
+    "tags": ["optimization", "dspy", "opro", "ape"]
+  },
+  {
+    "concept": "OPRO optimization",
+    "file": "tools-and-frameworks.md",
+    "section": "OPRO (Optimization by PROmpting)",
+    "tags": ["opro", "optimization"]
+  },
+  {
+    "concept": "APE automatic prompt engineer",
+    "file": "tools-and-frameworks.md",
+    "section": "APE (Automatic Prompt Engineer)",
+    "tags": ["ape", "optimization"]
+  },
+  {
+    "concept": "choosing a prompt stack",
+    "file": "tools-and-frameworks.md",
+    "section": "Choosing Your Stack",
+    "tags": ["tooling", "stack", "selection"]
+  },
+  {
+    "concept": "tooling anti-patterns",
+    "file": "tools-and-frameworks.md",
+    "section": "Anti-Patterns",
+    "tags": ["anti-patterns", "tooling"]
+  }
+]

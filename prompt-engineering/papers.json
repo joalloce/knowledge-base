@@ -1,1 +1,218 @@
-[]
+[
+  {
+    "title": "Language Models are Few-Shot Learners",
+    "authors": ["Brown", "Mann", "Ryder", "Subbiah", "Kaplan", "Dhariwal", "Neelakantan", "Shyam", "Sastry", "Askell", "et al."],
+    "year": 2020,
+    "tags": ["gpt-3", "few-shot", "in-context-learning"],
+    "referenced_in": ["techniques.md", "fundamentals.md"],
+    "url": "https://arxiv.org/abs/2005.14165"
+  },
+  {
+    "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+    "authors": ["Wei", "Wang", "Schuurmans", "Bosma", "Ichter", "Xia", "Chi", "Le", "Zhou"],
+    "year": 2022,
+    "tags": ["cot", "reasoning", "chain-of-thought"],
+    "referenced_in": ["techniques.md"],
+    "url": "https://arxiv.org/abs/2201.11903"
+  },
+  {
+    "title": "Large Language Models are Zero-Shot Reasoners",
+    "authors": ["Kojima", "Gu", "Reid", "Matsuo", "Iwasawa"],
+    "year": 2022,
+    "tags": ["zero-shot-cot", "reasoning"],
+    "referenced_in": ["techniques.md"],
+    "url": "https://arxiv.org/abs/2205.11916"
+  },
+  {
+    "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+    "authors": ["Wang", "Wei", "Schuurmans", "Le", "Chi", "Narang", "Chowdhery", "Zhou"],
+    "year": 2023,
+    "tags": ["self-consistency", "cot", "reasoning"],
+    "referenced_in": ["techniques.md"],
+    "url": "https://arxiv.org/abs/2203.11171"
+  },
+  {
+    "title": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+    "authors": ["Yao", "Yu", "Zhao", "Shafran", "Griffiths", "Cao", "Narasimhan"],
+    "year": 2023,
+    "tags": ["tree-of-thought", "search", "reasoning"],
+    "referenced_in": ["techniques.md"],
+    "url": "https://arxiv.org/abs/2305.10601"
+  },
+  {
+    "title": "Least-to-Most Prompting Enables Complex Reasoning in Large Language Models",
+    "authors": ["Zhou", "Schärli", "Hou", "Wei", "Scales", "Wang", "Schuurmans", "Cui", "Bousquet", "Le", "Chi"],
+    "year": 2023,
+    "tags": ["least-to-most", "decomposition", "reasoning"],
+    "referenced_in": ["techniques.md"],
+    "url": "https://arxiv.org/abs/2205.10625"
+  },
+  {
+    "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+    "authors": ["Yao", "Zhao", "Yu", "Du", "Shafran", "Narasimhan", "Cao"],
+    "year": 2023,
+    "tags": ["react", "agents", "tool-use"],
+    "referenced_in": ["techniques.md", "domain-applications.md"],
+    "url": "https://arxiv.org/abs/2210.03629"
+  },
+  {
+    "title": "Generated Knowledge Prompting for Commonsense Reasoning",
+    "authors": ["Liu", "Liu", "Ren", "Cheng", "Choi"],
+    "year": 2022,
+    "tags": ["generated-knowledge", "commonsense"],
+    "referenced_in": ["techniques.md"],
+    "url": "https://arxiv.org/abs/2110.08387"
+  },
+  {
+    "title": "Large Language Models as Analogical Reasoners",
+    "authors": ["Yasunaga", "Chen", "Li", "Pasupat", "Leskovec", "Liang", "Chi", "Zhou"],
+    "year": 2024,
+    "tags": ["analogical", "reasoning", "self-generated-examples"],
+    "referenced_in": ["techniques.md"],
+    "url": "https://arxiv.org/abs/2310.01714"
+  },
+  {
+    "title": "Take a Step Back: Evoking Reasoning via Abstraction in Large Language Models",
+    "authors": ["Zheng", "Mishra", "Chen", "Cheng", "Chi", "Le", "Zhou"],
+    "year": 2023,
+    "tags": ["step-back", "abstraction", "reasoning"],
+    "referenced_in": ["techniques.md"],
+    "url": "https://arxiv.org/abs/2310.06117"
+  },
+  {
+    "title": "Lost in the Middle: How Language Models Use Long Contexts",
+    "authors": ["Liu", "Lin", "Hewitt", "Paranjape", "Bevilacqua", "Petroni", "Liang"],
+    "year": 2023,
+    "tags": ["long-context", "lost-in-the-middle", "position-bias"],
+    "referenced_in": ["advanced-patterns.md"],
+    "url": "https://arxiv.org/abs/2307.03172"
+  },
+  {
+    "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+    "authors": ["Madaan", "Tandon", "Gupta", "Hallinan", "Gao", "Wiegreffe", "Alon", "Dziri", "Prabhumoye", "Yang", "Welleck", "Majumder", "Gupta", "Yazdanbakhsh", "Clark"],
+    "year": 2023,
+    "tags": ["self-refine", "critique", "iteration"],
+    "referenced_in": ["advanced-patterns.md"],
+    "url": "https://arxiv.org/abs/2303.17651"
+  },
+  {
+    "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+    "authors": ["Shinn", "Cassano", "Labash", "Gopinath", "Narasimhan", "Yao"],
+    "year": 2023,
+    "tags": ["reflexion", "agents", "self-improvement"],
+    "referenced_in": ["advanced-patterns.md"],
+    "url": "https://arxiv.org/abs/2303.11366"
+  },
+  {
+    "title": "Prompt Injection attack against LLM-integrated Applications",
+    "authors": ["Liu", "Deng", "Xu", "Li", "Zheng", "Zhang", "Zhao", "Zhang", "Liu", "Wang"],
+    "year": 2023,
+    "tags": ["prompt-injection", "security"],
+    "referenced_in": ["advanced-patterns.md"],
+    "url": "https://arxiv.org/abs/2306.05499"
+  },
+  {
+    "title": "Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection",
+    "authors": ["Greshake", "Abdelnabi", "Mishra", "Endres", "Holz", "Fritz"],
+    "year": 2023,
+    "tags": ["indirect-prompt-injection", "security"],
+    "referenced_in": ["advanced-patterns.md"],
+    "url": "https://arxiv.org/abs/2302.12173"
+  },
+  {
+    "title": "Calibrate Before Use: Improving Few-Shot Performance of Language Models",
+    "authors": ["Zhao", "Wallace", "Feng", "Klein", "Singh"],
+    "year": 2021,
+    "tags": ["few-shot", "calibration", "bias"],
+    "referenced_in": ["techniques.md"],
+    "url": "https://arxiv.org/abs/2102.09690"
+  },
+  {
+    "title": "What Makes Good In-Context Examples for GPT-3?",
+    "authors": ["Liu", "Shen", "Zhang", "Dolan", "Carin", "Chen"],
+    "year": 2021,
+    "tags": ["few-shot", "example-selection", "retrieval"],
+    "referenced_in": ["techniques.md"],
+    "url": "https://arxiv.org/abs/2101.06804"
+  },
+  {
+    "title": "Rethinking the Role of Demonstrations: What Makes In-Context Learning Work?",
+    "authors": ["Min", "Lyu", "Holtzman", "Artetxe", "Lewis", "Hajishirzi", "Zettlemoyer"],
+    "year": 2022,
+    "tags": ["in-context-learning", "few-shot"],
+    "referenced_in": ["techniques.md"],
+    "url": "https://arxiv.org/abs/2202.12837"
+  },
+  {
+    "title": "Large Language Models as Optimizers",
+    "authors": ["Yang", "Wang", "Lu", "Zhou", "Le", "Schuurmans", "Chen"],
+    "year": 2023,
+    "tags": ["opro", "prompt-optimization"],
+    "referenced_in": ["tools-and-frameworks.md"],
+    "url": "https://arxiv.org/abs/2309.03409"
+  },
+  {
+    "title": "Large Language Models Are Human-Level Prompt Engineers",
+    "authors": ["Zhou", "Muresanu", "Han", "Paster", "Pitis", "Chan", "Ba"],
+    "year": 2022,
+    "tags": ["ape", "prompt-optimization"],
+    "referenced_in": ["tools-and-frameworks.md"],
+    "url": "https://arxiv.org/abs/2211.01910"
+  },
+  {
+    "title": "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines",
+    "authors": ["Khattab", "Singhvi", "Maheshwari", "Zhang", "Santhanam", "Vardhamanan", "Haq", "Sharma", "Joshi", "Moazam", "Miller", "Zaharia", "Potts"],
+    "year": 2023,
+    "tags": ["dspy", "programmatic-prompts", "optimization"],
+    "referenced_in": ["tools-and-frameworks.md"],
+    "url": "https://arxiv.org/abs/2310.03714"
+  },
+  {
+    "title": "TextGrad: Automatic Differentiation via Text",
+    "authors": ["Yuksekgonul", "Bianchi", "Boen", "Liu", "Huang", "Guestrin", "Zou"],
+    "year": 2024,
+    "tags": ["textgrad", "optimization"],
+    "referenced_in": ["tools-and-frameworks.md"],
+    "url": "https://arxiv.org/abs/2406.07496"
+  },
+  {
+    "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+    "authors": ["Zheng", "Chiang", "Sheng", "Zhuang", "Wu", "Zhuang", "Lin", "Li", "Li", "Xing", "Zhang", "Gonzalez", "Stoica"],
+    "year": 2023,
+    "tags": ["llm-as-judge", "evaluation", "benchmarking"],
+    "referenced_in": ["evaluation-and-iteration.md"],
+    "url": "https://arxiv.org/abs/2306.05685"
+  },
+  {
+    "title": "G-Eval: NLG Evaluation using GPT-4 with Better Human Alignment",
+    "authors": ["Liu", "Iter", "Xu", "Wang", "Xu", "Zhu"],
+    "year": 2023,
+    "tags": ["g-eval", "evaluation", "llm-as-judge"],
+    "referenced_in": ["evaluation-and-iteration.md"],
+    "url": "https://arxiv.org/abs/2303.16634"
+  },
+  {
+    "title": "Ragas: Automated Evaluation of Retrieval Augmented Generation",
+    "authors": ["Es", "James", "Espinosa-Anke", "Schockaert"],
+    "year": 2023,
+    "tags": ["ragas", "rag", "evaluation"],
+    "referenced_in": ["tools-and-frameworks.md", "evaluation-and-iteration.md"],
+    "url": "https://arxiv.org/abs/2309.15217"
+  },
+  {
+    "title": "The Prompt Report: A Systematic Survey of Prompting Techniques",
+    "authors": ["Schulhoff", "Ilie", "Balepur", "Kahadze", "Liu", "Si", "Li", "Gupta", "Han", "Schulhoff", "Dulepet", "Vidyadhara", "Ki", "Agrawal", "Pham", "Kroiz", "Li", "Tao", "Srivastava", "Da Costa", "Gupta", "Rogers", "Goncearenco", "Sarli", "Galynker", "Peskoff", "Carpuat", "White", "Anadkat", "Hoyle", "Resnik"],
+    "year": 2024,
+    "tags": ["survey", "prompting", "taxonomy"],
+    "referenced_in": ["techniques.md", "fundamentals.md"],
+    "url": "https://arxiv.org/abs/2406.06608"
+  },
+  {
+    "title": "Instruction Tuning with GPT-4",
+    "authors": ["Peng", "Li", "He", "Galley", "Gao"],
+    "year": 2023,
+    "tags": ["instruction-tuning", "sft"],
+    "referenced_in": ["fundamentals.md"],
+    "url": "https://arxiv.org/abs/2304.03277"
+  }
+]

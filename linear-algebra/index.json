@@ -1,1 +1,266 @@
-[]
+[
+  {
+    "concept": "Vectors",
+    "file": "vectors-and-spaces.md",
+    "section": "Vectors",
+    "tags": ["fundamentals", "vectors"]
+  },
+  {
+    "concept": "Vectors in AI",
+    "file": "vectors-and-spaces.md",
+    "section": "Vectors in AI",
+    "tags": ["vectors", "embeddings", "ai-connection"]
+  },
+  {
+    "concept": "Linear combination",
+    "file": "vectors-and-spaces.md",
+    "section": "Linear Combination",
+    "tags": ["fundamentals", "operations"]
+  },
+  {
+    "concept": "Linear independence",
+    "file": "vectors-and-spaces.md",
+    "section": "Linear Independence",
+    "tags": ["fundamentals", "independence"]
+  },
+  {
+    "concept": "Span",
+    "file": "vectors-and-spaces.md",
+    "section": "Span",
+    "tags": ["fundamentals", "spaces"]
+  },
+  {
+    "concept": "Basis",
+    "file": "vectors-and-spaces.md",
+    "section": "Basis",
+    "tags": ["fundamentals", "spaces"]
+  },
+  {
+    "concept": "Vector spaces",
+    "file": "vectors-and-spaces.md",
+    "section": "Vector Spaces",
+    "tags": ["fundamentals", "spaces", "axioms"]
+  },
+  {
+    "concept": "Subspaces",
+    "file": "vectors-and-spaces.md",
+    "section": "Subspaces",
+    "tags": ["spaces", "null-space", "column-space"]
+  },
+  {
+    "concept": "Four fundamental subspaces",
+    "file": "vectors-and-spaces.md",
+    "section": "The Four Fundamental Subspaces",
+    "tags": ["spaces", "rank", "lora"]
+  },
+  {
+    "concept": "Change of basis",
+    "file": "vectors-and-spaces.md",
+    "section": "Change of Basis",
+    "tags": ["transformation", "coordinates", "attention"]
+  },
+  {
+    "concept": "Curse of dimensionality",
+    "file": "vectors-and-spaces.md",
+    "section": "Dimensionality and the Curse of Dimensionality",
+    "tags": ["high-dimensional", "embeddings"]
+  },
+  {
+    "concept": "Matrix multiplication",
+    "file": "matrices-and-operations.md",
+    "section": "Matrix Multiplication",
+    "tags": ["operations", "neural-networks", "attention"]
+  },
+  {
+    "concept": "Transpose",
+    "file": "matrices-and-operations.md",
+    "section": "Transpose",
+    "tags": ["operations", "attention"]
+  },
+  {
+    "concept": "Inverse",
+    "file": "matrices-and-operations.md",
+    "section": "Inverse",
+    "tags": ["operations", "invertibility"]
+  },
+  {
+    "concept": "Pseudo-inverse",
+    "file": "matrices-and-operations.md",
+    "section": "Pseudo-Inverse",
+    "tags": ["operations", "least-squares"]
+  },
+  {
+    "concept": "Rank",
+    "file": "matrices-and-operations.md",
+    "section": "Rank",
+    "tags": ["properties", "lora", "compression"]
+  },
+  {
+    "concept": "Determinant",
+    "file": "matrices-and-operations.md",
+    "section": "Determinant",
+    "tags": ["properties", "invertibility"]
+  },
+  {
+    "concept": "Trace",
+    "file": "matrices-and-operations.md",
+    "section": "Trace",
+    "tags": ["properties", "frobenius-norm"]
+  },
+  {
+    "concept": "Special matrices",
+    "file": "matrices-and-operations.md",
+    "section": "Special Matrices",
+    "tags": ["identity", "orthogonal", "symmetric", "sparse"]
+  },
+  {
+    "concept": "Matrix calculus",
+    "file": "matrices-and-operations.md",
+    "section": "Matrix Calculus (Preview)",
+    "tags": ["calculus", "backpropagation", "gradients"]
+  },
+  {
+    "concept": "Dot product",
+    "file": "dot-product-and-similarity.md",
+    "section": "Dot Product (Inner Product)",
+    "tags": ["similarity", "attention", "embeddings"]
+  },
+  {
+    "concept": "Cosine similarity",
+    "file": "dot-product-and-similarity.md",
+    "section": "Cosine Similarity",
+    "tags": ["similarity", "embeddings", "retrieval"]
+  },
+  {
+    "concept": "Projections",
+    "file": "dot-product-and-similarity.md",
+    "section": "Projections",
+    "tags": ["projection", "attention", "pca"]
+  },
+  {
+    "concept": "Orthogonality",
+    "file": "dot-product-and-similarity.md",
+    "section": "Orthogonality",
+    "tags": ["orthogonal", "initialization", "rope"]
+  },
+  {
+    "concept": "Similarity metrics comparison",
+    "file": "dot-product-and-similarity.md",
+    "section": "Similarity Metrics Comparison",
+    "tags": ["similarity", "distance", "comparison"]
+  },
+  {
+    "concept": "Eigenvalues and eigenvectors",
+    "file": "eigenvalues-and-eigenvectors.md",
+    "section": "Definition",
+    "tags": ["eigenvalues", "decomposition"]
+  },
+  {
+    "concept": "Eigendecomposition",
+    "file": "eigenvalues-and-eigenvectors.md",
+    "section": "Eigendecomposition (Spectral Decomposition)",
+    "tags": ["decomposition", "spectral"]
+  },
+  {
+    "concept": "PCA",
+    "file": "eigenvalues-and-eigenvectors.md",
+    "section": "Principal Component Analysis (PCA)",
+    "tags": ["pca", "dimensionality-reduction", "eigenvalues"]
+  },
+  {
+    "concept": "Spectral clustering",
+    "file": "eigenvalues-and-eigenvectors.md",
+    "section": "Spectral Clustering",
+    "tags": ["clustering", "graph", "laplacian"]
+  },
+  {
+    "concept": "Eigenvalues in training",
+    "file": "eigenvalues-and-eigenvectors.md",
+    "section": "Eigenvalues in Neural Network Training",
+    "tags": ["training", "hessian", "learning-rate"]
+  },
+  {
+    "concept": "SVD",
+    "file": "matrix-decomposition.md",
+    "section": "Singular Value Decomposition (SVD)",
+    "tags": ["decomposition", "svd", "compression"]
+  },
+  {
+    "concept": "Truncated SVD",
+    "file": "matrix-decomposition.md",
+    "section": "Truncated SVD (Low-Rank Approximation)",
+    "tags": ["svd", "low-rank", "compression"]
+  },
+  {
+    "concept": "LU decomposition",
+    "file": "matrix-decomposition.md",
+    "section": "LU Decomposition",
+    "tags": ["decomposition", "linear-systems"]
+  },
+  {
+    "concept": "QR decomposition",
+    "file": "matrix-decomposition.md",
+    "section": "QR Decomposition",
+    "tags": ["decomposition", "least-squares", "initialization"]
+  },
+  {
+    "concept": "Cholesky decomposition",
+    "file": "matrix-decomposition.md",
+    "section": "Cholesky Decomposition",
+    "tags": ["decomposition", "gaussian-processes", "sampling"]
+  },
+  {
+    "concept": "NMF",
+    "file": "matrix-decomposition.md",
+    "section": "Non-Negative Matrix Factorization (NMF)",
+    "tags": ["decomposition", "topic-modeling"]
+  },
+  {
+    "concept": "LoRA and low-rank factorization",
+    "file": "matrix-decomposition.md",
+    "section": "LoRA and Low-Rank Factorization",
+    "tags": ["lora", "fine-tuning", "low-rank"]
+  },
+  {
+    "concept": "L1 norm",
+    "file": "norms-and-distances.md",
+    "section": "L1 Norm (Manhattan Norm)",
+    "tags": ["norm", "regularization", "sparsity"]
+  },
+  {
+    "concept": "L2 norm",
+    "file": "norms-and-distances.md",
+    "section": "L2 Norm (Euclidean Norm)",
+    "tags": ["norm", "regularization", "gradient-clipping"]
+  },
+  {
+    "concept": "Frobenius norm",
+    "file": "norms-and-distances.md",
+    "section": "Frobenius Norm",
+    "tags": ["matrix-norm", "regularization"]
+  },
+  {
+    "concept": "Spectral norm",
+    "file": "norms-and-distances.md",
+    "section": "Spectral Norm (Operator Norm)",
+    "tags": ["matrix-norm", "gan", "lipschitz"]
+  },
+  {
+    "concept": "Distance metrics",
+    "file": "norms-and-distances.md",
+    "section": "Distance Metrics",
+    "tags": ["distance", "similarity", "comparison"]
+  },
+  {
+    "concept": "Regularization through norms",
+    "file": "norms-and-distances.md",
+    "section": "Regularization Through Norms",
+    "tags": ["regularization", "l1", "l2", "weight-decay"]
+  },
+  {
+    "concept": "Gradient clipping",
+    "file": "norms-and-distances.md",
+    "section": "Gradient Clipping",
+    "tags": ["training", "gradients", "norms"]
+  }
+]
