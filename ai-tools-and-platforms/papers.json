@@ -1,1 +1,161 @@
-[]
+[
+  {
+    "title": "Attention Is All You Need",
+    "authors": ["Vaswani", "Shazeer", "Parmar", "Uszkoreit", "Jones", "Gomez", "Kaiser", "Polosukhin"],
+    "year": 2017,
+    "tags": ["transformer", "architecture", "foundation"],
+    "referenced_in": ["llm-providers.md", "development-frameworks.md"],
+    "url": "https://arxiv.org/abs/1706.03762"
+  },
+  {
+    "title": "Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs",
+    "authors": ["Malkov", "Yashunin"],
+    "year": 2018,
+    "tags": ["hnsw", "vector-search", "algorithm"],
+    "referenced_in": ["vector-databases.md"],
+    "url": "https://arxiv.org/abs/1603.09320"
+  },
+  {
+    "title": "Billion-scale similarity search with GPUs (FAISS)",
+    "authors": ["Johnson", "Douze", "Jégou"],
+    "year": 2017,
+    "tags": ["faiss", "vector-search", "gpu"],
+    "referenced_in": ["vector-databases.md"],
+    "url": "https://arxiv.org/abs/1702.08734"
+  },
+  {
+    "title": "Product Quantization for Nearest Neighbor Search",
+    "authors": ["Jégou", "Douze", "Schmid"],
+    "year": 2011,
+    "tags": ["product-quantization", "compression", "vector-search"],
+    "referenced_in": ["vector-databases.md"],
+    "url": "https://ieeexplore.ieee.org/document/5432202"
+  },
+  {
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "authors": ["Lewis", "Perez", "Piktus", "Petroni", "Karpukhin", "et al."],
+    "year": 2020,
+    "tags": ["rag", "retrieval", "generation"],
+    "referenced_in": ["development-frameworks.md", "vector-databases.md"],
+    "url": "https://arxiv.org/abs/2005.11401"
+  },
+  {
+    "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+    "authors": ["Hu", "Shen", "Wallis", "Allen-Zhu", "Li", "Wang", "Wang", "Chen"],
+    "year": 2021,
+    "tags": ["lora", "fine-tuning", "peft"],
+    "referenced_in": ["fine-tuning-platforms.md"],
+    "url": "https://arxiv.org/abs/2106.09685"
+  },
+  {
+    "title": "QLoRA: Efficient Finetuning of Quantized Language Models",
+    "authors": ["Dettmers", "Pagnoni", "Holtzman", "Zettlemoyer"],
+    "year": 2023,
+    "tags": ["qlora", "quantization", "fine-tuning"],
+    "referenced_in": ["fine-tuning-platforms.md"],
+    "url": "https://arxiv.org/abs/2305.14314"
+  },
+  {
+    "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+    "authors": ["Kwon", "Li", "Zhuang", "Sheng", "Zheng", "Yu", "Gonzalez", "Zhang", "Stoica"],
+    "year": 2023,
+    "tags": ["vllm", "paged-attention", "serving"],
+    "referenced_in": ["mlops-and-deployment.md"],
+    "url": "https://arxiv.org/abs/2309.06180"
+  },
+  {
+    "title": "GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers",
+    "authors": ["Frantar", "Ashkboos", "Hoefler", "Alistarh"],
+    "year": 2023,
+    "tags": ["gptq", "quantization", "inference"],
+    "referenced_in": ["local-and-open-source.md", "mlops-and-deployment.md"],
+    "url": "https://arxiv.org/abs/2210.17323"
+  },
+  {
+    "title": "AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration",
+    "authors": ["Lin", "Tang", "Yang", "Zhang", "Xiao", "Gan", "Han"],
+    "year": 2023,
+    "tags": ["awq", "quantization", "inference"],
+    "referenced_in": ["local-and-open-source.md", "mlops-and-deployment.md"],
+    "url": "https://arxiv.org/abs/2306.00978"
+  },
+  {
+    "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+    "authors": ["Zheng", "Chiang", "Sheng", "et al."],
+    "year": 2023,
+    "tags": ["llm-as-judge", "evaluation", "benchmark"],
+    "referenced_in": ["evaluation-and-observability.md"],
+    "url": "https://arxiv.org/abs/2306.05685"
+  },
+  {
+    "title": "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines",
+    "authors": ["Khattab", "Singhvi", "Maheshwari", "et al."],
+    "year": 2023,
+    "tags": ["dspy", "optimization", "programmatic-prompts"],
+    "referenced_in": ["development-frameworks.md"],
+    "url": "https://arxiv.org/abs/2310.03714"
+  },
+  {
+    "title": "Ragas: Automated Evaluation of Retrieval Augmented Generation",
+    "authors": ["Es", "James", "Espinosa-Anke", "Schockaert"],
+    "year": 2023,
+    "tags": ["ragas", "rag", "evaluation"],
+    "referenced_in": ["evaluation-and-observability.md"],
+    "url": "https://arxiv.org/abs/2309.15217"
+  },
+  {
+    "title": "Milvus: A Purpose-Built Vector Data Management System",
+    "authors": ["Wang", "Yi", "Guo", "et al."],
+    "year": 2021,
+    "tags": ["milvus", "vector-database"],
+    "referenced_in": ["vector-databases.md"]
+  },
+  {
+    "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+    "authors": ["Yao", "Zhao", "Yu", "Du", "Shafran", "Narasimhan", "Cao"],
+    "year": 2023,
+    "tags": ["react", "agents", "tool-use"],
+    "referenced_in": ["development-frameworks.md"],
+    "url": "https://arxiv.org/abs/2210.03629"
+  },
+  {
+    "title": "Llama 2: Open Foundation and Fine-Tuned Chat Models",
+    "authors": ["Touvron", "Martin", "Stone", "et al."],
+    "year": 2023,
+    "tags": ["llama", "open-weight", "chat"],
+    "referenced_in": ["llm-providers.md", "local-and-open-source.md", "fine-tuning-platforms.md"],
+    "url": "https://arxiv.org/abs/2307.09288"
+  },
+  {
+    "title": "Mixtral of Experts",
+    "authors": ["Jiang", "Sablayrolles", "Roux", "et al."],
+    "year": 2024,
+    "tags": ["mixtral", "moe", "open-weight"],
+    "referenced_in": ["llm-providers.md", "local-and-open-source.md"],
+    "url": "https://arxiv.org/abs/2401.04088"
+  },
+  {
+    "title": "Fast Inference from Transformers via Speculative Decoding",
+    "authors": ["Leviathan", "Kalman", "Matias"],
+    "year": 2023,
+    "tags": ["speculative-decoding", "inference", "speedup"],
+    "referenced_in": ["mlops-and-deployment.md"],
+    "url": "https://arxiv.org/abs/2211.17192"
+  },
+  {
+    "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+    "authors": ["Dao", "Fu", "Ermon", "Rudra", "Ré"],
+    "year": 2022,
+    "tags": ["flash-attention", "efficiency", "gpu"],
+    "referenced_in": ["mlops-and-deployment.md"],
+    "url": "https://arxiv.org/abs/2205.14135"
+  },
+  {
+    "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+    "authors": ["Rafailov", "Sharma", "Mitchell", "Manning", "Ermon", "Finn"],
+    "year": 2023,
+    "tags": ["dpo", "alignment", "fine-tuning"],
+    "referenced_in": ["fine-tuning-platforms.md"],
+    "url": "https://arxiv.org/abs/2305.18290"
+  }
+]
