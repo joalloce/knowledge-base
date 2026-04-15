@@ -1,0 +1,182 @@
+[
+  {
+    "name": "OpenAI API Documentation",
+    "url": "https://platform.openai.com/docs",
+    "type": "documentation",
+    "description": "Official API docs for GPT models, function calling, structured outputs, and fine-tuning."
+  },
+  {
+    "name": "Anthropic API Documentation",
+    "url": "https://docs.anthropic.com/",
+    "type": "documentation",
+    "description": "Official docs for Claude models, tool use, prompt caching, and extended thinking."
+  },
+  {
+    "name": "Google AI for Developers (Gemini)",
+    "url": "https://ai.google.dev/",
+    "type": "documentation",
+    "description": "Gemini API docs, SDKs, and tutorials for multimodal AI."
+  },
+  {
+    "name": "LangChain Documentation",
+    "url": "https://python.langchain.com/",
+    "type": "documentation",
+    "description": "Framework for building LLM applications with chains, agents, and retrieval."
+  },
+  {
+    "name": "LlamaIndex Documentation",
+    "url": "https://docs.llamaindex.ai/",
+    "type": "documentation",
+    "description": "Data framework for RAG, connecting data sources to LLMs."
+  },
+  {
+    "name": "DSPy",
+    "url": "https://dspy.ai/",
+    "type": "framework",
+    "description": "Programmatic prompt optimization — compile declarative LLM calls into pipelines."
+  },
+  {
+    "name": "Vercel AI SDK",
+    "url": "https://sdk.vercel.ai/",
+    "type": "documentation",
+    "description": "TypeScript SDK for building AI-powered web applications with streaming UI."
+  },
+  {
+    "name": "Pinecone Documentation",
+    "url": "https://docs.pinecone.io/",
+    "type": "documentation",
+    "description": "Managed vector database for semantic search and RAG."
+  },
+  {
+    "name": "Weaviate Documentation",
+    "url": "https://weaviate.io/developers/weaviate",
+    "type": "documentation",
+    "description": "Open-source vector database with built-in vectorization and hybrid search."
+  },
+  {
+    "name": "Qdrant Documentation",
+    "url": "https://qdrant.tech/documentation/",
+    "type": "documentation",
+    "description": "High-performance vector database with rich filtering and payload support."
+  },
+  {
+    "name": "ChromaDB",
+    "url": "https://docs.trychroma.com/",
+    "type": "documentation",
+    "description": "Simple, embedded vector database for prototyping and small-scale applications."
+  },
+  {
+    "name": "pgvector",
+    "url": "https://github.com/pgvector/pgvector",
+    "type": "repository",
+    "description": "PostgreSQL extension for vector similarity search."
+  },
+  {
+    "name": "vLLM Documentation",
+    "url": "https://docs.vllm.ai/",
+    "type": "documentation",
+    "description": "High-throughput LLM serving engine with PagedAttention."
+  },
+  {
+    "name": "Ollama",
+    "url": "https://ollama.ai/",
+    "type": "tool",
+    "description": "Simple local LLM runner — download and run models with one command."
+  },
+  {
+    "name": "llama.cpp",
+    "url": "https://github.com/ggerganov/llama.cpp",
+    "type": "repository",
+    "description": "C/C++ LLM inference engine supporting CPU and GPU, GGUF format."
+  },
+  {
+    "name": "LM Studio",
+    "url": "https://lmstudio.ai/",
+    "type": "tool",
+    "description": "GUI application for downloading, running, and chatting with local LLMs."
+  },
+  {
+    "name": "Hugging Face Text Generation Inference (TGI)",
+    "url": "https://huggingface.co/docs/text-generation-inference/",
+    "type": "documentation",
+    "description": "Hugging Face's production serving solution for LLMs."
+  },
+  {
+    "name": "Together AI",
+    "url": "https://www.together.ai/",
+    "type": "platform",
+    "description": "Cloud platform for inference and fine-tuning of open-weight models."
+  },
+  {
+    "name": "Fireworks AI",
+    "url": "https://fireworks.ai/",
+    "type": "platform",
+    "description": "Fast inference and LoRA fine-tuning platform for open models."
+  },
+  {
+    "name": "Unsloth",
+    "url": "https://github.com/unslothai/unsloth",
+    "type": "library",
+    "description": "2x faster, 70% less memory LoRA/QLoRA fine-tuning with custom CUDA kernels."
+  },
+  {
+    "name": "Axolotl",
+    "url": "https://github.com/OpenAccess-AI-Collective/axolotl",
+    "type": "library",
+    "description": "Config-driven fine-tuning tool supporting LoRA, QLoRA, DPO, and full fine-tune."
+  },
+  {
+    "name": "LangSmith",
+    "url": "https://smith.langchain.com/",
+    "type": "platform",
+    "description": "LangChain's observability and evaluation platform for LLM applications."
+  },
+  {
+    "name": "Langfuse",
+    "url": "https://langfuse.com/",
+    "type": "platform",
+    "description": "Open-source LLM engineering platform — tracing, prompt management, evaluation."
+  },
+  {
+    "name": "Braintrust",
+    "url": "https://www.braintrust.dev/",
+    "type": "platform",
+    "description": "Evaluation-first platform for comparing and iterating on LLM outputs."
+  },
+  {
+    "name": "Helicone",
+    "url": "https://www.helicone.ai/",
+    "type": "platform",
+    "description": "Proxy-based LLM observability with logging, caching, and rate limiting."
+  },
+  {
+    "name": "Promptfoo",
+    "url": "https://www.promptfoo.dev/",
+    "type": "library",
+    "description": "CLI-based prompt testing and evaluation tool with CI integration."
+  },
+  {
+    "name": "Arize Phoenix",
+    "url": "https://phoenix.arize.com/",
+    "type": "library",
+    "description": "Open-source observability library for LLM tracing and evaluation."
+  },
+  {
+    "name": "Modal",
+    "url": "https://modal.com/",
+    "type": "platform",
+    "description": "Serverless GPU compute — run LLM inference and training with auto-scaling."
+  },
+  {
+    "name": "RunPod",
+    "url": "https://www.runpod.io/",
+    "type": "platform",
+    "description": "GPU cloud for ML workloads — serverless and pod-based options."
+  },
+  {
+    "name": "Hugging Face Open LLM Leaderboard",
+    "url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard",
+    "type": "benchmark",
+    "description": "Community benchmark comparing open-weight LLMs across standard evals."
+  }
+]
