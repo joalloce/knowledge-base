@@ -1,0 +1,5939 @@
+[
+  {
+    "concept": "Machine Learning",
+    "file": "foundations.md",
+    "section": "Machine Learning",
+    "tags": [
+      "foundations",
+      "ml"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Supervised Learning",
+    "file": "foundations.md",
+    "section": "Supervised Learning",
+    "tags": [
+      "ml",
+      "classification",
+      "regression"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Unsupervised Learning",
+    "file": "foundations.md",
+    "section": "Unsupervised Learning",
+    "tags": [
+      "ml",
+      "clustering"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Reinforcement Learning",
+    "file": "foundations.md",
+    "section": "Reinforcement Learning",
+    "tags": [
+      "ml",
+      "rl",
+      "agents"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Self-supervised Learning",
+    "file": "foundations.md",
+    "section": "Semi-supervised and Self-supervised Learning",
+    "tags": [
+      "ml",
+      "pre-training"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Bias-Variance Tradeoff",
+    "file": "foundations.md",
+    "section": "Bias-Variance Tradeoff",
+    "tags": [
+      "ml",
+      "theory"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Overfitting",
+    "file": "foundations.md",
+    "section": "Overfitting and Regularization",
+    "tags": [
+      "ml",
+      "regularization"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Loss Functions",
+    "file": "foundations.md",
+    "section": "Loss Functions and Optimization",
+    "tags": [
+      "ml",
+      "optimization"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Gradient Descent",
+    "file": "foundations.md",
+    "section": "Loss Functions and Optimization",
+    "tags": [
+      "optimization",
+      "training"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Adam Optimizer",
+    "file": "foundations.md",
+    "section": "Loss Functions and Optimization",
+    "tags": [
+      "optimization",
+      "training"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Deep Learning",
+    "file": "foundations.md",
+    "section": "Deep Learning",
+    "tags": [
+      "foundations",
+      "neural-networks"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Backpropagation",
+    "file": "foundations.md",
+    "section": "Backpropagation",
+    "tags": [
+      "deep-learning",
+      "training"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Vanishing Gradients",
+    "file": "foundations.md",
+    "section": "Vanishing/Exploding Gradients",
+    "tags": [
+      "deep-learning",
+      "training"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "CNNs",
+    "file": "foundations.md",
+    "section": "CNNs (Convolutional Neural Networks)",
+    "tags": [
+      "deep-learning",
+      "computer-vision"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "RNNs",
+    "file": "foundations.md",
+    "section": "RNNs (Recurrent Neural Networks)",
+    "tags": [
+      "deep-learning",
+      "sequence-modeling"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "LSTM",
+    "file": "foundations.md",
+    "section": "RNNs (Recurrent Neural Networks)",
+    "tags": [
+      "deep-learning",
+      "sequence-modeling"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "GANs",
+    "file": "foundations.md",
+    "section": "GANs (Generative Adversarial Networks)",
+    "tags": [
+      "deep-learning",
+      "generative"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "VAE",
+    "file": "foundations.md",
+    "section": "Autoencoders and VAEs",
+    "tags": [
+      "deep-learning",
+      "generative"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Diffusion Models",
+    "file": "foundations.md",
+    "section": "Diffusion Models",
+    "tags": [
+      "deep-learning",
+      "generative",
+      "image"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "NLP",
+    "file": "foundations.md",
+    "section": "Natural Language Processing (NLP)",
+    "tags": [
+      "nlp",
+      "foundations"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Bag-of-Words",
+    "file": "foundations.md",
+    "section": "Statistical NLP (1990s\u20132010s)",
+    "tags": [
+      "nlp",
+      "classical"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "TF-IDF",
+    "file": "foundations.md",
+    "section": "Statistical NLP (1990s\u20132010s)",
+    "tags": [
+      "nlp",
+      "classical",
+      "retrieval"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Word2Vec",
+    "file": "foundations.md",
+    "section": "Word Embeddings (2013\u20132017)",
+    "tags": [
+      "nlp",
+      "embeddings"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "GloVe",
+    "file": "foundations.md",
+    "section": "Word Embeddings (2013\u20132017)",
+    "tags": [
+      "nlp",
+      "embeddings"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "FastText",
+    "file": "foundations.md",
+    "section": "Word Embeddings (2013\u20132017)",
+    "tags": [
+      "nlp",
+      "embeddings"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "ELMo",
+    "file": "foundations.md",
+    "section": "Pre-trained Language Models (2018\u2013present)",
+    "tags": [
+      "nlp",
+      "embeddings",
+      "contextual"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "BERT",
+    "file": "foundations.md",
+    "section": "Pre-trained Language Models (2018\u2013present)",
+    "tags": [
+      "nlp",
+      "transformer",
+      "pre-training"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "T5",
+    "file": "foundations.md",
+    "section": "Pre-trained Language Models (2018\u2013present)",
+    "tags": [
+      "nlp",
+      "transformer",
+      "text-to-text"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Transformer Architecture",
+    "file": "modern-ai.md",
+    "section": "Transformers",
+    "tags": [
+      "architecture",
+      "attention"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Self-Attention",
+    "file": "modern-ai.md",
+    "section": "Self-Attention Mechanism",
+    "tags": [
+      "architecture",
+      "attention"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Multi-Head Attention",
+    "file": "modern-ai.md",
+    "section": "Multi-Head Attention",
+    "tags": [
+      "architecture",
+      "attention"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Positional Encoding",
+    "file": "modern-ai.md",
+    "section": "Positional Encoding",
+    "tags": [
+      "architecture",
+      "transformer"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "RoPE",
+    "file": "modern-ai.md",
+    "section": "Positional Encoding",
+    "tags": [
+      "architecture",
+      "positional-encoding"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "ALiBi",
+    "file": "modern-ai.md",
+    "section": "Positional Encoding",
+    "tags": [
+      "architecture",
+      "positional-encoding"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Encoder-Decoder",
+    "file": "modern-ai.md",
+    "section": "Architecture Variants",
+    "tags": [
+      "architecture",
+      "transformer"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Decoder-Only",
+    "file": "modern-ai.md",
+    "section": "Architecture Variants",
+    "tags": [
+      "architecture",
+      "transformer",
+      "llm"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Large Language Models",
+    "file": "modern-ai.md",
+    "section": "Large Language Models (LLMs)",
+    "tags": [
+      "llm",
+      "models"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "GPT Series",
+    "file": "modern-ai.md",
+    "section": "GPT Series (OpenAI)",
+    "tags": [
+      "llm",
+      "openai"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Claude",
+    "file": "modern-ai.md",
+    "section": "Claude Family (Anthropic)",
+    "tags": [
+      "llm",
+      "anthropic"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Llama",
+    "file": "modern-ai.md",
+    "section": "Llama Series (Meta)",
+    "tags": [
+      "llm",
+      "meta",
+      "open-weight"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Gemini",
+    "file": "modern-ai.md",
+    "section": "Gemini Family (Google DeepMind)",
+    "tags": [
+      "llm",
+      "google"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Mistral",
+    "file": "modern-ai.md",
+    "section": "Other Notable LLMs",
+    "tags": [
+      "llm",
+      "open-weight"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "RAG",
+    "file": "modern-ai.md",
+    "section": "Retrieval-Augmented Generation (RAG)",
+    "tags": [
+      "rag",
+      "retrieval",
+      "generation"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "RAG Architecture",
+    "file": "modern-ai.md",
+    "section": "RAG Architecture",
+    "tags": [
+      "rag",
+      "architecture"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Advanced RAG",
+    "file": "modern-ai.md",
+    "section": "Advanced RAG Techniques",
+    "tags": [
+      "rag",
+      "retrieval"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "AI Agents",
+    "file": "modern-ai.md",
+    "section": "Agents",
+    "tags": [
+      "agents",
+      "tool-use",
+      "planning"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "ReAct",
+    "file": "modern-ai.md",
+    "section": "The ReAct Pattern",
+    "tags": [
+      "agents",
+      "reasoning"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Chain-of-Thought",
+    "file": "modern-ai.md",
+    "section": "Planning Approaches",
+    "tags": [
+      "reasoning",
+      "prompting"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Tree-of-Thought",
+    "file": "modern-ai.md",
+    "section": "Planning Approaches",
+    "tags": [
+      "reasoning",
+      "planning"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Reflexion",
+    "file": "modern-ai.md",
+    "section": "Planning Approaches",
+    "tags": [
+      "agents",
+      "self-reflection"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Tool Use",
+    "file": "modern-ai.md",
+    "section": "Tool Use",
+    "tags": [
+      "agents",
+      "tool-use"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "MCP (Model Context Protocol)",
+    "file": "modern-ai.md",
+    "section": "Model Context Protocol (MCP)",
+    "tags": [
+      "agents",
+      "protocol",
+      "tools"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Multimodal AI",
+    "file": "modern-ai.md",
+    "section": "Multimodal AI",
+    "tags": [
+      "multimodal",
+      "vision",
+      "audio"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Whisper",
+    "file": "modern-ai.md",
+    "section": "Speech and Audio Models",
+    "tags": [
+      "multimodal",
+      "speech"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Pre-training",
+    "file": "training-and-data.md",
+    "section": "Pre-training",
+    "tags": [
+      "training",
+      "pre-training"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Next-Token Prediction",
+    "file": "training-and-data.md",
+    "section": "Training Objectives",
+    "tags": [
+      "training",
+      "objective"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Masked Language Modeling",
+    "file": "training-and-data.md",
+    "section": "Training Objectives",
+    "tags": [
+      "training",
+      "objective",
+      "bert"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Training Data Sources",
+    "file": "training-and-data.md",
+    "section": "Training Data Sources",
+    "tags": [
+      "training",
+      "data",
+      "datasets"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Common Crawl",
+    "file": "training-and-data.md",
+    "section": "Training Data Sources",
+    "tags": [
+      "dataset",
+      "web"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "The Pile",
+    "file": "training-and-data.md",
+    "section": "Training Data Sources",
+    "tags": [
+      "dataset",
+      "open-source"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Data Processing Pipeline",
+    "file": "training-and-data.md",
+    "section": "Data Processing Pipeline",
+    "tags": [
+      "training",
+      "data",
+      "preprocessing"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Distributed Training",
+    "file": "training-and-data.md",
+    "section": "Distributed Training Techniques",
+    "tags": [
+      "training",
+      "compute",
+      "parallelism"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Data Parallelism",
+    "file": "training-and-data.md",
+    "section": "Distributed Training Techniques",
+    "tags": [
+      "training",
+      "parallelism"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Tensor Parallelism",
+    "file": "training-and-data.md",
+    "section": "Distributed Training Techniques",
+    "tags": [
+      "training",
+      "parallelism"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "ZeRO",
+    "file": "training-and-data.md",
+    "section": "Distributed Training Techniques",
+    "tags": [
+      "training",
+      "optimization",
+      "deepspeed"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Chinchilla Scaling Laws",
+    "file": "training-and-data.md",
+    "section": "Scaling Laws",
+    "tags": [
+      "scaling-laws",
+      "training"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Fine-tuning",
+    "file": "training-and-data.md",
+    "section": "Fine-tuning",
+    "tags": [
+      "fine-tuning",
+      "training"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "LoRA",
+    "file": "training-and-data.md",
+    "section": "LoRA (Low-Rank Adaptation)",
+    "tags": [
+      "fine-tuning",
+      "peft"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "QLoRA",
+    "file": "training-and-data.md",
+    "section": "QLoRA",
+    "tags": [
+      "fine-tuning",
+      "peft",
+      "quantization"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Instruction Tuning",
+    "file": "training-and-data.md",
+    "section": "Instruction Tuning",
+    "tags": [
+      "fine-tuning",
+      "instruction-following"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "DPO",
+    "file": "training-and-data.md",
+    "section": "Preference Tuning / Direct Alignment",
+    "tags": [
+      "alignment",
+      "preference-learning"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "RLHF",
+    "file": "training-and-data.md",
+    "section": "RLHF",
+    "tags": [
+      "alignment",
+      "training",
+      "rl"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Constitutional AI",
+    "file": "training-and-data.md",
+    "section": "Constitutional AI (Anthropic)",
+    "tags": [
+      "alignment",
+      "safety"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "RLAIF",
+    "file": "training-and-data.md",
+    "section": "RLAIF",
+    "tags": [
+      "alignment",
+      "ai-feedback"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Synthetic Data",
+    "file": "training-and-data.md",
+    "section": "Synthetic Data",
+    "tags": [
+      "training",
+      "data",
+      "synthetic"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Phi Models",
+    "file": "training-and-data.md",
+    "section": "The Phi Series (Microsoft)",
+    "tags": [
+      "synthetic-data",
+      "small-models"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Vector Embeddings",
+    "file": "retrieval-and-knowledge-systems.md",
+    "section": "Vector Embeddings",
+    "tags": [
+      "embeddings",
+      "retrieval"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Sentence-BERT",
+    "file": "retrieval-and-knowledge-systems.md",
+    "section": "Sentence and Document Embeddings",
+    "tags": [
+      "embeddings",
+      "retrieval"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Embedding Models Comparison",
+    "file": "retrieval-and-knowledge-systems.md",
+    "section": "Modern Embedding Models Comparison",
+    "tags": [
+      "embeddings",
+      "comparison"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Cosine Similarity",
+    "file": "retrieval-and-knowledge-systems.md",
+    "section": "Distance Metrics",
+    "tags": [
+      "embeddings",
+      "math"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "MTEB Benchmark",
+    "file": "retrieval-and-knowledge-systems.md",
+    "section": "Embedding Benchmarks: MTEB",
+    "tags": [
+      "evaluation",
+      "embeddings"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Vector Databases",
+    "file": "retrieval-and-knowledge-systems.md",
+    "section": "Vector Databases",
+    "tags": [
+      "retrieval",
+      "storage"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "HNSW",
+    "file": "retrieval-and-knowledge-systems.md",
+    "section": "Indexing Methods",
+    "tags": [
+      "retrieval",
+      "algorithm"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "ChromaDB",
+    "file": "retrieval-and-knowledge-systems.md",
+    "section": "ChromaDB",
+    "tags": [
+      "vector-db",
+      "tools"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Pinecone",
+    "file": "retrieval-and-knowledge-systems.md",
+    "section": "Pinecone",
+    "tags": [
+      "vector-db",
+      "tools"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "pgvector",
+    "file": "retrieval-and-knowledge-systems.md",
+    "section": "pgvector",
+    "tags": [
+      "vector-db",
+      "postgres"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Weaviate",
+    "file": "retrieval-and-knowledge-systems.md",
+    "section": "Weaviate",
+    "tags": [
+      "vector-db",
+      "tools"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Qdrant",
+    "file": "retrieval-and-knowledge-systems.md",
+    "section": "Qdrant",
+    "tags": [
+      "vector-db",
+      "tools"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Milvus",
+    "file": "retrieval-and-knowledge-systems.md",
+    "section": "Milvus",
+    "tags": [
+      "vector-db",
+      "tools"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "FAISS",
+    "file": "retrieval-and-knowledge-systems.md",
+    "section": "FAISS",
+    "tags": [
+      "vector-db",
+      "library"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Chunking Strategies",
+    "file": "retrieval-and-knowledge-systems.md",
+    "section": "Chunking Strategies",
+    "tags": [
+      "rag",
+      "preprocessing"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Semantic Chunking",
+    "file": "retrieval-and-knowledge-systems.md",
+    "section": "Chunking Strategies",
+    "tags": [
+      "rag",
+      "preprocessing"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "RAG Pipelines",
+    "file": "retrieval-and-knowledge-systems.md",
+    "section": "RAG Pipelines",
+    "tags": [
+      "rag",
+      "architecture"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Naive RAG",
+    "file": "retrieval-and-knowledge-systems.md",
+    "section": "Naive RAG",
+    "tags": [
+      "rag"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Advanced RAG",
+    "file": "retrieval-and-knowledge-systems.md",
+    "section": "Advanced RAG",
+    "tags": [
+      "rag",
+      "techniques"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Agentic RAG",
+    "file": "retrieval-and-knowledge-systems.md",
+    "section": "Modular / Agentic RAG",
+    "tags": [
+      "rag",
+      "agents"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Self-RAG",
+    "file": "retrieval-and-knowledge-systems.md",
+    "section": "Modular / Agentic RAG",
+    "tags": [
+      "rag",
+      "self-reflection"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "CRAG",
+    "file": "retrieval-and-knowledge-systems.md",
+    "section": "Modular / Agentic RAG",
+    "tags": [
+      "rag",
+      "correction"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "HyDE",
+    "file": "retrieval-and-knowledge-systems.md",
+    "section": "Advanced RAG",
+    "tags": [
+      "rag",
+      "retrieval"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Reranking",
+    "file": "retrieval-and-knowledge-systems.md",
+    "section": "Reranking",
+    "tags": [
+      "retrieval",
+      "ranking"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "ColBERT",
+    "file": "retrieval-and-knowledge-systems.md",
+    "section": "ColBERT",
+    "tags": [
+      "retrieval",
+      "reranking"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Cross-Encoders vs Bi-Encoders",
+    "file": "retrieval-and-knowledge-systems.md",
+    "section": "Reranking",
+    "tags": [
+      "retrieval",
+      "architecture"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Knowledge Graphs",
+    "file": "retrieval-and-knowledge-systems.md",
+    "section": "Knowledge Graphs",
+    "tags": [
+      "knowledge-graph",
+      "structured"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Neo4j",
+    "file": "retrieval-and-knowledge-systems.md",
+    "section": "Knowledge Graphs",
+    "tags": [
+      "knowledge-graph",
+      "tools"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "GraphRAG",
+    "file": "retrieval-and-knowledge-systems.md",
+    "section": "GraphRAG (Microsoft, 2024)",
+    "tags": [
+      "rag",
+      "knowledge-graph"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Hybrid Search",
+    "file": "retrieval-and-knowledge-systems.md",
+    "section": "Hybrid Search",
+    "tags": [
+      "retrieval",
+      "search"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "BM25",
+    "file": "retrieval-and-knowledge-systems.md",
+    "section": "Hybrid Search",
+    "tags": [
+      "retrieval",
+      "keyword-search"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "SPLADE",
+    "file": "retrieval-and-knowledge-systems.md",
+    "section": "Hybrid Search",
+    "tags": [
+      "retrieval",
+      "sparse"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Reciprocal Rank Fusion",
+    "file": "retrieval-and-knowledge-systems.md",
+    "section": "Hybrid Search",
+    "tags": [
+      "retrieval",
+      "fusion"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Semantic Search",
+    "file": "retrieval-and-knowledge-systems.md",
+    "section": "Semantic Search",
+    "tags": [
+      "retrieval",
+      "search"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Hallucination",
+    "file": "key-challenges.md",
+    "section": "Hallucination",
+    "tags": [
+      "challenges",
+      "factuality"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Hallucination Mitigation",
+    "file": "key-challenges.md",
+    "section": "Hallucination",
+    "tags": [
+      "challenges",
+      "rag",
+      "verification"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Alignment",
+    "file": "key-challenges.md",
+    "section": "Alignment",
+    "tags": [
+      "challenges",
+      "safety"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Outer vs Inner Alignment",
+    "file": "key-challenges.md",
+    "section": "Alignment",
+    "tags": [
+      "alignment",
+      "theory"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Evaluation Benchmarks",
+    "file": "key-challenges.md",
+    "section": "Evaluation",
+    "tags": [
+      "evaluation",
+      "benchmarks"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "MMLU",
+    "file": "key-challenges.md",
+    "section": "Evaluation",
+    "tags": [
+      "evaluation",
+      "benchmark"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "HumanEval",
+    "file": "key-challenges.md",
+    "section": "Evaluation",
+    "tags": [
+      "evaluation",
+      "benchmark",
+      "code"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "GSM8K",
+    "file": "key-challenges.md",
+    "section": "Evaluation",
+    "tags": [
+      "evaluation",
+      "benchmark",
+      "math"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Chatbot Arena",
+    "file": "key-challenges.md",
+    "section": "Evaluation",
+    "tags": [
+      "evaluation",
+      "elo",
+      "crowdsourced"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "LLM-as-Judge",
+    "file": "key-challenges.md",
+    "section": "Evaluation",
+    "tags": [
+      "evaluation",
+      "methodology"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Data Contamination",
+    "file": "key-challenges.md",
+    "section": "Evaluation",
+    "tags": [
+      "evaluation",
+      "limitations"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Context Windows",
+    "file": "key-challenges.md",
+    "section": "Context Windows",
+    "tags": [
+      "challenges",
+      "architecture"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Lost in the Middle",
+    "file": "key-challenges.md",
+    "section": "Context Windows",
+    "tags": [
+      "context-window",
+      "attention"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Scaling Laws",
+    "file": "key-challenges.md",
+    "section": "Scaling Laws",
+    "tags": [
+      "scaling",
+      "training",
+      "compute"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Test-Time Compute",
+    "file": "key-challenges.md",
+    "section": "Scaling Laws",
+    "tags": [
+      "scaling",
+      "inference"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Mechanistic Interpretability",
+    "file": "key-challenges.md",
+    "section": "Safety and Interpretability",
+    "tags": [
+      "interpretability",
+      "safety"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Superposition",
+    "file": "key-challenges.md",
+    "section": "Safety and Interpretability",
+    "tags": [
+      "interpretability",
+      "features"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Sparse Autoencoders",
+    "file": "key-challenges.md",
+    "section": "Safety and Interpretability",
+    "tags": [
+      "interpretability",
+      "tools"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Red-teaming",
+    "file": "key-challenges.md",
+    "section": "Safety and Interpretability",
+    "tags": [
+      "safety",
+      "evaluation"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "EU AI Act",
+    "file": "key-challenges.md",
+    "section": "Safety and Interpretability",
+    "tags": [
+      "regulation",
+      "policy"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "AI Safety",
+    "file": "key-challenges.md",
+    "section": "Safety and Interpretability",
+    "tags": [
+      "safety",
+      "organizations"
+    ],
+    "topic": "ai-research"
+  },
+  {
+    "concept": "Vectors",
+    "file": "vectors-and-spaces.md",
+    "section": "Vectors",
+    "tags": [
+      "fundamentals",
+      "vectors"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "Vectors in AI",
+    "file": "vectors-and-spaces.md",
+    "section": "Vectors in AI",
+    "tags": [
+      "vectors",
+      "embeddings",
+      "ai-connection"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "Linear combination",
+    "file": "vectors-and-spaces.md",
+    "section": "Linear Combination",
+    "tags": [
+      "fundamentals",
+      "operations"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "Linear independence",
+    "file": "vectors-and-spaces.md",
+    "section": "Linear Independence",
+    "tags": [
+      "fundamentals",
+      "independence"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "Span",
+    "file": "vectors-and-spaces.md",
+    "section": "Span",
+    "tags": [
+      "fundamentals",
+      "spaces"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "Basis",
+    "file": "vectors-and-spaces.md",
+    "section": "Basis",
+    "tags": [
+      "fundamentals",
+      "spaces"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "Vector spaces",
+    "file": "vectors-and-spaces.md",
+    "section": "Vector Spaces",
+    "tags": [
+      "fundamentals",
+      "spaces",
+      "axioms"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "Subspaces",
+    "file": "vectors-and-spaces.md",
+    "section": "Subspaces",
+    "tags": [
+      "spaces",
+      "null-space",
+      "column-space"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "Four fundamental subspaces",
+    "file": "vectors-and-spaces.md",
+    "section": "The Four Fundamental Subspaces",
+    "tags": [
+      "spaces",
+      "rank",
+      "lora"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "Change of basis",
+    "file": "vectors-and-spaces.md",
+    "section": "Change of Basis",
+    "tags": [
+      "transformation",
+      "coordinates",
+      "attention"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "Curse of dimensionality",
+    "file": "vectors-and-spaces.md",
+    "section": "Dimensionality and the Curse of Dimensionality",
+    "tags": [
+      "high-dimensional",
+      "embeddings"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "Matrix multiplication",
+    "file": "matrices-and-operations.md",
+    "section": "Matrix Multiplication",
+    "tags": [
+      "operations",
+      "neural-networks",
+      "attention"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "Transpose",
+    "file": "matrices-and-operations.md",
+    "section": "Transpose",
+    "tags": [
+      "operations",
+      "attention"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "Inverse",
+    "file": "matrices-and-operations.md",
+    "section": "Inverse",
+    "tags": [
+      "operations",
+      "invertibility"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "Pseudo-inverse",
+    "file": "matrices-and-operations.md",
+    "section": "Pseudo-Inverse",
+    "tags": [
+      "operations",
+      "least-squares"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "Rank",
+    "file": "matrices-and-operations.md",
+    "section": "Rank",
+    "tags": [
+      "properties",
+      "lora",
+      "compression"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "Determinant",
+    "file": "matrices-and-operations.md",
+    "section": "Determinant",
+    "tags": [
+      "properties",
+      "invertibility"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "Trace",
+    "file": "matrices-and-operations.md",
+    "section": "Trace",
+    "tags": [
+      "properties",
+      "frobenius-norm"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "Special matrices",
+    "file": "matrices-and-operations.md",
+    "section": "Special Matrices",
+    "tags": [
+      "identity",
+      "orthogonal",
+      "symmetric",
+      "sparse"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "Matrix calculus",
+    "file": "matrices-and-operations.md",
+    "section": "Matrix Calculus (Preview)",
+    "tags": [
+      "calculus",
+      "backpropagation",
+      "gradients"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "Dot product",
+    "file": "dot-product-and-similarity.md",
+    "section": "Dot Product (Inner Product)",
+    "tags": [
+      "similarity",
+      "attention",
+      "embeddings"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "Cosine similarity",
+    "file": "dot-product-and-similarity.md",
+    "section": "Cosine Similarity",
+    "tags": [
+      "similarity",
+      "embeddings",
+      "retrieval"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "Projections",
+    "file": "dot-product-and-similarity.md",
+    "section": "Projections",
+    "tags": [
+      "projection",
+      "attention",
+      "pca"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "Orthogonality",
+    "file": "dot-product-and-similarity.md",
+    "section": "Orthogonality",
+    "tags": [
+      "orthogonal",
+      "initialization",
+      "rope"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "Similarity metrics comparison",
+    "file": "dot-product-and-similarity.md",
+    "section": "Similarity Metrics Comparison",
+    "tags": [
+      "similarity",
+      "distance",
+      "comparison"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "Eigenvalues and eigenvectors",
+    "file": "eigenvalues-and-eigenvectors.md",
+    "section": "Definition",
+    "tags": [
+      "eigenvalues",
+      "decomposition"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "Eigendecomposition",
+    "file": "eigenvalues-and-eigenvectors.md",
+    "section": "Eigendecomposition (Spectral Decomposition)",
+    "tags": [
+      "decomposition",
+      "spectral"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "PCA",
+    "file": "eigenvalues-and-eigenvectors.md",
+    "section": "Principal Component Analysis (PCA)",
+    "tags": [
+      "pca",
+      "dimensionality-reduction",
+      "eigenvalues"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "Spectral clustering",
+    "file": "eigenvalues-and-eigenvectors.md",
+    "section": "Spectral Clustering",
+    "tags": [
+      "clustering",
+      "graph",
+      "laplacian"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "Eigenvalues in training",
+    "file": "eigenvalues-and-eigenvectors.md",
+    "section": "Eigenvalues in Neural Network Training",
+    "tags": [
+      "training",
+      "hessian",
+      "learning-rate"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "SVD",
+    "file": "matrix-decomposition.md",
+    "section": "Singular Value Decomposition (SVD)",
+    "tags": [
+      "decomposition",
+      "svd",
+      "compression"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "Truncated SVD",
+    "file": "matrix-decomposition.md",
+    "section": "Truncated SVD (Low-Rank Approximation)",
+    "tags": [
+      "svd",
+      "low-rank",
+      "compression"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "LU decomposition",
+    "file": "matrix-decomposition.md",
+    "section": "LU Decomposition",
+    "tags": [
+      "decomposition",
+      "linear-systems"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "QR decomposition",
+    "file": "matrix-decomposition.md",
+    "section": "QR Decomposition",
+    "tags": [
+      "decomposition",
+      "least-squares",
+      "initialization"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "Cholesky decomposition",
+    "file": "matrix-decomposition.md",
+    "section": "Cholesky Decomposition",
+    "tags": [
+      "decomposition",
+      "gaussian-processes",
+      "sampling"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "NMF",
+    "file": "matrix-decomposition.md",
+    "section": "Non-Negative Matrix Factorization (NMF)",
+    "tags": [
+      "decomposition",
+      "topic-modeling"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "LoRA and low-rank factorization",
+    "file": "matrix-decomposition.md",
+    "section": "LoRA and Low-Rank Factorization",
+    "tags": [
+      "lora",
+      "fine-tuning",
+      "low-rank"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "L1 norm",
+    "file": "norms-and-distances.md",
+    "section": "L1 Norm (Manhattan Norm)",
+    "tags": [
+      "norm",
+      "regularization",
+      "sparsity"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "L2 norm",
+    "file": "norms-and-distances.md",
+    "section": "L2 Norm (Euclidean Norm)",
+    "tags": [
+      "norm",
+      "regularization",
+      "gradient-clipping"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "Frobenius norm",
+    "file": "norms-and-distances.md",
+    "section": "Frobenius Norm",
+    "tags": [
+      "matrix-norm",
+      "regularization"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "Spectral norm",
+    "file": "norms-and-distances.md",
+    "section": "Spectral Norm (Operator Norm)",
+    "tags": [
+      "matrix-norm",
+      "gan",
+      "lipschitz"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "Distance metrics",
+    "file": "norms-and-distances.md",
+    "section": "Distance Metrics",
+    "tags": [
+      "distance",
+      "similarity",
+      "comparison"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "Regularization through norms",
+    "file": "norms-and-distances.md",
+    "section": "Regularization Through Norms",
+    "tags": [
+      "regularization",
+      "l1",
+      "l2",
+      "weight-decay"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "Gradient clipping",
+    "file": "norms-and-distances.md",
+    "section": "Gradient Clipping",
+    "tags": [
+      "training",
+      "gradients",
+      "norms"
+    ],
+    "topic": "linear-algebra"
+  },
+  {
+    "concept": "Probability axioms",
+    "file": "probability-basics.md",
+    "section": "Sample Spaces and Events",
+    "tags": [
+      "fundamentals",
+      "axioms"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Conditional probability",
+    "file": "probability-basics.md",
+    "section": "Conditional Probability",
+    "tags": [
+      "fundamentals",
+      "conditioning"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Chain rule of probability",
+    "file": "probability-basics.md",
+    "section": "Chain Rule",
+    "tags": [
+      "fundamentals",
+      "autoregressive",
+      "language-models"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Independence",
+    "file": "probability-basics.md",
+    "section": "Independence",
+    "tags": [
+      "fundamentals",
+      "naive-bayes"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Bayes' theorem",
+    "file": "probability-basics.md",
+    "section": "Bayes' Theorem",
+    "tags": [
+      "fundamentals",
+      "bayesian",
+      "inference"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Random variables",
+    "file": "probability-basics.md",
+    "section": "Random Variables",
+    "tags": [
+      "fundamentals",
+      "discrete",
+      "continuous"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Expectation",
+    "file": "probability-basics.md",
+    "section": "Expectation (Mean)",
+    "tags": [
+      "fundamentals",
+      "loss-functions"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Variance",
+    "file": "probability-basics.md",
+    "section": "Variance and Standard Deviation",
+    "tags": [
+      "fundamentals",
+      "uncertainty"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Covariance and correlation",
+    "file": "probability-basics.md",
+    "section": "Covariance and Correlation",
+    "tags": [
+      "fundamentals",
+      "pca",
+      "features"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Law of large numbers",
+    "file": "probability-basics.md",
+    "section": "Law of Large Numbers",
+    "tags": [
+      "convergence",
+      "mini-batch"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Central limit theorem",
+    "file": "probability-basics.md",
+    "section": "Central Limit Theorem",
+    "tags": [
+      "convergence",
+      "normal-distribution",
+      "initialization"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Bernoulli distribution",
+    "file": "distributions.md",
+    "section": "Bernoulli Distribution",
+    "tags": [
+      "discrete",
+      "binary-classification"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Categorical distribution",
+    "file": "distributions.md",
+    "section": "Categorical Distribution",
+    "tags": [
+      "discrete",
+      "classification",
+      "tokens"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Normal distribution",
+    "file": "distributions.md",
+    "section": "Normal (Gaussian) Distribution",
+    "tags": [
+      "continuous",
+      "initialization",
+      "diffusion",
+      "vae"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Multivariate normal",
+    "file": "distributions.md",
+    "section": "Multivariate Normal",
+    "tags": [
+      "continuous",
+      "gaussian-processes",
+      "pca"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Beta distribution",
+    "file": "distributions.md",
+    "section": "Beta Distribution",
+    "tags": [
+      "continuous",
+      "bayesian",
+      "bandits"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Dirichlet distribution",
+    "file": "distributions.md",
+    "section": "Dirichlet Distribution",
+    "tags": [
+      "continuous",
+      "topic-models",
+      "priors"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Softmax",
+    "file": "distributions.md",
+    "section": "The Softmax Function",
+    "tags": [
+      "function",
+      "classification",
+      "attention",
+      "temperature"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Reparameterization trick",
+    "file": "distributions.md",
+    "section": "Reparameterization Trick",
+    "tags": [
+      "sampling",
+      "vae",
+      "backpropagation"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Gumbel-Softmax",
+    "file": "distributions.md",
+    "section": "Gumbel-Softmax (Concrete Distribution)",
+    "tags": [
+      "sampling",
+      "discrete",
+      "differentiable"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Entropy",
+    "file": "information-theory.md",
+    "section": "Entropy",
+    "tags": [
+      "information-theory",
+      "uncertainty",
+      "compression"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Cross-entropy",
+    "file": "information-theory.md",
+    "section": "Cross-Entropy",
+    "tags": [
+      "loss-function",
+      "classification",
+      "language-models"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Cross-entropy loss",
+    "file": "information-theory.md",
+    "section": "Cross-Entropy as Loss Function",
+    "tags": [
+      "loss-function",
+      "training"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "KL divergence",
+    "file": "information-theory.md",
+    "section": "KL Divergence",
+    "tags": [
+      "divergence",
+      "vae",
+      "rlhf",
+      "distillation"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Forward vs reverse KL",
+    "file": "information-theory.md",
+    "section": "Forward vs Reverse KL",
+    "tags": [
+      "divergence",
+      "variational-inference",
+      "rl"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Mutual information",
+    "file": "information-theory.md",
+    "section": "Mutual Information",
+    "tags": [
+      "information-theory",
+      "feature-selection",
+      "contrastive"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Jensen-Shannon divergence",
+    "file": "information-theory.md",
+    "section": "Jensen-Shannon Divergence",
+    "tags": [
+      "divergence",
+      "gan"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Wasserstein distance",
+    "file": "information-theory.md",
+    "section": "Wasserstein Distance (Earth Mover's Distance)",
+    "tags": [
+      "distance",
+      "wgan",
+      "distribution-matching"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "MLE",
+    "file": "statistical-estimation.md",
+    "section": "Maximum Likelihood Estimation (MLE)",
+    "tags": [
+      "estimation",
+      "training",
+      "cross-entropy"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "MAP estimation",
+    "file": "statistical-estimation.md",
+    "section": "Maximum A Posteriori (MAP) Estimation",
+    "tags": [
+      "estimation",
+      "regularization",
+      "bayesian"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Bias-variance tradeoff",
+    "file": "statistical-estimation.md",
+    "section": "Bias-Variance Tradeoff",
+    "tags": [
+      "generalization",
+      "overfitting",
+      "underfitting"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Double descent",
+    "file": "statistical-estimation.md",
+    "section": "The Double Descent Phenomenon",
+    "tags": [
+      "generalization",
+      "deep-learning"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Bootstrap",
+    "file": "statistical-estimation.md",
+    "section": "Bootstrap",
+    "tags": [
+      "estimation",
+      "confidence-intervals",
+      "evaluation"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Fisher information",
+    "file": "statistical-estimation.md",
+    "section": "Fisher Information",
+    "tags": [
+      "estimation",
+      "natural-gradient",
+      "ewc"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "EM algorithm",
+    "file": "statistical-estimation.md",
+    "section": "Expectation-Maximization (EM)",
+    "tags": [
+      "estimation",
+      "latent-variables",
+      "gmm"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Temperature sampling",
+    "file": "sampling-and-decoding.md",
+    "section": "Temperature Sampling",
+    "tags": [
+      "decoding",
+      "sampling",
+      "temperature"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Top-k sampling",
+    "file": "sampling-and-decoding.md",
+    "section": "Top-k Sampling",
+    "tags": [
+      "decoding",
+      "sampling",
+      "truncation"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Top-p / nucleus sampling",
+    "file": "sampling-and-decoding.md",
+    "section": "Top-p (Nucleus) Sampling",
+    "tags": [
+      "decoding",
+      "sampling",
+      "adaptive"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Min-p sampling",
+    "file": "sampling-and-decoding.md",
+    "section": "Min-p Sampling",
+    "tags": [
+      "decoding",
+      "sampling"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Beam search",
+    "file": "sampling-and-decoding.md",
+    "section": "Beam Search",
+    "tags": [
+      "decoding",
+      "search",
+      "translation"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Greedy decoding",
+    "file": "sampling-and-decoding.md",
+    "section": "Greedy Decoding",
+    "tags": [
+      "decoding",
+      "deterministic"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Speculative decoding",
+    "file": "sampling-and-decoding.md",
+    "section": "Speculative Decoding",
+    "tags": [
+      "decoding",
+      "inference-optimization"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Constrained decoding",
+    "file": "sampling-and-decoding.md",
+    "section": "Constrained Decoding",
+    "tags": [
+      "decoding",
+      "structured-output",
+      "json"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Repetition penalties",
+    "file": "sampling-and-decoding.md",
+    "section": "Repetition Penalties",
+    "tags": [
+      "decoding",
+      "generation-quality"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Precision and recall",
+    "file": "evaluation-metrics.md",
+    "section": "Core Metrics",
+    "tags": [
+      "classification",
+      "evaluation"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "F1 score",
+    "file": "evaluation-metrics.md",
+    "section": "Core Metrics",
+    "tags": [
+      "classification",
+      "evaluation"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "ROC and AUC",
+    "file": "evaluation-metrics.md",
+    "section": "ROC and AUC",
+    "tags": [
+      "classification",
+      "evaluation",
+      "threshold"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Perplexity",
+    "file": "evaluation-metrics.md",
+    "section": "Perplexity",
+    "tags": [
+      "language-models",
+      "evaluation"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "BLEU",
+    "file": "evaluation-metrics.md",
+    "section": "BLEU (Bilingual Evaluation Understudy)",
+    "tags": [
+      "translation",
+      "evaluation",
+      "n-gram"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "ROUGE",
+    "file": "evaluation-metrics.md",
+    "section": "ROUGE (Recall-Oriented Understudy for Gisting Evaluation)",
+    "tags": [
+      "summarization",
+      "evaluation"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "LLM-as-judge",
+    "file": "evaluation-metrics.md",
+    "section": "LLM-as-Judge",
+    "tags": [
+      "evaluation",
+      "generation",
+      "automated"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Retrieval metrics",
+    "file": "evaluation-metrics.md",
+    "section": "Retrieval Metrics",
+    "tags": [
+      "retrieval",
+      "rag",
+      "ndcg",
+      "mrr"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Calibration",
+    "file": "evaluation-metrics.md",
+    "section": "Calibration",
+    "tags": [
+      "evaluation",
+      "confidence",
+      "reliability"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "Confusion matrix",
+    "file": "evaluation-metrics.md",
+    "section": "Confusion Matrix",
+    "tags": [
+      "classification",
+      "evaluation",
+      "fundamentals"
+    ],
+    "topic": "probability-and-statistics"
+  },
+  {
+    "concept": "ndarray basics",
+    "file": "numpy-essentials.md",
+    "section": "ndarray Basics",
+    "tags": [
+      "numpy",
+      "arrays",
+      "fundamentals"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "numpy dtypes for AI",
+    "file": "numpy-essentials.md",
+    "section": "Data Types That Matter for AI",
+    "tags": [
+      "numpy",
+      "float32",
+      "bfloat16",
+      "precision"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "indexing and slicing",
+    "file": "numpy-essentials.md",
+    "section": "Indexing and Slicing",
+    "tags": [
+      "numpy",
+      "views",
+      "copies",
+      "fancy-indexing"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "reshaping arrays",
+    "file": "numpy-essentials.md",
+    "section": "Reshaping",
+    "tags": [
+      "numpy",
+      "reshape",
+      "newaxis"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "broadcasting",
+    "file": "numpy-essentials.md",
+    "section": "Broadcasting",
+    "tags": [
+      "numpy",
+      "broadcasting",
+      "vectorization"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "linear algebra in numpy",
+    "file": "numpy-essentials.md",
+    "section": "Linear Algebra Operations",
+    "tags": [
+      "numpy",
+      "matmul",
+      "svd",
+      "linalg"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "cosine similarity (numpy)",
+    "file": "numpy-essentials.md",
+    "section": "Cosine Similarity (Manual)",
+    "tags": [
+      "numpy",
+      "cosine-similarity",
+      "embeddings"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "random number generation",
+    "file": "numpy-essentials.md",
+    "section": "Random Number Generation",
+    "tags": [
+      "numpy",
+      "random",
+      "weight-init",
+      "xavier",
+      "he"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "einsum",
+    "file": "numpy-essentials.md",
+    "section": "Use einsum for Complex Operations",
+    "tags": [
+      "numpy",
+      "einsum",
+      "einstein-summation"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "numpy interop",
+    "file": "numpy-essentials.md",
+    "section": "NumPy \u2194 Other Libraries",
+    "tags": [
+      "numpy",
+      "pytorch",
+      "pandas",
+      "polars",
+      "interop"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "pytorch tensors",
+    "file": "pytorch-basics.md",
+    "section": "Tensors",
+    "tags": [
+      "pytorch",
+      "tensors",
+      "fundamentals"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "device management",
+    "file": "pytorch-basics.md",
+    "section": "Device Management",
+    "tags": [
+      "pytorch",
+      "cuda",
+      "mps",
+      "gpu"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "tensor operations",
+    "file": "pytorch-basics.md",
+    "section": "Operations",
+    "tags": [
+      "pytorch",
+      "matmul",
+      "reshape",
+      "reductions"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "autograd",
+    "file": "pytorch-basics.md",
+    "section": "Autograd (Automatic Differentiation)",
+    "tags": [
+      "pytorch",
+      "autograd",
+      "backward",
+      "gradients"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "nn.Module",
+    "file": "pytorch-basics.md",
+    "section": "Building Models with nn.Module",
+    "tags": [
+      "pytorch",
+      "nn-module",
+      "model-definition"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "common layers",
+    "file": "pytorch-basics.md",
+    "section": "Common Layers",
+    "tags": [
+      "pytorch",
+      "linear",
+      "embedding",
+      "layernorm",
+      "dropout"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "training loop",
+    "file": "pytorch-basics.md",
+    "section": "Training Loop",
+    "tags": [
+      "pytorch",
+      "training",
+      "optimizer",
+      "loss"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "optimizers",
+    "file": "pytorch-basics.md",
+    "section": "Optimizers",
+    "tags": [
+      "pytorch",
+      "adam",
+      "adamw",
+      "sgd"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "loss functions",
+    "file": "pytorch-basics.md",
+    "section": "Loss Functions",
+    "tags": [
+      "pytorch",
+      "cross-entropy",
+      "mse",
+      "triplet"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "DataLoader",
+    "file": "pytorch-basics.md",
+    "section": "DataLoader",
+    "tags": [
+      "pytorch",
+      "dataset",
+      "dataloader",
+      "batching"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "saving and loading models",
+    "file": "pytorch-basics.md",
+    "section": "Saving and Loading",
+    "tags": [
+      "pytorch",
+      "checkpoint",
+      "state-dict"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "mixed precision training",
+    "file": "pytorch-basics.md",
+    "section": "Mixed Precision Training",
+    "tags": [
+      "pytorch",
+      "amp",
+      "float16",
+      "bfloat16",
+      "gradscaler"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "pytorch debugging",
+    "file": "pytorch-basics.md",
+    "section": "Debugging Tips",
+    "tags": [
+      "pytorch",
+      "debugging",
+      "nan",
+      "oom"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "transformers pipelines",
+    "file": "huggingface-ecosystem.md",
+    "section": "Pipelines (Quickest Start)",
+    "tags": [
+      "huggingface",
+      "pipeline",
+      "transformers"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "AutoModel classes",
+    "file": "huggingface-ecosystem.md",
+    "section": "AutoModel Classes",
+    "tags": [
+      "huggingface",
+      "auto-model",
+      "causal-lm",
+      "seq2seq"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "model + tokenizer loading",
+    "file": "huggingface-ecosystem.md",
+    "section": "Model + Tokenizer (Full Control)",
+    "tags": [
+      "huggingface",
+      "tokenizer",
+      "from-pretrained",
+      "generate"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "generation parameters",
+    "file": "huggingface-ecosystem.md",
+    "section": "Generation Parameters",
+    "tags": [
+      "huggingface",
+      "temperature",
+      "top-p",
+      "top-k",
+      "decoding"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "tokenizers",
+    "file": "huggingface-ecosystem.md",
+    "section": "Tokenizers",
+    "tags": [
+      "huggingface",
+      "tokenization",
+      "bpe",
+      "wordpiece",
+      "chat-template"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "datasets library",
+    "file": "huggingface-ecosystem.md",
+    "section": "Datasets Library",
+    "tags": [
+      "huggingface",
+      "datasets",
+      "streaming",
+      "map",
+      "filter"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "accelerate",
+    "file": "huggingface-ecosystem.md",
+    "section": "Accelerate (Distributed Training)",
+    "tags": [
+      "huggingface",
+      "accelerate",
+      "distributed",
+      "multi-gpu"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "PEFT and LoRA",
+    "file": "huggingface-ecosystem.md",
+    "section": "PEFT (Parameter-Efficient Fine-Tuning)",
+    "tags": [
+      "huggingface",
+      "peft",
+      "lora",
+      "fine-tuning"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "model hub",
+    "file": "huggingface-ecosystem.md",
+    "section": "Model Hub",
+    "tags": [
+      "huggingface",
+      "hub",
+      "push-to-hub",
+      "download"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "quantization for inference",
+    "file": "huggingface-ecosystem.md",
+    "section": "Quantization for Inference",
+    "tags": [
+      "huggingface",
+      "quantization",
+      "bitsandbytes",
+      "4bit",
+      "nf4"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "embedding extraction (HF)",
+    "file": "huggingface-ecosystem.md",
+    "section": "Embedding Extraction",
+    "tags": [
+      "huggingface",
+      "embeddings",
+      "cls-token",
+      "mean-pooling"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "anthropic SDK setup",
+    "file": "llm-apis.md",
+    "section": "Anthropic SDK (Claude)",
+    "tags": [
+      "anthropic",
+      "claude",
+      "sdk"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "system prompts and multi-turn",
+    "file": "llm-apis.md",
+    "section": "System Prompts and Multi-Turn",
+    "tags": [
+      "anthropic",
+      "system-prompt",
+      "conversation"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "streaming responses",
+    "file": "llm-apis.md",
+    "section": "Streaming",
+    "tags": [
+      "anthropic",
+      "streaming",
+      "sse"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "tool use (function calling)",
+    "file": "llm-apis.md",
+    "section": "Tool Use (Function Calling)",
+    "tags": [
+      "anthropic",
+      "tool-use",
+      "function-calling"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "vision / image input",
+    "file": "llm-apis.md",
+    "section": "Vision (Image Input)",
+    "tags": [
+      "anthropic",
+      "vision",
+      "multimodal",
+      "base64"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "async LLM calls",
+    "file": "llm-apis.md",
+    "section": "Async Client",
+    "tags": [
+      "anthropic",
+      "async",
+      "asyncio",
+      "parallel"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "openai SDK",
+    "file": "llm-apis.md",
+    "section": "OpenAI SDK",
+    "tags": [
+      "openai",
+      "gpt",
+      "sdk"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "structured outputs (pydantic)",
+    "file": "llm-apis.md",
+    "section": "Structured Outputs",
+    "tags": [
+      "openai",
+      "pydantic",
+      "structured-output",
+      "json-schema"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "API comparison",
+    "file": "llm-apis.md",
+    "section": "API Comparison",
+    "tags": [
+      "anthropic",
+      "openai",
+      "comparison"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "retry logic",
+    "file": "llm-apis.md",
+    "section": "Retry Logic",
+    "tags": [
+      "tenacity",
+      "retry",
+      "rate-limit",
+      "resilience"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "cost management",
+    "file": "llm-apis.md",
+    "section": "Cost Management",
+    "tags": [
+      "cost",
+      "tokens",
+      "caching",
+      "routing"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "prompt caching",
+    "file": "llm-apis.md",
+    "section": "Prompt Caching (Anthropic)",
+    "tags": [
+      "anthropic",
+      "prompt-caching",
+      "cache-control"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "litellm universal interface",
+    "file": "llm-apis.md",
+    "section": "LiteLLM (Universal Interface)",
+    "tags": [
+      "litellm",
+      "router",
+      "fallback",
+      "multi-provider"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "local models (ollama)",
+    "file": "llm-apis.md",
+    "section": "Local Models (Ollama)",
+    "tags": [
+      "ollama",
+      "local-llm",
+      "llama"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "pandas loading data",
+    "file": "data-handling.md",
+    "section": "Loading Data",
+    "tags": [
+      "pandas",
+      "csv",
+      "parquet",
+      "json",
+      "sql"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "pandas exploration",
+    "file": "data-handling.md",
+    "section": "Exploration",
+    "tags": [
+      "pandas",
+      "describe",
+      "info",
+      "value-counts"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "pandas selection",
+    "file": "data-handling.md",
+    "section": "Selection",
+    "tags": [
+      "pandas",
+      "loc",
+      "iloc",
+      "query",
+      "filtering"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "pandas transformations",
+    "file": "data-handling.md",
+    "section": "Transformations",
+    "tags": [
+      "pandas",
+      "apply",
+      "map",
+      "dropna",
+      "fillna"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "pandas groupby",
+    "file": "data-handling.md",
+    "section": "Grouping and Aggregation",
+    "tags": [
+      "pandas",
+      "groupby",
+      "agg"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "pandas joins",
+    "file": "data-handling.md",
+    "section": "Joining",
+    "tags": [
+      "pandas",
+      "merge",
+      "concat",
+      "join"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "pandas performance tips",
+    "file": "data-handling.md",
+    "section": "Pandas Performance Tips",
+    "tags": [
+      "pandas",
+      "performance",
+      "vectorization",
+      "arrow"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "polars",
+    "file": "data-handling.md",
+    "section": "Polars (Modern Alternative)",
+    "tags": [
+      "polars",
+      "lazy",
+      "expressions",
+      "arrow"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "pandas vs polars",
+    "file": "data-handling.md",
+    "section": "Pandas vs Polars",
+    "tags": [
+      "pandas",
+      "polars",
+      "comparison"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "file formats for ML",
+    "file": "data-handling.md",
+    "section": "File Formats for ML",
+    "tags": [
+      "parquet",
+      "jsonl",
+      "csv",
+      "feather",
+      "arrow"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "parquet patterns",
+    "file": "data-handling.md",
+    "section": "Parquet: The Default for ML",
+    "tags": [
+      "parquet",
+      "compression",
+      "partitioning",
+      "columnar"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "JSONL for LLM training",
+    "file": "data-handling.md",
+    "section": "JSONL for LLM Training Data",
+    "tags": [
+      "jsonl",
+      "llm",
+      "training-data",
+      "streaming"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "text data cleaning",
+    "file": "data-handling.md",
+    "section": "Text Data Cleaning",
+    "tags": [
+      "text-cleaning",
+      "unicode",
+      "regex",
+      "deduplication"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "duckdb",
+    "file": "data-handling.md",
+    "section": "DuckDB for SQL over Files",
+    "tags": [
+      "duckdb",
+      "sql",
+      "parquet",
+      "analytics"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "chunked processing",
+    "file": "data-handling.md",
+    "section": "Chunked Processing with Pandas",
+    "tags": [
+      "pandas",
+      "chunks",
+      "large-files"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "dataset splitting",
+    "file": "data-handling.md",
+    "section": "Dataset Splitting",
+    "tags": [
+      "train-test-split",
+      "stratified",
+      "temporal"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "generating embeddings (API)",
+    "file": "embeddings-in-practice.md",
+    "section": "Option 1: API-Based (OpenAI, Voyage, Cohere)",
+    "tags": [
+      "embeddings",
+      "openai",
+      "voyage",
+      "cohere",
+      "matryoshka"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "sentence-transformers",
+    "file": "embeddings-in-practice.md",
+    "section": "Option 2: Local Models (sentence-transformers)",
+    "tags": [
+      "embeddings",
+      "sentence-transformers",
+      "local",
+      "bge"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "raw huggingface embeddings",
+    "file": "embeddings-in-practice.md",
+    "section": "Option 3: Raw Hugging Face",
+    "tags": [
+      "embeddings",
+      "mean-pooling",
+      "transformers",
+      "huggingface"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "embedding model selection",
+    "file": "embeddings-in-practice.md",
+    "section": "Model Selection",
+    "tags": [
+      "embeddings",
+      "mteb",
+      "model-comparison"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "similarity search with numpy",
+    "file": "embeddings-in-practice.md",
+    "section": "Manual (NumPy)",
+    "tags": [
+      "embeddings",
+      "cosine",
+      "top-k",
+      "numpy"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "faiss search",
+    "file": "embeddings-in-practice.md",
+    "section": "With FAISS (for 10K+ vectors)",
+    "tags": [
+      "faiss",
+      "hnsw",
+      "ann",
+      "index"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "chromadb",
+    "file": "embeddings-in-practice.md",
+    "section": "With ChromaDB (simple local vector DB)",
+    "tags": [
+      "chromadb",
+      "vector-db",
+      "local"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "t-SNE visualization",
+    "file": "embeddings-in-practice.md",
+    "section": "t-SNE (small datasets)",
+    "tags": [
+      "tsne",
+      "visualization",
+      "dimensionality-reduction"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "UMAP visualization",
+    "file": "embeddings-in-practice.md",
+    "section": "UMAP (faster, better at preserving structure)",
+    "tags": [
+      "umap",
+      "visualization",
+      "dimensionality-reduction"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "clustering embeddings",
+    "file": "embeddings-in-practice.md",
+    "section": "Clustering Embeddings",
+    "tags": [
+      "kmeans",
+      "hdbscan",
+      "bertopic",
+      "clustering"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "embedding caching",
+    "file": "embeddings-in-practice.md",
+    "section": "Caching and Persistence",
+    "tags": [
+      "caching",
+      "sha256",
+      "embeddings"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "embedding pitfalls",
+    "file": "embeddings-in-practice.md",
+    "section": "Common Pitfalls",
+    "tags": [
+      "embeddings",
+      "pitfalls",
+      "normalization"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "RAG pipeline overview",
+    "file": "rag-implementation.md",
+    "section": "The RAG Pipeline",
+    "tags": [
+      "rag",
+      "pipeline",
+      "architecture"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "document parsing",
+    "file": "rag-implementation.md",
+    "section": "Step 1: Document Parsing",
+    "tags": [
+      "rag",
+      "parsing",
+      "pdf",
+      "pypdf",
+      "unstructured"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "chunking strategies",
+    "file": "rag-implementation.md",
+    "section": "Step 2: Chunking",
+    "tags": [
+      "rag",
+      "chunking",
+      "overlap"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "recursive character splitting",
+    "file": "rag-implementation.md",
+    "section": "Recursive Character Splitting (LangChain-style)",
+    "tags": [
+      "rag",
+      "chunking",
+      "langchain"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "token-based chunking",
+    "file": "rag-implementation.md",
+    "section": "Token-Based Chunking (More Accurate)",
+    "tags": [
+      "rag",
+      "chunking",
+      "tiktoken",
+      "tokens"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "embedding for RAG",
+    "file": "rag-implementation.md",
+    "section": "Step 3: Embedding",
+    "tags": [
+      "rag",
+      "embeddings",
+      "sentence-transformers"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "vector store (chroma)",
+    "file": "rag-implementation.md",
+    "section": "Step 4: Vector Store",
+    "tags": [
+      "rag",
+      "chromadb",
+      "vector-db"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "retrieval",
+    "file": "rag-implementation.md",
+    "section": "Step 5: Retrieval",
+    "tags": [
+      "rag",
+      "retrieval",
+      "top-k"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "generation with context",
+    "file": "rag-implementation.md",
+    "section": "Step 6: Generation",
+    "tags": [
+      "rag",
+      "generation",
+      "anthropic",
+      "prompt"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "full RAG pipeline class",
+    "file": "rag-implementation.md",
+    "section": "Step 7: Putting It All Together",
+    "tags": [
+      "rag",
+      "pipeline",
+      "end-to-end"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "hybrid search (BM25 + dense)",
+    "file": "rag-implementation.md",
+    "section": "Hybrid Search (Dense + BM25)",
+    "tags": [
+      "rag",
+      "hybrid-search",
+      "bm25",
+      "dense"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "reranking with cross-encoder",
+    "file": "rag-implementation.md",
+    "section": "Reranking",
+    "tags": [
+      "rag",
+      "reranker",
+      "cross-encoder",
+      "bge-reranker"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "query rewriting",
+    "file": "rag-implementation.md",
+    "section": "Query Rewriting",
+    "tags": [
+      "rag",
+      "query-rewriting",
+      "query-expansion"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "retrieval evaluation",
+    "file": "rag-implementation.md",
+    "section": "Evaluation",
+    "tags": [
+      "rag",
+      "evaluation",
+      "hit-rate",
+      "mrr"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "ragas end-to-end evaluation",
+    "file": "rag-implementation.md",
+    "section": "End-to-End RAG Evaluation",
+    "tags": [
+      "rag",
+      "ragas",
+      "faithfulness",
+      "answer-relevancy"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "RAG production considerations",
+    "file": "rag-implementation.md",
+    "section": "Production Considerations",
+    "tags": [
+      "rag",
+      "production",
+      "observability",
+      "caching"
+    ],
+    "topic": "python-for-ai"
+  },
+  {
+    "concept": "prompt anatomy",
+    "file": "fundamentals.md",
+    "section": "Anatomy of a Prompt",
+    "tags": [
+      "fundamentals",
+      "structure",
+      "template"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "instruction clarity",
+    "file": "fundamentals.md",
+    "section": "Instruction Clarity",
+    "tags": [
+      "fundamentals",
+      "clarity",
+      "ambiguity"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "role prompting",
+    "file": "fundamentals.md",
+    "section": "Role Prompting",
+    "tags": [
+      "fundamentals",
+      "persona",
+      "role"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "sampling parameters",
+    "file": "fundamentals.md",
+    "section": "The Sampling Knobs",
+    "tags": [
+      "fundamentals",
+      "temperature",
+      "top-p",
+      "top-k"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "temperature selection",
+    "file": "fundamentals.md",
+    "section": "Choosing Temperature",
+    "tags": [
+      "temperature",
+      "determinism",
+      "sampling"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "tokens and cost",
+    "file": "fundamentals.md",
+    "section": "Tokens, Length, and Cost",
+    "tags": [
+      "tokens",
+      "cost",
+      "context-window"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "determinism in LLMs",
+    "file": "fundamentals.md",
+    "section": "Determinism Is Not Free",
+    "tags": [
+      "determinism",
+      "reproducibility",
+      "seed"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "prompt debugging mental model",
+    "file": "fundamentals.md",
+    "section": "A Mental Model for Debugging",
+    "tags": [
+      "debugging",
+      "diagnosis",
+      "failure-modes"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "universal prompting principles",
+    "file": "fundamentals.md",
+    "section": "Universal Principles",
+    "tags": [
+      "principles",
+      "best-practices"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "zero-shot prompting",
+    "file": "techniques.md",
+    "section": "Zero-Shot Prompting",
+    "tags": [
+      "zero-shot",
+      "techniques"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "few-shot in-context learning",
+    "file": "techniques.md",
+    "section": "Few-Shot (In-Context) Learning",
+    "tags": [
+      "few-shot",
+      "icl",
+      "examples"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "choosing few-shot examples",
+    "file": "techniques.md",
+    "section": "Choosing Good Examples",
+    "tags": [
+      "few-shot",
+      "example-selection",
+      "retrieval-augmented"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "chain-of-thought",
+    "file": "techniques.md",
+    "section": "Chain-of-Thought (CoT)",
+    "tags": [
+      "cot",
+      "reasoning",
+      "chain-of-thought"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "zero-shot CoT",
+    "file": "techniques.md",
+    "section": "Zero-Shot CoT (\"Let's think step by step\")",
+    "tags": [
+      "cot",
+      "zero-shot",
+      "reasoning"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "self-consistency",
+    "file": "techniques.md",
+    "section": "Self-Consistency",
+    "tags": [
+      "self-consistency",
+      "voting",
+      "reasoning"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "tree-of-thought",
+    "file": "techniques.md",
+    "section": "Tree-of-Thought (ToT)",
+    "tags": [
+      "tree-of-thought",
+      "search",
+      "reasoning"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "least-to-most prompting",
+    "file": "techniques.md",
+    "section": "Least-to-Most Prompting",
+    "tags": [
+      "decomposition",
+      "least-to-most"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "ReAct prompting",
+    "file": "techniques.md",
+    "section": "ReAct (Reasoning + Acting)",
+    "tags": [
+      "react",
+      "agents",
+      "tool-use"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "generated knowledge",
+    "file": "techniques.md",
+    "section": "Generated Knowledge Prompting",
+    "tags": [
+      "generated-knowledge",
+      "factuality"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "analogical prompting",
+    "file": "techniques.md",
+    "section": "Analogical Prompting",
+    "tags": [
+      "analogical",
+      "self-generated-examples"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "step-back prompting",
+    "file": "techniques.md",
+    "section": "Step-Back Prompting",
+    "tags": [
+      "step-back",
+      "abstraction"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "technique selection cheat sheet",
+    "file": "techniques.md",
+    "section": "Technique Selection Cheat Sheet",
+    "tags": [
+      "techniques",
+      "selection",
+      "cheatsheet"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "system prompts",
+    "file": "advanced-patterns.md",
+    "section": "System Prompts",
+    "tags": [
+      "system-prompt",
+      "patterns"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "structured output",
+    "file": "advanced-patterns.md",
+    "section": "Structured Output",
+    "tags": [
+      "structured-output",
+      "json",
+      "schema"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "tool use as structured output",
+    "file": "advanced-patterns.md",
+    "section": "3. Tool Use as Structured Output",
+    "tags": [
+      "tool-use",
+      "structured-output",
+      "claude"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "prompt chaining",
+    "file": "advanced-patterns.md",
+    "section": "Prompt Chaining",
+    "tags": [
+      "chaining",
+      "pipelines"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "routing and branching",
+    "file": "advanced-patterns.md",
+    "section": "Routing and Branching",
+    "tags": [
+      "routing",
+      "classification",
+      "dispatch"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "parallelization",
+    "file": "advanced-patterns.md",
+    "section": "Parallelization (Fan-Out / Gather)",
+    "tags": [
+      "parallelization",
+      "fan-out",
+      "gather"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "meta-prompting",
+    "file": "advanced-patterns.md",
+    "section": "Meta-Prompting",
+    "tags": [
+      "meta-prompting",
+      "prompt-generation"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "self-refinement",
+    "file": "advanced-patterns.md",
+    "section": "Self-Refinement",
+    "tags": [
+      "self-refine",
+      "critique",
+      "iteration"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "context injection patterns",
+    "file": "advanced-patterns.md",
+    "section": "Context Injection Patterns",
+    "tags": [
+      "context",
+      "delimiters",
+      "positioning"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "lost in the middle",
+    "file": "advanced-patterns.md",
+    "section": "Positioning",
+    "tags": [
+      "long-context",
+      "lost-in-the-middle"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "prompt injection defense",
+    "file": "advanced-patterns.md",
+    "section": "Defensive Prompting",
+    "tags": [
+      "security",
+      "prompt-injection",
+      "safety"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "indirect prompt injection",
+    "file": "advanced-patterns.md",
+    "section": "Indirect Prompt Injection",
+    "tags": [
+      "security",
+      "indirect-injection",
+      "tools"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "jailbreak robustness",
+    "file": "advanced-patterns.md",
+    "section": "Jailbreak Robustness",
+    "tags": [
+      "security",
+      "jailbreak",
+      "safety"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "prompt iteration loop",
+    "file": "evaluation-and-iteration.md",
+    "section": "The Iteration Loop",
+    "tags": [
+      "iteration",
+      "workflow"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "defining success criteria",
+    "file": "evaluation-and-iteration.md",
+    "section": "Defining Success Criteria",
+    "tags": [
+      "evaluation",
+      "criteria",
+      "metrics"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "building eval sets",
+    "file": "evaluation-and-iteration.md",
+    "section": "Building an Evaluation Set",
+    "tags": [
+      "evaluation",
+      "eval-set",
+      "testing"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "evaluation metrics",
+    "file": "evaluation-and-iteration.md",
+    "section": "Evaluation Metrics",
+    "tags": [
+      "evaluation",
+      "metrics",
+      "f1",
+      "accuracy"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "LLM-as-judge",
+    "file": "evaluation-and-iteration.md",
+    "section": "LLM-as-Judge",
+    "tags": [
+      "evaluation",
+      "llm-as-judge",
+      "automation"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "pairwise preference evaluation",
+    "file": "evaluation-and-iteration.md",
+    "section": "Pairwise Preference",
+    "tags": [
+      "evaluation",
+      "pairwise",
+      "preference"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "A/B comparison of prompts",
+    "file": "evaluation-and-iteration.md",
+    "section": "A/B Comparison",
+    "tags": [
+      "evaluation",
+      "ab-testing",
+      "regression"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "failure taxonomy",
+    "file": "evaluation-and-iteration.md",
+    "section": "Diagnosing Failures",
+    "tags": [
+      "debugging",
+      "failure-modes"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "minimal change principle",
+    "file": "evaluation-and-iteration.md",
+    "section": "The \"Minimal Change\" Principle",
+    "tags": [
+      "iteration",
+      "debugging"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "versioning prompts",
+    "file": "evaluation-and-iteration.md",
+    "section": "Versioning Prompts",
+    "tags": [
+      "versioning",
+      "git",
+      "prompt-management"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "regression testing",
+    "file": "evaluation-and-iteration.md",
+    "section": "Regression Testing",
+    "tags": [
+      "testing",
+      "regression",
+      "ci"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "production monitoring",
+    "file": "evaluation-and-iteration.md",
+    "section": "Monitoring in Production",
+    "tags": [
+      "monitoring",
+      "observability",
+      "logging"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "evaluation anti-patterns",
+    "file": "evaluation-and-iteration.md",
+    "section": "Anti-Patterns",
+    "tags": [
+      "anti-patterns",
+      "evaluation"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "classification prompts",
+    "file": "domain-applications.md",
+    "section": "Classification",
+    "tags": [
+      "classification",
+      "application"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "information extraction",
+    "file": "domain-applications.md",
+    "section": "Information Extraction",
+    "tags": [
+      "extraction",
+      "structured-output",
+      "application"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "summarization prompts",
+    "file": "domain-applications.md",
+    "section": "Summarization",
+    "tags": [
+      "summarization",
+      "application"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "question answering with context",
+    "file": "domain-applications.md",
+    "section": "Question Answering (with Context)",
+    "tags": [
+      "qa",
+      "rag",
+      "grounding"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "code generation prompts",
+    "file": "domain-applications.md",
+    "section": "Code Generation",
+    "tags": [
+      "code-generation",
+      "application"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "translation prompts",
+    "file": "domain-applications.md",
+    "section": "Translation",
+    "tags": [
+      "translation",
+      "application"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "creative writing prompts",
+    "file": "domain-applications.md",
+    "section": "Creative Writing",
+    "tags": [
+      "creative",
+      "application"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "content moderation",
+    "file": "domain-applications.md",
+    "section": "Content Moderation / Classification of Sensitive Content",
+    "tags": [
+      "moderation",
+      "safety",
+      "application"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "data transformation prompts",
+    "file": "domain-applications.md",
+    "section": "Data Transformation",
+    "tags": [
+      "transformation",
+      "cleaning",
+      "application"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "reasoning task prompts",
+    "file": "domain-applications.md",
+    "section": "Reasoning Tasks",
+    "tags": [
+      "reasoning",
+      "cot",
+      "application"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "agent system prompts",
+    "file": "domain-applications.md",
+    "section": "Agent / Tool Use",
+    "tags": [
+      "agents",
+      "tool-use",
+      "application"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "domain technique mapping",
+    "file": "domain-applications.md",
+    "section": "Meta-Table: Domain \u2192 Technique Mapping",
+    "tags": [
+      "selection",
+      "reference",
+      "cheatsheet"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "tooling landscape",
+    "file": "tools-and-frameworks.md",
+    "section": "The Landscape",
+    "tags": [
+      "tools",
+      "ecosystem",
+      "overview"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "LangChain",
+    "file": "tools-and-frameworks.md",
+    "section": "LangChain",
+    "tags": [
+      "langchain",
+      "framework",
+      "orchestration"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "LlamaIndex",
+    "file": "tools-and-frameworks.md",
+    "section": "LlamaIndex",
+    "tags": [
+      "llamaindex",
+      "rag",
+      "framework"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "Haystack",
+    "file": "tools-and-frameworks.md",
+    "section": "Haystack",
+    "tags": [
+      "haystack",
+      "framework",
+      "pipelines"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "DSPy",
+    "file": "tools-and-frameworks.md",
+    "section": "DSPy",
+    "tags": [
+      "dspy",
+      "programmatic-prompts",
+      "optimization"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "Outlines constrained generation",
+    "file": "tools-and-frameworks.md",
+    "section": "Outlines",
+    "tags": [
+      "outlines",
+      "constrained-generation",
+      "structured-output"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "LMQL",
+    "file": "tools-and-frameworks.md",
+    "section": "LMQL",
+    "tags": [
+      "lmql",
+      "query-language"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "Instructor library",
+    "file": "tools-and-frameworks.md",
+    "section": "Instructor",
+    "tags": [
+      "instructor",
+      "pydantic",
+      "structured-output"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "constrained generation",
+    "file": "tools-and-frameworks.md",
+    "section": "Constrained Generation",
+    "tags": [
+      "constrained-generation",
+      "schema",
+      "validation"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "prompt management platforms",
+    "file": "tools-and-frameworks.md",
+    "section": "Prompt Management Platforms",
+    "tags": [
+      "prompt-management",
+      "versioning",
+      "platforms"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "Langfuse",
+    "file": "tools-and-frameworks.md",
+    "section": "Langfuse",
+    "tags": [
+      "langfuse",
+      "observability",
+      "tracing"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "Promptfoo",
+    "file": "tools-and-frameworks.md",
+    "section": "Promptfoo",
+    "tags": [
+      "promptfoo",
+      "evaluation",
+      "testing"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "Ragas evaluation",
+    "file": "tools-and-frameworks.md",
+    "section": "Ragas",
+    "tags": [
+      "ragas",
+      "rag-evaluation"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "automated prompt optimization",
+    "file": "tools-and-frameworks.md",
+    "section": "Automated Prompt Optimization",
+    "tags": [
+      "optimization",
+      "dspy",
+      "opro",
+      "ape"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "OPRO optimization",
+    "file": "tools-and-frameworks.md",
+    "section": "OPRO (Optimization by PROmpting)",
+    "tags": [
+      "opro",
+      "optimization"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "APE automatic prompt engineer",
+    "file": "tools-and-frameworks.md",
+    "section": "APE (Automatic Prompt Engineer)",
+    "tags": [
+      "ape",
+      "optimization"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "choosing a prompt stack",
+    "file": "tools-and-frameworks.md",
+    "section": "Choosing Your Stack",
+    "tags": [
+      "tooling",
+      "stack",
+      "selection"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "tooling anti-patterns",
+    "file": "tools-and-frameworks.md",
+    "section": "Anti-Patterns",
+    "tags": [
+      "anti-patterns",
+      "tooling"
+    ],
+    "topic": "prompt-engineering"
+  },
+  {
+    "concept": "ETL",
+    "file": "data-pipelines.md",
+    "section": "ETL vs ELT",
+    "tags": [
+      "pipeline",
+      "architecture",
+      "transformation"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "ELT",
+    "file": "data-pipelines.md",
+    "section": "ETL vs ELT",
+    "tags": [
+      "pipeline",
+      "architecture",
+      "transformation"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "dbt",
+    "file": "data-pipelines.md",
+    "section": "Modern Reality: ELT Dominance",
+    "tags": [
+      "transformation",
+      "sql",
+      "tool"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Reverse ETL",
+    "file": "data-pipelines.md",
+    "section": "Reverse ETL",
+    "tags": [
+      "pipeline",
+      "operational-analytics"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Batch processing",
+    "file": "data-pipelines.md",
+    "section": "Batch vs Streaming",
+    "tags": [
+      "pipeline",
+      "architecture"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Stream processing",
+    "file": "data-pipelines.md",
+    "section": "Batch vs Streaming",
+    "tags": [
+      "pipeline",
+      "architecture",
+      "real-time"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Kappa Architecture",
+    "file": "data-pipelines.md",
+    "section": "The Kappa Architecture",
+    "tags": [
+      "architecture",
+      "streaming"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Lambda Architecture",
+    "file": "data-pipelines.md",
+    "section": "The Lambda Architecture",
+    "tags": [
+      "architecture",
+      "streaming",
+      "batch"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Apache Airflow",
+    "file": "data-pipelines.md",
+    "section": "Apache Airflow",
+    "tags": [
+      "orchestration",
+      "tool"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Dagster",
+    "file": "data-pipelines.md",
+    "section": "Dagster",
+    "tags": [
+      "orchestration",
+      "tool",
+      "assets"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Prefect",
+    "file": "data-pipelines.md",
+    "section": "Prefect",
+    "tags": [
+      "orchestration",
+      "tool"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Change Data Capture",
+    "file": "data-pipelines.md",
+    "section": "Change Data Capture (CDC)",
+    "tags": [
+      "ingestion",
+      "cdc",
+      "real-time"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Debezium",
+    "file": "data-pipelines.md",
+    "section": "Change Data Capture (CDC)",
+    "tags": [
+      "cdc",
+      "kafka",
+      "tool"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Fivetran",
+    "file": "data-pipelines.md",
+    "section": "Managed Ingestion Platforms",
+    "tags": [
+      "ingestion",
+      "managed",
+      "tool"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Airbyte",
+    "file": "data-pipelines.md",
+    "section": "Managed Ingestion Platforms",
+    "tags": [
+      "ingestion",
+      "open-source",
+      "tool"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Data observability",
+    "file": "data-pipelines.md",
+    "section": "Monitoring and Observability",
+    "tags": [
+      "monitoring",
+      "quality"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Pipeline anti-patterns",
+    "file": "data-pipelines.md",
+    "section": "Common Anti-Patterns",
+    "tags": [
+      "best-practices",
+      "pipeline"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Data warehouse",
+    "file": "storage-and-formats.md",
+    "section": "Data Warehouse",
+    "tags": [
+      "storage",
+      "architecture",
+      "olap"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Snowflake",
+    "file": "storage-and-formats.md",
+    "section": "Data Warehouse",
+    "tags": [
+      "warehouse",
+      "tool",
+      "cloud"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "BigQuery",
+    "file": "storage-and-formats.md",
+    "section": "Data Warehouse",
+    "tags": [
+      "warehouse",
+      "tool",
+      "gcp"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Data lake",
+    "file": "storage-and-formats.md",
+    "section": "Data Lake",
+    "tags": [
+      "storage",
+      "architecture"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Data lakehouse",
+    "file": "storage-and-formats.md",
+    "section": "Data Lakehouse",
+    "tags": [
+      "storage",
+      "architecture",
+      "convergence"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Apache Parquet",
+    "file": "storage-and-formats.md",
+    "section": "Apache Parquet",
+    "tags": [
+      "format",
+      "columnar"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Apache Avro",
+    "file": "storage-and-formats.md",
+    "section": "Apache Avro",
+    "tags": [
+      "format",
+      "row-oriented",
+      "streaming"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Apache Arrow",
+    "file": "storage-and-formats.md",
+    "section": "Apache Arrow",
+    "tags": [
+      "format",
+      "in-memory",
+      "interop"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Delta Lake",
+    "file": "storage-and-formats.md",
+    "section": "Delta Lake",
+    "tags": [
+      "table-format",
+      "acid",
+      "databricks"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Apache Iceberg",
+    "file": "storage-and-formats.md",
+    "section": "Apache Iceberg",
+    "tags": [
+      "table-format",
+      "acid",
+      "partitioning"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Apache Hudi",
+    "file": "storage-and-formats.md",
+    "section": "Apache Hudi",
+    "tags": [
+      "table-format",
+      "upserts",
+      "incremental"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Columnar vs row-oriented formats",
+    "file": "storage-and-formats.md",
+    "section": "Columnar vs Row-Oriented",
+    "tags": [
+      "format",
+      "comparison"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Object storage",
+    "file": "storage-and-formats.md",
+    "section": "Object Storage",
+    "tags": [
+      "storage",
+      "s3",
+      "cloud"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Apache Spark",
+    "file": "processing-frameworks.md",
+    "section": "Apache Spark",
+    "tags": [
+      "processing",
+      "distributed",
+      "tool"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Catalyst optimizer",
+    "file": "processing-frameworks.md",
+    "section": "Spark SQL and the Catalyst Optimizer",
+    "tags": [
+      "spark",
+      "optimization",
+      "query-planning"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Spark performance tuning",
+    "file": "processing-frameworks.md",
+    "section": "Performance Tuning",
+    "tags": [
+      "spark",
+      "optimization"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "DuckDB",
+    "file": "processing-frameworks.md",
+    "section": "DuckDB",
+    "tags": [
+      "processing",
+      "single-node",
+      "sql",
+      "tool"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Polars",
+    "file": "processing-frameworks.md",
+    "section": "Polars",
+    "tags": [
+      "processing",
+      "dataframe",
+      "rust",
+      "tool"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Polars vs Pandas",
+    "file": "processing-frameworks.md",
+    "section": "Polars vs Pandas",
+    "tags": [
+      "comparison",
+      "dataframe"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Dask",
+    "file": "processing-frameworks.md",
+    "section": "Dask",
+    "tags": [
+      "processing",
+      "distributed",
+      "python",
+      "tool"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Pandas at scale",
+    "file": "processing-frameworks.md",
+    "section": "Pandas (At Scale)",
+    "tags": [
+      "processing",
+      "dataframe",
+      "optimization"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Processing framework selection",
+    "file": "processing-frameworks.md",
+    "section": "Framework Selection Guide",
+    "tags": [
+      "comparison",
+      "decision-guide"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Apache Flink",
+    "file": "processing-frameworks.md",
+    "section": "Apache Flink",
+    "tags": [
+      "streaming",
+      "processing",
+      "tool"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Kafka Streams",
+    "file": "processing-frameworks.md",
+    "section": "Apache Kafka Streams",
+    "tags": [
+      "streaming",
+      "kafka",
+      "tool"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Data quality dimensions",
+    "file": "data-quality-and-governance.md",
+    "section": "Data Quality Dimensions",
+    "tags": [
+      "quality",
+      "fundamentals"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Great Expectations",
+    "file": "data-quality-and-governance.md",
+    "section": "Great Expectations (GX)",
+    "tags": [
+      "quality",
+      "validation",
+      "tool"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Pydantic for data validation",
+    "file": "data-quality-and-governance.md",
+    "section": "Pydantic",
+    "tags": [
+      "quality",
+      "validation",
+      "python",
+      "tool"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Pandera",
+    "file": "data-quality-and-governance.md",
+    "section": "Pandera",
+    "tags": [
+      "quality",
+      "validation",
+      "dataframe",
+      "tool"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "dbt tests",
+    "file": "data-quality-and-governance.md",
+    "section": "dbt Tests",
+    "tags": [
+      "quality",
+      "testing",
+      "dbt"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Soda",
+    "file": "data-quality-and-governance.md",
+    "section": "Soda",
+    "tags": [
+      "quality",
+      "validation",
+      "yaml",
+      "tool"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Data contracts",
+    "file": "data-quality-and-governance.md",
+    "section": "Data Contracts",
+    "tags": [
+      "governance",
+      "schema",
+      "agreements"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Data lineage",
+    "file": "data-quality-and-governance.md",
+    "section": "Data Lineage",
+    "tags": [
+      "governance",
+      "lineage",
+      "observability"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "OpenLineage",
+    "file": "data-quality-and-governance.md",
+    "section": "OpenLineage",
+    "tags": [
+      "lineage",
+      "standard",
+      "open-source"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Data cataloging",
+    "file": "data-quality-and-governance.md",
+    "section": "Data Cataloging",
+    "tags": [
+      "governance",
+      "discovery",
+      "metadata"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "DataHub",
+    "file": "data-quality-and-governance.md",
+    "section": "Major Catalogs",
+    "tags": [
+      "catalog",
+      "open-source",
+      "tool"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "PII handling",
+    "file": "data-quality-and-governance.md",
+    "section": "PII Handling and Privacy",
+    "tags": [
+      "privacy",
+      "compliance",
+      "pii"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "GDPR",
+    "file": "data-quality-and-governance.md",
+    "section": "Compliance Frameworks",
+    "tags": [
+      "compliance",
+      "privacy",
+      "regulation"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Data masking",
+    "file": "data-quality-and-governance.md",
+    "section": "Protection Techniques",
+    "tags": [
+      "privacy",
+      "pii",
+      "technique"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Feature stores",
+    "file": "data-for-ml.md",
+    "section": "Feature Stores",
+    "tags": [
+      "ml",
+      "features",
+      "serving"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Feast",
+    "file": "data-for-ml.md",
+    "section": "Feature Store Platforms",
+    "tags": [
+      "feature-store",
+      "open-source",
+      "tool"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Feature engineering patterns",
+    "file": "data-for-ml.md",
+    "section": "Feature Engineering Patterns",
+    "tags": [
+      "ml",
+      "features",
+      "patterns"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "DVC",
+    "file": "data-for-ml.md",
+    "section": "DVC (Data Version Control)",
+    "tags": [
+      "versioning",
+      "ml",
+      "tool"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Hugging Face Datasets",
+    "file": "data-for-ml.md",
+    "section": "Hugging Face Datasets",
+    "tags": [
+      "datasets",
+      "ml",
+      "tool"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "LakeFS",
+    "file": "data-for-ml.md",
+    "section": "LakeFS",
+    "tags": [
+      "versioning",
+      "data-lake",
+      "tool"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Data labeling",
+    "file": "data-for-ml.md",
+    "section": "Labeling Pipelines",
+    "tags": [
+      "ml",
+      "labeling",
+      "annotation"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Active learning for labeling",
+    "file": "data-for-ml.md",
+    "section": "Active Learning for Labeling",
+    "tags": [
+      "ml",
+      "labeling",
+      "efficiency"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Data-centric AI",
+    "file": "data-for-ml.md",
+    "section": "Data-Centric AI",
+    "tags": [
+      "ml",
+      "methodology",
+      "data-quality"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Synthetic data generation",
+    "file": "data-for-ml.md",
+    "section": "Synthetic Data Generation",
+    "tags": [
+      "ml",
+      "data-augmentation",
+      "privacy"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Data loading for training",
+    "file": "data-for-ml.md",
+    "section": "Data Loading for Training",
+    "tags": [
+      "ml",
+      "training",
+      "performance"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Chunking strategies",
+    "file": "embeddings-and-indexing.md",
+    "section": "Chunking Strategies",
+    "tags": [
+      "rag",
+      "retrieval",
+      "chunking"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Semantic chunking",
+    "file": "embeddings-and-indexing.md",
+    "section": "Advanced Strategies",
+    "tags": [
+      "rag",
+      "chunking",
+      "embeddings"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Contextual retrieval",
+    "file": "embeddings-and-indexing.md",
+    "section": "Contextual Retrieval",
+    "tags": [
+      "rag",
+      "retrieval",
+      "technique"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Embedding models",
+    "file": "embeddings-and-indexing.md",
+    "section": "Embedding Models",
+    "tags": [
+      "embeddings",
+      "models",
+      "comparison"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Embedding pipeline engineering",
+    "file": "embeddings-and-indexing.md",
+    "section": "Embedding Pipeline Engineering",
+    "tags": [
+      "embeddings",
+      "pipeline",
+      "optimization"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Vector index types",
+    "file": "embeddings-and-indexing.md",
+    "section": "Vector Index Types",
+    "tags": [
+      "vector-search",
+      "indexing",
+      "algorithms"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "HNSW",
+    "file": "embeddings-and-indexing.md",
+    "section": "HNSW (Hierarchical Navigable Small World)",
+    "tags": [
+      "vector-search",
+      "algorithm",
+      "graph"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Product quantization",
+    "file": "embeddings-and-indexing.md",
+    "section": "Product Quantization (PQ)",
+    "tags": [
+      "vector-search",
+      "compression"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Vector databases",
+    "file": "embeddings-and-indexing.md",
+    "section": "Vector Databases",
+    "tags": [
+      "vector-search",
+      "database",
+      "comparison"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Hybrid search",
+    "file": "embeddings-and-indexing.md",
+    "section": "Hybrid Search",
+    "tags": [
+      "retrieval",
+      "bm25",
+      "dense-sparse"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Reciprocal Rank Fusion",
+    "file": "embeddings-and-indexing.md",
+    "section": "Hybrid Search",
+    "tags": [
+      "retrieval",
+      "fusion",
+      "technique"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Incremental vector updates",
+    "file": "embeddings-and-indexing.md",
+    "section": "Incremental Updates",
+    "tags": [
+      "vector-search",
+      "maintenance",
+      "freshness"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "Document parsing",
+    "file": "embeddings-and-indexing.md",
+    "section": "Document Parsing",
+    "tags": [
+      "rag",
+      "ingestion",
+      "parsing"
+    ],
+    "topic": "data-engineering"
+  },
+  {
+    "concept": "LLM provider landscape",
+    "file": "llm-providers.md",
+    "section": "Provider Landscape",
+    "tags": [
+      "providers",
+      "comparison"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "OpenAI API",
+    "file": "llm-providers.md",
+    "section": "OpenAI",
+    "tags": [
+      "openai",
+      "gpt",
+      "api"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "Anthropic Claude API",
+    "file": "llm-providers.md",
+    "section": "Anthropic",
+    "tags": [
+      "anthropic",
+      "claude",
+      "api"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "Google Gemini",
+    "file": "llm-providers.md",
+    "section": "Google (Gemini)",
+    "tags": [
+      "google",
+      "gemini",
+      "multimodal"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "Meta Llama",
+    "file": "llm-providers.md",
+    "section": "Meta (Llama)",
+    "tags": [
+      "meta",
+      "llama",
+      "open-weight"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "Mistral models",
+    "file": "llm-providers.md",
+    "section": "Mistral",
+    "tags": [
+      "mistral",
+      "moe",
+      "open-weight"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "Cohere",
+    "file": "llm-providers.md",
+    "section": "Cohere",
+    "tags": [
+      "cohere",
+      "rag",
+      "embeddings"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "provider selection",
+    "file": "llm-providers.md",
+    "section": "Provider Selection Guide",
+    "tags": [
+      "comparison",
+      "selection"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "API design comparison",
+    "file": "llm-providers.md",
+    "section": "API Design Comparison",
+    "tags": [
+      "api",
+      "comparison"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "cost optimization",
+    "file": "llm-providers.md",
+    "section": "Cost Optimization Strategies",
+    "tags": [
+      "cost",
+      "optimization"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "framework landscape",
+    "file": "development-frameworks.md",
+    "section": "Framework Landscape",
+    "tags": [
+      "frameworks",
+      "comparison"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "LangChain",
+    "file": "development-frameworks.md",
+    "section": "LangChain",
+    "tags": [
+      "langchain",
+      "framework",
+      "agents"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "LCEL",
+    "file": "development-frameworks.md",
+    "section": "LangChain Expression Language (LCEL)",
+    "tags": [
+      "langchain",
+      "composition"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "LangGraph",
+    "file": "development-frameworks.md",
+    "section": "LangGraph",
+    "tags": [
+      "langchain",
+      "agents",
+      "graphs"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "LlamaIndex",
+    "file": "development-frameworks.md",
+    "section": "LlamaIndex",
+    "tags": [
+      "llamaindex",
+      "rag",
+      "indexing"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "Semantic Kernel",
+    "file": "development-frameworks.md",
+    "section": "Semantic Kernel",
+    "tags": [
+      "microsoft",
+      "enterprise"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "Haystack",
+    "file": "development-frameworks.md",
+    "section": "Haystack",
+    "tags": [
+      "haystack",
+      "pipelines"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "DSPy",
+    "file": "development-frameworks.md",
+    "section": "DSPy",
+    "tags": [
+      "dspy",
+      "optimization",
+      "programmatic"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "Vercel AI SDK",
+    "file": "development-frameworks.md",
+    "section": "Vercel AI SDK",
+    "tags": [
+      "vercel",
+      "typescript",
+      "frontend"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "CrewAI",
+    "file": "development-frameworks.md",
+    "section": "CrewAI",
+    "tags": [
+      "crewai",
+      "multi-agent"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "framework selection",
+    "file": "development-frameworks.md",
+    "section": "Framework Selection Guide",
+    "tags": [
+      "comparison",
+      "selection"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "vector database comparison",
+    "file": "vector-databases.md",
+    "section": "Database Comparison",
+    "tags": [
+      "vector-db",
+      "comparison"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "HNSW indexing",
+    "file": "vector-databases.md",
+    "section": "HNSW (Hierarchical Navigable Small World)",
+    "tags": [
+      "hnsw",
+      "algorithm",
+      "indexing"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "IVF indexing",
+    "file": "vector-databases.md",
+    "section": "IVF (Inverted File Index)",
+    "tags": [
+      "ivf",
+      "algorithm",
+      "indexing"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "Pinecone",
+    "file": "vector-databases.md",
+    "section": "Pinecone",
+    "tags": [
+      "pinecone",
+      "managed",
+      "vector-db"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "Weaviate",
+    "file": "vector-databases.md",
+    "section": "Weaviate",
+    "tags": [
+      "weaviate",
+      "vector-db",
+      "hybrid-search"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "ChromaDB",
+    "file": "vector-databases.md",
+    "section": "ChromaDB",
+    "tags": [
+      "chromadb",
+      "vector-db",
+      "embedded"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "Qdrant",
+    "file": "vector-databases.md",
+    "section": "Qdrant",
+    "tags": [
+      "qdrant",
+      "vector-db",
+      "filtering"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "Milvus",
+    "file": "vector-databases.md",
+    "section": "Milvus / Zilliz",
+    "tags": [
+      "milvus",
+      "vector-db",
+      "distributed"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "pgvector",
+    "file": "vector-databases.md",
+    "section": "pgvector",
+    "tags": [
+      "pgvector",
+      "postgres",
+      "vector-db"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "FAISS",
+    "file": "vector-databases.md",
+    "section": "FAISS (Facebook AI Similarity Search)",
+    "tags": [
+      "faiss",
+      "library",
+      "gpu"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "vector DB selection",
+    "file": "vector-databases.md",
+    "section": "Selection Decision Tree",
+    "tags": [
+      "comparison",
+      "selection"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "inference engines",
+    "file": "mlops-and-deployment.md",
+    "section": "Inference Engines",
+    "tags": [
+      "serving",
+      "inference"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "vLLM",
+    "file": "mlops-and-deployment.md",
+    "section": "vLLM",
+    "tags": [
+      "vllm",
+      "serving",
+      "paged-attention"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "TGI",
+    "file": "mlops-and-deployment.md",
+    "section": "Text Generation Inference (TGI)",
+    "tags": [
+      "tgi",
+      "huggingface",
+      "serving"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "Triton Inference Server",
+    "file": "mlops-and-deployment.md",
+    "section": "Triton Inference Server (NVIDIA)",
+    "tags": [
+      "triton",
+      "nvidia",
+      "serving"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "GPU providers",
+    "file": "mlops-and-deployment.md",
+    "section": "GPU Providers",
+    "tags": [
+      "gpu",
+      "cloud",
+      "infrastructure"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "quantization for inference",
+    "file": "mlops-and-deployment.md",
+    "section": "Quantization for Inference",
+    "tags": [
+      "quantization",
+      "optimization"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "batching strategies",
+    "file": "mlops-and-deployment.md",
+    "section": "Batching Strategies",
+    "tags": [
+      "batching",
+      "throughput"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "API vs self-hosted cost",
+    "file": "mlops-and-deployment.md",
+    "section": "Cost Comparison: API vs Self-Hosted",
+    "tags": [
+      "cost",
+      "comparison"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "LLM monitoring metrics",
+    "file": "mlops-and-deployment.md",
+    "section": "Key Metrics",
+    "tags": [
+      "monitoring",
+      "observability"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "deployment patterns",
+    "file": "mlops-and-deployment.md",
+    "section": "Deployment Patterns",
+    "tags": [
+      "deployment",
+      "patterns"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "when to fine-tune",
+    "file": "fine-tuning-platforms.md",
+    "section": "When to Fine-Tune",
+    "tags": [
+      "fine-tuning",
+      "decision"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "fine-tuning data preparation",
+    "file": "fine-tuning-platforms.md",
+    "section": "Data Preparation",
+    "tags": [
+      "fine-tuning",
+      "data"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "OpenAI fine-tuning",
+    "file": "fine-tuning-platforms.md",
+    "section": "OpenAI Fine-Tuning",
+    "tags": [
+      "openai",
+      "fine-tuning",
+      "managed"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "Together AI fine-tuning",
+    "file": "fine-tuning-platforms.md",
+    "section": "Together AI",
+    "tags": [
+      "together",
+      "fine-tuning"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "Axolotl",
+    "file": "fine-tuning-platforms.md",
+    "section": "Axolotl",
+    "tags": [
+      "axolotl",
+      "fine-tuning",
+      "open-source"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "Unsloth",
+    "file": "fine-tuning-platforms.md",
+    "section": "Unsloth",
+    "tags": [
+      "unsloth",
+      "fine-tuning",
+      "optimization"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "HF AutoTrain",
+    "file": "fine-tuning-platforms.md",
+    "section": "Hugging Face AutoTrain",
+    "tags": [
+      "huggingface",
+      "fine-tuning",
+      "low-code"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "fine-tuning techniques comparison",
+    "file": "fine-tuning-platforms.md",
+    "section": "Fine-Tuning Techniques Comparison",
+    "tags": [
+      "lora",
+      "qlora",
+      "comparison"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "post fine-tuning evaluation",
+    "file": "fine-tuning-platforms.md",
+    "section": "Evaluation After Fine-Tuning",
+    "tags": [
+      "evaluation",
+      "fine-tuning"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "LLM observability",
+    "file": "evaluation-and-observability.md",
+    "section": "Why Observability Matters",
+    "tags": [
+      "observability",
+      "monitoring"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "tracing LLM calls",
+    "file": "evaluation-and-observability.md",
+    "section": "Tracing",
+    "tags": [
+      "tracing",
+      "observability"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "offline evaluation",
+    "file": "evaluation-and-observability.md",
+    "section": "Offline Evaluation",
+    "tags": [
+      "evaluation",
+      "testing"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "LLM-as-Judge",
+    "file": "evaluation-and-observability.md",
+    "section": "LLM-as-Judge",
+    "tags": [
+      "evaluation",
+      "llm-as-judge"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "LangSmith",
+    "file": "evaluation-and-observability.md",
+    "section": "LangSmith",
+    "tags": [
+      "langsmith",
+      "observability"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "Langfuse",
+    "file": "evaluation-and-observability.md",
+    "section": "Langfuse",
+    "tags": [
+      "langfuse",
+      "observability",
+      "open-source"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "Braintrust",
+    "file": "evaluation-and-observability.md",
+    "section": "Braintrust",
+    "tags": [
+      "braintrust",
+      "evaluation"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "W&B Weave",
+    "file": "evaluation-and-observability.md",
+    "section": "Weights & Biases (Weave)",
+    "tags": [
+      "wandb",
+      "observability"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "Arize Phoenix",
+    "file": "evaluation-and-observability.md",
+    "section": "Arize Phoenix",
+    "tags": [
+      "arize",
+      "observability",
+      "open-source"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "Helicone",
+    "file": "evaluation-and-observability.md",
+    "section": "Helicone",
+    "tags": [
+      "helicone",
+      "proxy",
+      "observability"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "Promptfoo",
+    "file": "evaluation-and-observability.md",
+    "section": "Offline Evaluation",
+    "tags": [
+      "promptfoo",
+      "evaluation",
+      "cli"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "observability strategy",
+    "file": "evaluation-and-observability.md",
+    "section": "Observability Strategy",
+    "tags": [
+      "strategy",
+      "best-practices"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "local LLM tools",
+    "file": "local-and-open-source.md",
+    "section": "Local Inference Tools",
+    "tags": [
+      "local",
+      "inference",
+      "comparison"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "Ollama",
+    "file": "local-and-open-source.md",
+    "section": "Ollama",
+    "tags": [
+      "ollama",
+      "local",
+      "cli"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "llama.cpp",
+    "file": "local-and-open-source.md",
+    "section": "llama.cpp",
+    "tags": [
+      "llama-cpp",
+      "inference",
+      "cpu"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "LM Studio",
+    "file": "local-and-open-source.md",
+    "section": "LM Studio",
+    "tags": [
+      "lm-studio",
+      "gui",
+      "local"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "open-weight models",
+    "file": "local-and-open-source.md",
+    "section": "Open-Weight Models",
+    "tags": [
+      "open-source",
+      "models"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "GGUF format",
+    "file": "local-and-open-source.md",
+    "section": "GGUF",
+    "tags": [
+      "gguf",
+      "quantization",
+      "format"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "GPTQ quantization",
+    "file": "local-and-open-source.md",
+    "section": "GPTQ",
+    "tags": [
+      "gptq",
+      "quantization",
+      "gpu"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "AWQ quantization",
+    "file": "local-and-open-source.md",
+    "section": "AWQ (Activation-Aware Weight Quantization)",
+    "tags": [
+      "awq",
+      "quantization",
+      "gpu"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "EXL2 format",
+    "file": "local-and-open-source.md",
+    "section": "EXL2",
+    "tags": [
+      "exl2",
+      "quantization",
+      "exllamav2"
+    ],
+    "topic": "ai-tools-and-platforms"
+  },
+  {
+    "concept": "hardware requirements",
+    "file": "local-and-open-source.md",
+    "section": "Hardware Requirements",
+    "tags": [
+      "hardware",
+      "gpu",
+      "ram"
+    ],
+    "topic": "ai-tools-and-platforms"
+  }
+]
