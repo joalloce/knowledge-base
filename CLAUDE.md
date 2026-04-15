@@ -55,9 +55,9 @@ knowledge-base/
 ## Current Topics
 
 - `ai-research/` — AI foundations, modern AI, training, retrieval systems, key challenges
-- `linear-algebra/` — vectors, matrices, decomposition, norms — the math behind AI (stub, to expand)
-- `probability-and-statistics/` — distributions, information theory, sampling, metrics — how models learn and are evaluated (stub, to expand)
-- `python-for-ai/` — NumPy, PyTorch, Hugging Face, LLM APIs, RAG implementation — hands-on tools (stub, to expand)
-- `prompt-engineering/` — techniques, patterns, and evaluation for designing effective LLM prompts (stub, to expand)
-- `ai-tools-and-platforms/` — LLM providers, frameworks, vector DBs, MLOps, evaluation tools (stub, to expand)
-- `data-engineering/` — pipelines, storage, processing, data quality, and data workflows for AI (stub, to expand)
+- `linear-algebra/` — vectors, matrices, decomposition, norms — the math behind AI
+- `probability-and-statistics/` — distributions, information theory, sampling, metrics — how models learn and are evaluated
+- `python-for-ai/` — NumPy, PyTorch, Hugging Face, LLM APIs, RAG implementation — hands-on tools
+- `prompt-engineering/` — techniques, patterns, and evaluation for designing effective LLM prompts
+- `ai-tools-and-platforms/` — LLM providers, frameworks, vector DBs, MLOps, evaluation tools
+- `data-engineering/` — pipelines, storage, processing, data quality, and data workflows for AI
