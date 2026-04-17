@@ -382,6 +382,12 @@
     "tags": ["pandas", "chunks", "large-files"]
   },
   {
+    "concept": "handling large datasets",
+    "file": "data-handling.md",
+    "section": "Handling Large Datasets",
+    "tags": ["large-data", "strategy", "duckdb", "chunked"]
+  },
+  {
     "concept": "dataset splitting",
     "file": "data-handling.md",
     "section": "Dataset Splitting",

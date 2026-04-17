@@ -144,6 +144,18 @@
     "tags": ["orthogonal", "initialization", "rope"]
   },
   {
+    "concept": "Inner product spaces",
+    "file": "dot-product-and-similarity.md",
+    "section": "Inner Product Spaces (Generalization)",
+    "tags": ["inner-product", "generalization", "hilbert-space"]
+  },
+  {
+    "concept": "Gram-Schmidt process",
+    "file": "dot-product-and-similarity.md",
+    "section": "Gram-Schmidt Process",
+    "tags": ["orthogonalization", "qr", "basis"]
+  },
+  {
     "concept": "Similarity metrics comparison",
     "file": "dot-product-and-similarity.md",
     "section": "Similarity Metrics Comparison",
@@ -172,6 +184,12 @@
     "file": "eigenvalues-and-eigenvectors.md",
     "section": "Spectral Clustering",
     "tags": ["clustering", "graph", "laplacian"]
+  },
+  {
+    "concept": "PageRank",
+    "file": "eigenvalues-and-eigenvectors.md",
+    "section": "PageRank",
+    "tags": ["graph", "eigenvalues", "google"]
   },
   {
     "concept": "Eigenvalues in training",
@@ -244,6 +262,12 @@
     "file": "norms-and-distances.md",
     "section": "Spectral Norm (Operator Norm)",
     "tags": ["matrix-norm", "gan", "lipschitz"]
+  },
+  {
+    "concept": "Nuclear norm",
+    "file": "norms-and-distances.md",
+    "section": "Nuclear Norm (Trace Norm)",
+    "tags": ["matrix-norm", "low-rank", "regularization"]
   },
   {
     "concept": "Distance metrics",

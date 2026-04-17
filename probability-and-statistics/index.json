@@ -72,10 +72,28 @@
     "tags": ["discrete", "binary-classification"]
   },
   {
+    "concept": "Binomial distribution",
+    "file": "distributions.md",
+    "section": "Binomial Distribution",
+    "tags": ["discrete", "trials", "counting"]
+  },
+  {
     "concept": "Categorical distribution",
     "file": "distributions.md",
     "section": "Categorical Distribution",
     "tags": ["discrete", "classification", "tokens"]
+  },
+  {
+    "concept": "Poisson distribution",
+    "file": "distributions.md",
+    "section": "Poisson Distribution",
+    "tags": ["discrete", "events", "rate"]
+  },
+  {
+    "concept": "Uniform distribution",
+    "file": "distributions.md",
+    "section": "Uniform Distribution",
+    "tags": ["continuous", "baseline", "random-init"]
   },
   {
     "concept": "Normal distribution",
@@ -94,6 +112,12 @@
     "file": "distributions.md",
     "section": "Beta Distribution",
     "tags": ["continuous", "bayesian", "bandits"]
+  },
+  {
+    "concept": "Exponential distribution",
+    "file": "distributions.md",
+    "section": "Exponential Distribution",
+    "tags": ["continuous", "waiting-time", "memoryless"]
   },
   {
     "concept": "Dirichlet distribution",
@@ -196,6 +220,18 @@
     "file": "statistical-estimation.md",
     "section": "Bootstrap",
     "tags": ["estimation", "confidence-intervals", "evaluation"]
+  },
+  {
+    "concept": "Confidence intervals",
+    "file": "statistical-estimation.md",
+    "section": "Confidence Interval",
+    "tags": ["estimation", "inference", "uncertainty"]
+  },
+  {
+    "concept": "Hypothesis testing",
+    "file": "statistical-estimation.md",
+    "section": "Hypothesis Testing (A/B Testing)",
+    "tags": ["testing", "p-value", "ab-testing"]
   },
   {
     "concept": "Fisher information",

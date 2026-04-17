@@ -366,6 +366,12 @@
     "tags": ["versioning", "data-lake", "tool"]
   },
   {
+    "concept": "Delta Lake time travel",
+    "file": "data-for-ml.md",
+    "section": "Delta Lake Time Travel",
+    "tags": ["versioning", "delta-lake", "time-travel"]
+  },
+  {
     "concept": "Data labeling",
     "file": "data-for-ml.md",
     "section": "Labeling Pipelines",

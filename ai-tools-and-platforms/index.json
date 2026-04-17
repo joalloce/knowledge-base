@@ -53,6 +53,7 @@
   {"concept": "Unsloth", "file": "fine-tuning-platforms.md", "section": "Unsloth", "tags": ["unsloth", "fine-tuning", "optimization"]},
   {"concept": "HF AutoTrain", "file": "fine-tuning-platforms.md", "section": "Hugging Face AutoTrain", "tags": ["huggingface", "fine-tuning", "low-code"]},
   {"concept": "fine-tuning techniques comparison", "file": "fine-tuning-platforms.md", "section": "Fine-Tuning Techniques Comparison", "tags": ["lora", "qlora", "comparison"]},
+  {"concept": "Fireworks AI", "file": "fine-tuning-platforms.md", "section": "Fireworks AI", "tags": ["fireworks", "fine-tuning", "inference"]},
   {"concept": "post fine-tuning evaluation", "file": "fine-tuning-platforms.md", "section": "Evaluation After Fine-Tuning", "tags": ["evaluation", "fine-tuning"]},
 
   {"concept": "LLM observability", "file": "evaluation-and-observability.md", "section": "Why Observability Matters", "tags": ["observability", "monitoring"]},
